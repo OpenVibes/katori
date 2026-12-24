@@ -1,7 +1,7 @@
 // Profile & First-start "About you" onboarding screen with live dry-run formula preview and own target overrides.
 
 import { patch } from "./api.js";
-import { h, btn, dialog, clear, toast, fail, debounce } from "./ui.js";
+import { h, btn, dialog, clear, setChildren, toast, fail, debounce } from "./ui.js";
 import { NUTRIENTS, NUTRIENT_MAP, num, amountWithUnit } from "./fmt.js";
 import { state, refreshProfile, refreshSettings, emit } from "./state.js";
 
@@ -362,7 +362,7 @@ export async function profilePage(main) {
         );
       });
 
-      targetsMount.replaceChildren(
+      setChildren(targetsMount,
         warningEl,
         h("section.stack-sm",
           h("div.between", { style: { flexWrap: "wrap" } },

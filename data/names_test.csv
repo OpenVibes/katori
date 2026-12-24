@@ -57,7 +57,7 @@ pindi chole,dish:pindi-chole
 kadhi,dish:kadhi-pakora
 kadhi pakora,dish:kadhi-pakora
 dal palak,dish:palak-dal
-chana,usda:173756
+chana,usda:173757
 soya chunks,usda:174275
 tofu,usda:172448
 rice,usda:169757
@@ -199,3 +199,15 @@ ladoo,dish:besan-ladoo
 kaju katli,dish:kaju-katli
 barfi,dish:milk-barfi
 jalebi,dish:jalebi
+toast,usda:174925
+brown toast,usda:172689
+pickle,dish:mango-pickle
+achar,dish:mango-pickle
+chutney,dish:mint-chutney
+mixed vegetable curry,dish:mix-veg-dry
+rasam,dish:rasam
+pasta,dish:veg-pasta
+pizza,dish:veg-pizza
+"Yogurt, plain, whole milk",usda:171284
+"Rice, white, cooked",usda:169757
+"Milk, whole (3.25% fat)",usda:746782

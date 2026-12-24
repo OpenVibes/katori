@@ -70,6 +70,7 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  min-height: 44px;
   color: var(--text);
   text-decoration: none;
   font-weight: 600;

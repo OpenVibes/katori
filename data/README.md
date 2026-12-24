@@ -7,11 +7,11 @@ Built and verified on **2026-12-25**.
 
 | File | Rows | Schema & Purpose |
 |---|---|---|
-| `foods.csv` | 1,386 | `id,name,aliases,group,state,diet,kcal,protein_g,carbs_g,fat_g,fibre_g,sugar_g,sodium_mg,iron_mg,calcium_mg,b12_ug,vitd_ug,water_g,source` — per-100 g nutrients for everyday foods (`usda:<fdc_id>` and 3 label-backed `own:<slug>` rows), per-food `diet` (`veg`/`egg`/`non-veg`), and `\|`-delimited Hindi / Indian English aliases in Latin script. |
-| `dishes.csv` | 197 | `id,name,aliases,group,diet,cooked_weight_g,basis` — North Indian home and restaurant dishes (`dish:<kebab-slug>`), diet (`vegan`/`veg`/`egg`/`non-veg`; `vegan` counts as `veg`), finished cooked batch weight, and recipe basis. |
-| `dish_items.csv` | 1,733 | `dish_id,food_id,grams` — batch ingredient weights referencing `foods.csv`. |
-| `portions.csv` | 1,069 | `id,unit,grams,basis` — household unit weights for 788 distinct foods/dishes plus 8 general `*` fallback units (`tsp`, `tbsp`, `slice`, `katori`, `cup`, `glass`, `bowl`, `plate`). Units strictly follow `CONTRACT.md` §5; the first row for each `id` is its most usual portion. |
-| `names_test.csv` | 200 | `typed,expected_id` — everyday North Indian English and Hindi-in-Latin queries, each resolving uniquely through `name` or `aliases` with zero alias collisions across `foods.csv` and `dishes.csv`. |
+| `foods.csv` | 1,386 | `id,name,aliases,group,state,diet,kcal,protein_g,carbs_g,fat_g,fibre_g,sugar_g,sodium_mg,iron_mg,calcium_mg,b12_ug,vitd_ug,water_g,source` — per-100 g nutrients for everyday foods (`usda:<fdc_id>` and 3 label-backed `own:<slug>` rows), per-food `diet` (`veg`/`egg`/`non-veg`), plain diary-friendly names for 264 everyday Indian foods (keeping old lab names as aliases), and `\|`-delimited Hindi / Indian English aliases in Latin script. |
+| `dishes.csv` | 201 | `id,name,aliases,group,diet,cooked_weight_g,basis` — North Indian home and restaurant dishes (`dish:<kebab-slug>`), diet (`vegan`/`veg`/`egg`/`non-veg`; `vegan` counts as `veg`), finished cooked batch weight, and recipe basis. |
+| `dish_items.csv` | 1,773 | `dish_id,food_id,grams` — batch ingredient weights referencing `foods.csv`. |
+| `portions.csv` | 1,079 | `id,unit,grams,basis` — household unit weights for 790 distinct foods/dishes plus 8 general `*` fallback units (`tsp`, `tbsp`, `slice`, `katori`, `cup`, `glass`, `bowl`, `plate`). Units strictly follow `CONTRACT.md` §5; the first row for each `id` is its most usual portion. |
+| `names_test.csv` | 212 | `typed,expected_id` — everyday North Indian English, Hindi-in-Latin, and legacy lab-name queries, each resolving uniquely through `name` or `aliases` with zero alias collisions across `foods.csv` and `dishes.csv`. |
 
 ### Server computation notes
 
@@ -39,11 +39,11 @@ Raw USDA zip files stay in `tools/food/.cache/` (gitignored via `tools/food/.git
 
 - **Official portal:** <https://fdc.nal.usda.gov/data-downloads>
 - **Archives used:**
-  - *Foundation Foods* JSON, release `2026-10-29` (`FoodData_Central_foundation_food_json_2026-10-29.zip`, 156 foods selected). The JSON archive was used because USDA's `2026-10-29` Foundation CSV zip omitted `food.csv` and `food_nutrient.csv`.
-  - *SR Legacy* CSV, release `2018-04` (`FoodData_Central_sr_legacy_food_csv_2018-04.zip`, 1,227 foods selected).
+  - *Foundation Foods* JSON, release `2026-10-29` (`FoodData_Central_foundation_food_json_2026-10-29.zip`, 153 foods selected). The JSON archive was used because USDA's `2026-10-29` Foundation CSV zip omitted `food.csv` and `food_nutrient.csv`.
+  - *SR Legacy* CSV, release `2018-04` (`FoodData_Central_sr_legacy_food_csv_2018-04.zip`, 1,230 foods selected).
 - **Licence:** Public domain under **Creative Commons CC0 1.0 Universal (CC0 1.0)**. USDA suggests citing:
   > U.S. Department of Agriculture, Agricultural Research Service. *FoodData Central*, 2026. fdc.nal.usda.gov.
-- **Nutrient mapping:** Energy maps `1008` -> `2048` (Atwater Specific) -> `2047` (Atwater General); total fat `1004` -> `1085`; carbs `1005` -> `1050`; dietary fibre `1079` -> `2033`; total sugars `2000` -> `1063`. Unreported nutrients stay blank (768 empty cells across `foods.csv`).
+- **Nutrient mapping:** Energy maps `1008` -> `2048` (Atwater Specific) -> `2047` (Atwater General); total fat `1004` -> `1085`; carbs `1005` -> `1050`; dietary fibre `1079` -> `2033`; total sugars `2000` -> `1063`. Unreported nutrients stay blank (761 empty cells across `foods.csv`).
 
 ### 2. Label-backed `own_estimate` rows (`foods.csv`, 3 rows)
 

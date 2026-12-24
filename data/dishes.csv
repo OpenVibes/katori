@@ -60,7 +60,7 @@ dish:karela-pyaz,Karela sabzi,karela|karela pyaz|karela fry|bharwa karela,sabzi_
 dish:aloo-shimla-mirch,Aloo shimla mirch,aloo capsicum,sabzi_dry,vegan,370,"Own typical home recipe: potatoes and green bell peppers sautéed with onion, tomato, cumin, and oil."
 dish:gajar-matar,Gajar matar,aloo gajar matar|carrot peas sabzi,sabzi_dry,vegan,345,"Own typical winter home recipe: diced carrots and green peas cooked dry with onion, ginger, cumin, and oil."
 dish:patta-gobi-matar,Patta gobi matar,band gobi matar|cabbage sabzi,sabzi_dry,vegan,380,"Own typical home recipe: shredded green cabbage and peas covered-steamed and stir-fried with potato, cumin, turmeric, and light oil."
-dish:mix-veg-dry,Mix veg,mix veg sabzi|mixed veg|mixed vegetable sabzi,sabzi_dry,vegan,420,"Own typical North Indian home recipe: sautéed cauliflower, carrot, peas, beans, capsicum, and potato in onion-tomato masala."
+dish:mix-veg-dry,Mix veg,mix veg sabzi|mixed veg|mixed vegetable sabzi|mixed vegetable curry|mix veg curry|mixed vegetable|mix vegetable,sabzi_dry,vegan,420,"Own typical North Indian home recipe: sautéed cauliflower, carrot, peas, beans, capsicum, and potato in onion-tomato masala."
 dish:aloo-beans,Aloo beans,beans ki sabzi,sabzi_dry,vegan,350,"Own typical home recipe: chopped green beans and diced potatoes sautéed with onion, garlic, cumin, and oil."
 dish:arbi-masala,Arbi masala,sukhi arbi|masala arvi,sabzi_dry,vegan,315,Own typical North Indian home recipe: boiled sliced taro root crisped in mustard oil with caraway/ajwain proxy and spices.
 dish:sarson-ka-saag,Sarson ka saag,saag|punjabi saag,sabzi_dry,veg,420,Own typical Punjabi winter recipe: slow-cooked mustard greens and spinach thickened with corn flour and topped with ghee/butter.
@@ -75,6 +75,7 @@ dish:aloo-tamatar,Aloo tamatar,aloo tamatar rasedar|bhandare wale aloo,sabzi_gra
 dish:lauki-sabzi,Lauki sabzi,lauki|ghiya|ghiya sabzi|doodhi sabzi,sabzi_gravy,vegan,390,"Own typical light home recipe: diced bottle gourd pressure-cooked with tomato, cumin, turmeric, and minimal oil."
 dish:kaddu-sabzi,Kaddu sabzi,khatta meetha kaddu|pumpkin sabzi,sabzi_gravy,vegan,380,"Own typical UP/North Indian home recipe: pumpkin cooked with mustard oil, fenugreek seeds, brown sugar/gur proxy, and spices."
 dish:kathal-curry,Kathal sabzi,kathal curry|jackfruit curry,sabzi_gravy,vegan,480,Own typical North Indian recipe: pan-seared raw jackfruit simmered in thick spiced onion-tomato-garlic gravy.
+dish:rasam,Rasam,tomato rasam|pepper rasam|tamarind rasam,sabzi_gravy,vegan,550,"Own typical Indian home recipe: tangy tamarind-tomato broth simmered with light toor dal, garlic, black pepper, cumin, and mustard tempering."
 dish:paneer-butter-masala,Paneer butter masala,paneer makhani|pbm,paneer_curry,veg,600,Own typical restaurant recipe: fresh paneer simmered in rich tomato-cashew-butter-cream makhani gravy.
 dish:shahi-paneer,Shahi paneer,royal paneer gravy,paneer_curry,veg,640,"Own typical restaurant recipe: paneer in silky cashew-melon-seed, onion, tomato, yogurt, cream, and ghee gravy."
 dish:kadai-paneer,Kadai paneer,karahi paneer,paneer_curry,veg,520,Own typical restaurant/home recipe: paneer cubes tossed with bell pepper and onion chunks in thick spiced tomato gravy.
@@ -128,6 +129,8 @@ dish:aloo-grilled-sandwich,Aloo sandwich,veg grilled sandwich|grilled sandwich|p
 dish:paneer-sandwich,Paneer sandwich,grilled paneer sandwich,breakfast,veg,160,"Own typical home/cafe breakfast: crumbled spiced paneer, onion, and capsicum grilled between 2 whole-wheat bread slices with butter."
 dish:bread-butter,Bread butter,butter toast|bread and butter|buttered toast,bread,veg,68,Own typical Indian breakfast: 2 toasted white bread slices spread with salted butter.
 dish:peanut-butter-toast,Peanut butter toast,pb toast|bread peanut butter,bread,vegan,80,Own typical quick breakfast: 2 whole-wheat toast slices spread with smooth peanut butter.
+dish:veg-pizza,Pizza,veg pizza|cheese pizza|margherita pizza|pizza slice,bread,veg,380,"Own typical Indian cafe/delivery recipe (4 regular slices): baked maida crust topped with tomato puree, mozzarella cheese, onion, and capsicum."
+dish:veg-pasta,Pasta,veg pasta|red sauce pasta|tomato pasta|masala pasta|indian pasta,breakfast,veg,460,"Own typical Indian home/cafe recipe: boiled wheat pasta tossed in onion-tomato-garlic-capsicum sauce with butter, oil, and mozzarella."
 dish:maggi,Maggi,maggi noodles|masala maggi|instant noodles|maggie,breakfast,veg,240,Own typical Indian quick meal: 1 standard 70 g dry masala instant noodle pack simmered with water to ~240 g cooked bowl.
 dish:veg-chowmein,Veg chowmein,chowmein|hakka noodles|veg noodles,breakfast,vegan,420,"Own typical Indian street recipe: boiled wheat noodles wok-tossed with cabbage, carrot, capsicum, onion, oil, and soy sauce."
 dish:chole-bhature,Chole bhature,chhole bhature,breakfast,veg,380,Own typical Delhi/Punjabi plate: 2 crisp fried bhaturas served with a generous bowl of spiced Punjabi chole.
@@ -159,10 +162,11 @@ dish:boondi-raita,Boondi raita,raita|dahi boondi raita,raita_chutney,veg,270,Own
 dish:cucumber-raita,Cucumber raita,kheera raita|kakdi raita,raita_chutney,veg,285,Own typical home side: grated cucumber folded into whisked whole-milk curd with roasted cumin and mint.
 dish:onion-tomato-raita,Mix veg raita,onion tomato raita|mix raita|pyaz tamatar raita,raita_chutney,veg,290,"Own typical biryani/pulao side: finely chopped onion, tomato, and cucumber in seasoned whole-milk dahi."
 dish:lauki-raita,Lauki raita,ghiya raita|doodhi raita,raita_chutney,veg,290,Own typical North Indian home side: steamed grated bottle gourd stirred into whisked dahi with roasted cumin.
-dish:mint-chutney,Mint chutney,green chutney|hari chutney|pudina chutney,raita_chutney,vegan,155,"Own typical home condiment: fresh mint and coriander leaves ground with green chili, ginger, lemon juice, roasted chana, and water."
+dish:mint-chutney,Mint chutney,chutney|chatni|green chutney|hari chutney|pudina chutney,raita_chutney,vegan,155,"Own typical home condiment: fresh mint and coriander leaves ground with green chili, ginger, lemon juice, roasted chana, and water."
 dish:tamarind-chutney,Tamarind chutney,imli chutney|meethi chutney|sonth chutney,raita_chutney,vegan,200,"Own typical chaat condiment: tamarind pulp simmered with brown sugar/jaggery proxy, cumin, and water."
 dish:coconut-chutney,Coconut chutney,nariyal chutney,raita_chutney,vegan,210,"Own typical South/all-India accompaniment: fresh coconut ground with roasted chana, green chili, ginger, water, and oil-mustard tadka."
 dish:kachumber-salad,Kachumber salad,kachumber|salad|indian salad,raita_chutney,vegan,265,"Own typical everyday home side: diced cucumber, tomato, onion, and carrot tossed with lemon juice, cilantro, and salt."
+dish:mango-pickle,Pickle (achar),pickle|achar|achaar|mango pickle|aam ka achar|mixed pickle|indian pickle,raita_chutney,vegan,350,"Own typical North Indian home recipe: salted raw mango cured with mustard oil, mustard seed, fenugreek, fennel, turmeric, and red chili."
 dish:masala-chai,Masala chai,chai|tea|milk tea|indian tea|adrak chai|doodh chai,drink,veg,220,"Own typical Indian home tea: equal whole milk and water simmered with black tea, crushed ginger, cardamom, and 2 tsp sugar."
 dish:chai-unsweetened,Unsweetened chai,bina cheeni chai|sugar free chai|feeki chai,drink,veg,215,"Own typical home tea: whole milk and brewed black tea simmered with ginger and cardamom, no sugar."
 dish:cutting-chai,Cutting chai,tapri chai,drink,veg,160,Own typical street stall recipe: richer milk-to-water ratio simmered down with stronger sweetness and ginger.

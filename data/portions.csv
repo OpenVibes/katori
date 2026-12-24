@@ -115,6 +115,9 @@ dish:aloo-tamatar,katori,150,One standard katori gravy vegetable curry
 dish:lauki-sabzi,katori,150,One standard katori gravy vegetable curry
 dish:kaddu-sabzi,katori,150,One standard katori gravy vegetable curry
 dish:kathal-curry,katori,150,One standard katori gravy vegetable curry
+dish:rasam,katori,150,One standard katori of hot rasam
+dish:rasam,bowl,220,One bowl of rasam
+dish:rasam,cup,180,One cup of sipping rasam
 dish:paneer-butter-masala,katori,150,One standard katori paneer curry
 dish:paneer-butter-masala,plate,220,Restaurant half portion
 dish:shahi-paneer,katori,150,One standard katori paneer curry
@@ -207,6 +210,11 @@ dish:bread-butter,piece,68,Two buttered white toast slices
 dish:bread-butter,slice,34,One buttered toast slice
 dish:peanut-butter-toast,piece,80,Two slices whole-wheat peanut butter toast
 dish:peanut-butter-toast,slice,40,One slice peanut butter toast
+dish:veg-pizza,slice,95,One regular slice of medium veg cheese pizza
+dish:veg-pizza,piece,95,One slice of veg cheese pizza
+dish:veg-pasta,bowl,250,One medium bowl of veg tomato pasta
+dish:veg-pasta,plate,280,One plate of veg tomato pasta
+dish:veg-pasta,katori,150,One katori of veg pasta
 dish:maggi,bowl,240,One cooked 70 g Maggi packet bowl
 dish:maggi,plate,240,One standard Maggi serving plate
 dish:veg-chowmein,plate,250,One standard street plate of veg chowmein
@@ -263,6 +271,9 @@ dish:coconut-chutney,katori,60,Small restaurant coconut chutney katori
 dish:coconut-chutney,tbsp,18,One tablespoon coconut chutney
 dish:kachumber-salad,katori,100,One katori chopped kachumber salad
 dish:kachumber-salad,bowl,150,One side bowl of salad
+dish:mango-pickle,tbsp,15,One tablespoon Indian mango pickle (achar)
+dish:mango-pickle,tsp,5,One teaspoon Indian achar
+dish:mango-pickle,serving,15,One meal side serving of achar
 dish:masala-chai,cup,150,Standard Indian teacup of masala chai
 dish:masala-chai,glass,180,Medium kulhad / glass of chai
 dish:chai-unsweetened,cup,150,Standard Indian teacup of unsweetened chai
@@ -381,6 +392,10 @@ usda:2758994,slice,30,One standard sandwich slice whole-wheat bread
 usda:2758994,piece,30,One slice whole-wheat bread
 usda:2758995,slice,32,One standard slice multigrain bread
 usda:2758995,piece,32,One slice multigrain bread
+usda:174925,slice,24,One slice toasted white bread (USDA)
+usda:174925,piece,24,One slice toasted white bread
+usda:172689,slice,25,One slice toasted whole-wheat bread (USDA)
+usda:172689,piece,25,One slice toasted whole-wheat bread
 usda:172793,piece,45,One soft Indian ladi pav / dinner roll
 usda:172796,piece,45,One plain burger bun (USDA)
 usda:171867,piece,6,One Marie tea biscuit
@@ -731,14 +746,12 @@ usda:170276,tbsp,18.0,One tablespoon sweetener/spread
 usda:170277,tbsp,18.0,One tablespoon sweetener/spread
 usda:170281,piece,15.0,Typical single candy/chocolate piece
 usda:170285,katori,150.0,One standard katori cooked grain
-usda:170287,katori,150.0,One standard katori cooked grain
 usda:170649,serving,30.0,Standard 30 g snack serving
 usda:170649,piece,15.0,Typical single snack piece/bar
 usda:170656,tbsp,18.0,One tablespoon sweetener/spread
 usda:170658,piece,14.0,USDA portion (pieces)
 usda:170683,katori,150.0,One standard katori cooked grain
 usda:170685,katori,150.0,One standard katori cooked grain
-usda:170845,glass,245.0,Standard glass of fluid milk
 usda:170851,glass,248.0,USDA measure (cup)
 usda:170862,glass,244.0,USDA measure (cup)
 usda:170874,glass,245.0,USDA measure (cup)
@@ -844,8 +857,6 @@ usda:172685,slice,24.0,"USDA portion (slice, regular)"
 usda:172685,piece,24.0,"USDA portion (slice, regular)"
 usda:172686,slice,29.0,USDA portion (slice)
 usda:172686,piece,29.0,USDA portion (slice)
-usda:172687,slice,24.0,USDA portion (slice)
-usda:172687,piece,24.0,USDA portion (slice)
 usda:172706,piece,35.0,Typical single baked piece
 usda:172711,piece,35.0,Typical single baked piece
 usda:172713,piece,56.0,"USDA portion (square, large (2-3/4"" sq x 7/8""))"
@@ -1021,7 +1032,6 @@ usda:174989,piece,57.0,"USDA portion (croissant, medium)"
 usda:174999,piece,22.0,USDA portion (hush puppy)
 usda:175000,piece,29.0,USDA portion (large waffle cone)
 usda:175002,piece,113.0,USDA portion (medium)
-usda:175016,piece,48.0,"USDA portion (piece (1/8 of 7"" pie))"
 usda:175019,piece,165.0,"USDA portion (piece (1/8 of 9"" dia))"
 usda:175020,piece,117.0,"USDA portion (piece (1/6 of 8"" pie))"
 usda:175021,piece,133.0,USDA portion (slice)

@@ -47,6 +47,12 @@ export const clear = (el) => {
   return el;
 };
 
+export function setChildren(el, ...kids) {
+  clear(el);
+  appendKids(el, kids);
+  return el;
+}
+
 // Static SVG icon definitions built via createElementNS (never interpolated strings).
 const ICON_SHAPES = {
   plus: [["path", { d: "M12 5v14M5 12h14" }]],
@@ -239,10 +245,8 @@ export function dialog({ title, body, actions = [], wide = false, cls = "", oncl
   document.body.append(dlg);
   dlg.showModal();
 
-  requestAnimationFrame(() => {
-    const target = initialFocus?.() || dlg.querySelector("input:not([type=hidden]), textarea, select, .dlg-body button");
-    if (target instanceof HTMLElement) target.focus();
-  });
+  const focusTarget = initialFocus?.() || dlg.querySelector("input:not([type=hidden]), textarea, select, .dlg-body button");
+  if (focusTarget instanceof HTMLElement) focusTarget.focus();
 
   return {
     el: dlg,

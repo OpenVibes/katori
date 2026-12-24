@@ -7,6 +7,8 @@ raw ingredients own explicit raw/dry forms where a cooked dish exists.
 
 from __future__ import annotations
 
+from legacy_names import LEGACY_LAB_NAMES
+
 # Exact FDC ID -> globally unique alias list.
 ID_ALIASES: dict[int, tuple[str, ...]] = {
     # Grains & flours
@@ -45,6 +47,8 @@ ID_ALIASES: dict[int, tuple[str, ...]] = {
     2758993: ("white bread", "bread", "bread slice"),
     2758994: ("brown bread", "whole wheat bread", "atta bread"),
     2758995: ("multigrain bread",),
+    174925: ("toast", "white toast", "plain toast", "bread toast", "toasted bread"),
+    172689: ("brown toast", "whole wheat toast", "brown bread toast"),
     174915: ("pita bread", "white pita"),
     174916: ("whole wheat pita",),
     172793: ("pav", "ladi pav", "dinner roll"),
@@ -276,7 +280,11 @@ ID_ALIASES: dict[int, tuple[str, ...]] = {
 def build_aliases(fdc_id: int, _raw_desc: str, clean_name: str) -> str:
     seen: dict[str, None] = {}
     name_low = clean_name.lower()
-    for term in ID_ALIASES.get(fdc_id, ()):
+    terms = list(ID_ALIASES.get(fdc_id, ()))
+    legacy = LEGACY_LAB_NAMES.get(fdc_id)
+    if legacy:
+        terms.append(legacy)
+    for term in terms:
         t = term.strip()
         if t and t.lower() != name_low and t.lower() not in seen:
             seen[t.lower()] = None

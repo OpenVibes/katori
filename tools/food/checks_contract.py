@@ -129,11 +129,11 @@ def check_portions(
             errors.append(f"portions.csv: food {fid} ({frow['name']}) [{grp}] missing 'piece'")
         if grp == "sweets" and not _is_liquid_sweet_or_powder(frow["name"]) and "piece" not in units:
             errors.append(f"portions.csv: sweet food {fid} ({frow['name']}) missing 'piece'")
-        if grp == "dairy" and any(k in nl for k in ("yogurt", "kefir")) and "katori" not in units:
+        if grp == "dairy" and any(k in nl for k in ("yogurt", "kefir", "curd", "dahi")) and "katori" not in units:
             errors.append(f"portions.csv: curd/yogurt {fid} ({frow['name']}) missing 'katori'")
         if grp == "grains" and state == "cooked" and "rice" in nl and "katori" not in units:
             errors.append(f"portions.csv: cooked rice {fid} ({frow['name']}) missing 'katori'")
-        if grp == "pulses" and state == "cooked" and any(k in nl for k in ("dal", "lentil", "bean", "pea", "chickpea")) and "katori" not in units:
+        if grp == "pulses" and state == "cooked" and any(k in nl for k in ("dal", "lentil", "bean", "pea", "chickpea", "rajma", "chana", "lobia")) and "katori" not in units:
             errors.append(f"portions.csv: cooked pulse {fid} ({frow['name']}) missing 'katori'")
         if grp == "drinks" and "powder" not in nl and "concentrate" not in nl and not ({"glass", "cup"} & units):
             errors.append(f"portions.csv: drink {fid} ({frow['name']}) missing 'glass' or 'cup'")

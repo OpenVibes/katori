@@ -15,6 +15,7 @@ export async function settingsPage(main, go) {
   let alive = true;
   let keys = [];
   let changes = [];
+  let changesCursor = null;
   let trash = [];
   let activityTab = "changes";
   let kindFilter = "";
@@ -22,15 +23,27 @@ export async function settingsPage(main, go) {
   async function loadAll() {
     const [kRes, cRes, tRes] = await Promise.all([
       get("/keys").catch(() => ({ keys: [] })),
-      get(`/changes?limit=50${kindFilter ? "&kinds=" + encodeURIComponent(kindFilter) : ""}`).catch(() => ({ changes: [] })),
+      get(`/changes?limit=12${kindFilter ? "&kinds=" + encodeURIComponent(kindFilter) : ""}`).catch(() => ({ changes: [], next_cursor: null })),
       get("/meals?deleted=1&limit=50").catch(() => ({ meals: [] })),
       refreshSettings().catch(() => state.settings),
     ]);
     if (!alive) return;
     keys = kRes.keys || [];
     changes = cRes.changes || [];
+    changesCursor = cRes.next_cursor || null;
     trash = tRes.meals || [];
     draw();
+  }
+
+  async function loadMoreChanges() {
+    if (!changesCursor) return;
+    try {
+      const res = await get(`/changes?limit=20&cursor=${encodeURIComponent(changesCursor)}${kindFilter ? "&kinds=" + encodeURIComponent(kindFilter) : ""}`);
+      if (!alive) return;
+      changes = [...changes, ...(res.changes || [])];
+      changesCursor = res.next_cursor || null;
+      draw();
+    } catch (err) { fail(err); }
   }
 
   async function changeAnalysisMode(nextMode) {
@@ -180,6 +193,7 @@ export async function settingsPage(main, go) {
 
     const rowFor = (key, label) => {
       const n = nudges[key] || { on: false, at: key === "lunch" ? "15:00" : "21:30" };
+      const lblSpan = h("span", `${label} by ${n.at}`);
       const chk = h("input", {
         type: "checkbox",
         checked: !!n.on,
@@ -194,15 +208,17 @@ export async function settingsPage(main, go) {
         onchange: saveNudge,
       });
       async function saveNudge() {
+        const atVal = timeInp.value || n.at;
+        lblSpan.textContent = `${label} by ${atVal}`;
         try {
-          const next = { ...nudges, [key]: { on: chk.checked, at: timeInp.value || n.at } };
+          const next = { ...nudges, [key]: { on: chk.checked, at: atVal } };
           const res = await patch("/settings", { nudges: next });
           state.settings = res.data;
           toast("Reminder saved.");
         } catch (err) { fail(err); }
       }
       return h("div.list-row", { style: { flexWrap: "wrap" } },
-        h("label.row.grow", { style: { cursor: "pointer", minHeight: "44px" } }, chk, h("span", `${label} by ${n.at}`)),
+        h("label.row.grow", { style: { cursor: "pointer", minHeight: "44px" } }, chk, lblSpan),
         timeInp,
       );
     };
@@ -245,22 +261,25 @@ export async function settingsPage(main, go) {
           if (!groups.has(d)) groups.set(d, []);
           groups.get(d).push(c);
         }
-        body = h("div.stack", [...groups.entries()].map(([day, list]) =>
-          h("div.stack-sm",
-            h("span.field-label", dayLabel(day, tz)),
-            h("div.list-panel", list.map((c) =>
-              h("div.list-row", { style: { flexWrap: "wrap" } },
-                h("div.grow",
-                  h("strong", c.title || c.object),
-                  h("div.hint", `${c.summary || c.kind} · ${actorLabel(c.actor)} · ${clockTime(c.at, tz)}${c.undone ? " · undone" : ""}`),
-                ),
-                c.can_undo && !c.undone
-                  ? btn("Undo", async () => { await undoChange(c.id); loadAll(); }, "ghost sm", "undo")
-                  : null,
-              )
-            )),
-          )
-        ));
+        body = h("div.stack",
+          [...groups.entries()].map(([day, list]) =>
+            h("div.stack-sm",
+              h("span.field-label", dayLabel(day, tz)),
+              h("div.list-panel", list.map((c) =>
+                h("div.list-row", { style: { flexWrap: "wrap" } },
+                  h("div.grow",
+                    h("strong", c.title || c.object),
+                    h("div.hint", `${c.summary || c.kind} · ${actorLabel(c.actor)} · ${clockTime(c.at, tz)}${c.undone ? " · undone" : ""}`),
+                  ),
+                  c.can_undo && !c.undone
+                    ? btn("Undo", async () => { await undoChange(c.id); loadAll(); }, "ghost sm", "undo")
+                    : null,
+                )
+              )),
+            )
+          ),
+          changesCursor ? h("div", btn("Show more", loadMoreChanges, "ghost sm")) : null,
+        );
       }
     } else {
       body = trash.length

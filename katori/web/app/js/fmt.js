@@ -1,19 +1,19 @@
-// Formatting rules, nutrient metadata, time/date helpers, confidence dots, and bowl rings.
-// Matches PRODUCT.md and BRAND.md exactly; never computes totals client-side.
+// Formatting rules, nutrient metadata, natural pluralization, time/date helpers, confidence dots, and bowl rings.
+// Matches PRODUCT.md and BRAND.md; never computes meal/day totals client-side.
 
 export const NUTRIENTS = [
-  { key: "kcal", label: "Calories", unit: "kcal", whole: true, core: true },
-  { key: "protein_g", label: "Protein", unit: "g", whole: false, core: true },
-  { key: "carbs_g", label: "Carbs", unit: "g", whole: false, core: true },
-  { key: "fat_g", label: "Fat", unit: "g", whole: false, core: true },
-  { key: "fibre_g", label: "Fibre", unit: "g", whole: false },
-  { key: "sugar_g", label: "Sugar", unit: "g", whole: false },
-  { key: "sodium_mg", label: "Sodium", unit: "mg", whole: true },
-  { key: "iron_mg", label: "Iron", unit: "mg", whole: false },
-  { key: "calcium_mg", label: "Calcium", unit: "mg", whole: true },
-  { key: "b12_ug", label: "Vitamin B12", unit: "µg", whole: false },
-  { key: "vitd_ug", label: "Vitamin D", unit: "µg", whole: false },
-  { key: "water_g", label: "Water", unit: "ml", whole: true },
+  { key: "kcal", label: "Calories", inlineLabel: "calories", unit: "kcal", whole: true, core: true },
+  { key: "protein_g", label: "Protein", inlineLabel: "protein", unit: "g", whole: false, core: true },
+  { key: "carbs_g", label: "Carbs", inlineLabel: "carbs", unit: "g", whole: false, core: true },
+  { key: "fat_g", label: "Fat", inlineLabel: "fat", unit: "g", whole: false, core: true },
+  { key: "fibre_g", label: "Fibre", inlineLabel: "fibre", unit: "g", whole: false },
+  { key: "sugar_g", label: "Sugar", inlineLabel: "sugar", unit: "g", whole: false },
+  { key: "sodium_mg", label: "Sodium", inlineLabel: "sodium", unit: "mg", whole: true },
+  { key: "iron_mg", label: "Iron", inlineLabel: "iron", unit: "mg", whole: false },
+  { key: "calcium_mg", label: "Calcium", inlineLabel: "calcium", unit: "mg", whole: true },
+  { key: "b12_ug", label: "Vitamin B12", inlineLabel: "vitamin B12", unit: "µg", whole: false },
+  { key: "vitd_ug", label: "Vitamin D", inlineLabel: "vitamin D", unit: "µg", whole: false },
+  { key: "water_g", label: "Water", inlineLabel: "water", unit: "ml", whole: true },
 ];
 
 export const NUTRIENT_MAP = Object.fromEntries(NUTRIENTS.map((n) => [n.key, n]));
@@ -28,11 +28,71 @@ export const SLOTS = [
 ];
 export const SLOT_LABEL = Object.fromEntries(SLOTS);
 
+const UNIT_PLURAL = {
+  piece: "pieces",
+  slice: "slices",
+  katori: "katoris",
+  bowl: "bowls",
+  glass: "glasses",
+  cup: "cups",
+  plate: "plates",
+  serving: "servings",
+  tbsp: "tbsp",
+  tsp: "tsp",
+  g: "g",
+};
+
+// Indian kitchen dishes stay uninflected after a number per PRODUCT.md ("2 roti").
+const INVARIANT_FOODS = new Set([
+  "roti", "chapati", "phulka", "paratha", "puri", "poori", "naan", "kulcha", "bhakri",
+  "thepla", "idli", "dosa", "uttapam", "vada", "samosa", "pakora", "kachori", "dhokla",
+  "chilla", "cheela", "poha", "upma", "dal", "khichdi", "sabzi", "paneer", "tofu", "dahi",
+]);
+
+export function pluralizeUnit(unit, count) {
+  if (!unit) return "";
+  if (count == null || Number(count) === 1) return unit;
+  return UNIT_PLURAL[unit] || unit;
+}
+
+function pluralizeWord(word) {
+  const lower = word.toLowerCase();
+  if (!lower || INVARIANT_FOODS.has(lower) || lower.endsWith("s")) return word;
+  if (/(?:sh|ch|x|z)$/.test(lower)) return word + "es";
+  if (/[^aeiou]y$/.test(lower)) return word.slice(0, -1) + "ies";
+  return word + "s";
+}
+
+export function pluralizeFoodName(name, count, { preserveCase = false } = {}) {
+  const raw = (name || "").trim();
+  const base = preserveCase ? raw : raw.toLowerCase();
+  if (!base || count == null || Number(count) === 1) return base;
+  // Inverted USDA names like "Egg, boiled" -> "eggs, boiled"
+  const commaIdx = base.indexOf(",");
+  if (commaIdx > 0) {
+    const head = base.slice(0, commaIdx).trim();
+    const tail = base.slice(commaIdx);
+    const parts = head.split(/\s+/);
+    parts[parts.length - 1] = pluralizeWord(parts[parts.length - 1]);
+    return parts.join(" ") + tail;
+  }
+  const parts = base.split(/\s+/);
+  const last = parts[parts.length - 1];
+  if (INVARIANT_FOODS.has(last.toLowerCase())) return base;
+  parts[parts.length - 1] = pluralizeWord(last);
+  return parts.join(" ");
+}
+
 export function num(v) {
   if (v === null || v === undefined || Number.isNaN(Number(v))) return "";
   const n = Number(v);
   if (Number.isInteger(n)) return String(n);
   return String(Number(n.toFixed(2))).replace(/\.0+$/, "");
+}
+
+export function wholeNum(v) {
+  if (v === null || v === undefined || Number.isNaN(Number(v))) return "";
+  return String(Math.round(Number(v)));
 }
 
 export function kcalText(v, unknownCount = 0) {
@@ -41,41 +101,40 @@ export function kcalText(v, unknownCount = 0) {
   return unknownCount > 0 ? `at least ${base}` : base;
 }
 
-export function proteinText(v, unknownCount = 0) {
+export function proteinText(v, unknownCount = 0, { whole = false } = {}) {
   if (v === null || v === undefined) return "protein unknown";
-  const base = `${num(v)} g protein`;
+  const formatted = whole ? wholeNum(v) : num(v);
+  const base = `${formatted} g protein`;
   return unknownCount > 0 ? `at least ${base}` : base;
 }
 
-export function amountWithUnit(key, val) {
+export function amountWithUnit(key, val, { whole = false } = {}) {
   const meta = NUTRIENT_MAP[key];
   if (val === null || val === undefined) return "unknown";
-  const formatted = meta?.whole ? String(Math.round(val)) : num(val);
+  const formatted = (whole || meta?.whole) ? String(Math.round(val)) : num(val);
   return meta ? `${formatted} ${meta.unit}` : formatted;
 }
 
-export function formatNutrient(key, val, unknownCount = 0) {
+export function formatNutrient(key, val, unknownCount = 0, opts = {}) {
   if (val === null || val === undefined) return "unknown";
-  const base = amountWithUnit(key, val);
+  const base = amountWithUnit(key, val, opts);
   return unknownCount > 0 ? `at least ${base}` : base;
 }
 
 export function itemQtyInline(item) {
-  // PRODUCT.md: "piece" is left out in lists ("2 roti", not "2 pieces roti"); others written ("1 katori dal tadka").
   const nm = item.name || "";
   if (item.count != null && item.unit) {
-    if (item.unit === "piece") return `${num(item.count)} ${nm.toLowerCase()}`;
+    if (item.unit === "piece") return `${num(item.count)} ${pluralizeFoodName(nm, item.count)}`;
     if (item.unit === "g") return `${num(item.grams)} g ${nm.toLowerCase()}`;
-    return `${num(item.count)} ${item.unit} ${nm.toLowerCase()}`;
+    return `${num(item.count)} ${pluralizeUnit(item.unit, item.count)} ${nm.toLowerCase()}`;
   }
   if (item.grams != null) return `${nm} (${num(item.grams)} g)`;
   return nm;
 }
 
 export function itemSubtitle(item) {
-  // PRODUCT.md: "2 piece · 90 g", "1 katori · 150 g", or "150 g" when unit is null
   if (item.count != null && item.unit && item.unit !== "g") {
-    return `${num(item.count)} ${item.unit} · ${num(item.grams)} g`;
+    return `${num(item.count)} ${pluralizeUnit(item.unit, item.count)} · ${num(item.grams)} g`;
   }
   return `${num(item.grams)} g`;
 }
@@ -88,13 +147,13 @@ export function mealFoodsSummary(meal) {
   return meal.title || SLOT_LABEL[meal.slot] || "Meal";
 }
 
-export function mealNutrientsSummary(meal) {
+export function mealNutrientsSummary(meal, { whole = false } = {}) {
   const k = meal.totals?.kcal;
   const p = meal.totals?.protein_g;
   const uk = meal.unknown?.kcal || 0;
   const up = meal.unknown?.protein_g || 0;
   if (k === null && p === null) return "nutrients unknown";
-  return `${kcalText(k, uk)} · ${proteinText(p, up)}`;
+  return `${kcalText(k, uk)} · ${proteinText(p, up, { whole })}`;
 }
 
 // ---- Time and date formatting in server timezone (settings.tz)
@@ -255,7 +314,7 @@ export function confidenceDot(level) {
   return wrap;
 }
 
-export function ringSvg({ value, max, beet = false, size = 96 }) {
+export function ringSvg({ value, max, beet = false, size = 76 }) {
   const ns = "http://www.w3.org/2000/svg";
   const vb = 104;
   const r = 42;
@@ -294,7 +353,6 @@ export function ringSvg({ value, max, beet = false, size = 96 }) {
     arc.setAttribute("stroke-dashoffset", circ.toFixed(2));
     arc.style.opacity = "0";
   } else {
-    // Start slightly unfilled and animate once over 400 ms unless reduced-motion is active.
     const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
     if (reduced) {
       arc.setAttribute("stroke-dashoffset", targetOffset.toFixed(2));

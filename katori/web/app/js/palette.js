@@ -40,7 +40,7 @@ export function openPalette(go) {
       h("button.list-row-btn", {
         type: "button",
         style: i === idx ? { background: "var(--hover)" } : undefined,
-        onmouseenter: () => { idx = i; renderList(); },
+        onmousemove: () => { if (idx !== i) { idx = i; renderList(); } },
         onclick: () => { dlg.close(); it.run(); },
       },
         h("div.row.grow",
@@ -98,7 +98,8 @@ export function openPalette(go) {
   }, 140);
 
   input.addEventListener("input", search);
-  input.addEventListener("keydown", (e) => {
+  const body = h("div.stack-sm", input, listEl);
+  body.addEventListener("keydown", (e) => {
     if (e.key === "ArrowDown") {
       e.preventDefault();
       idx = (idx + 1) % Math.max(shown.length, 1);
@@ -118,7 +119,7 @@ export function openPalette(go) {
   renderList();
   const dlg = dialog({
     title: "Jump to…",
-    body: h("div.stack-sm", input, listEl),
+    body,
     initialFocus: () => input,
   });
   return dlg;

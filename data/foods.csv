@@ -12,12 +12,9 @@ usda:172673,"Bread, egg",,baked,prepared,egg,287,9.5,47.8,6,2.3,1.78,380,3.04,93
 usda:172674,"Bread, egg, toasted",,baked,cooked,egg,315,10.5,52.6,6.6,2.5,1.94,417,3.34,102,0.11,0.5,28.3,usda_sr_legacy_2018-04
 usda:174091,"Bread, french or vienna, whole wheat",,baked,prepared,veg,239,8.33,49.1,1.04,4.2,0,375,0.75,42,0,0,39.81,usda_sr_legacy_2018-04
 usda:174913,"Bread, Italian",,baked,prepared,veg,259,9.49,48.11,2.73,2.1,4.69,618,3.45,105,0,0,37.54,usda_sr_legacy_2018-04
-usda:2758995,"Bread, multigrain",multigrain bread,baked,prepared,veg,271,12.9,43.9,4.84,5.9,6.89,400,2.41,106,,0,36.4,usda_foundation_2026-10
 usda:172678,"Bread, oatmeal",,baked,prepared,veg,269,8.4,48.5,4.4,4,8.14,447,2.7,66,0.03,0,36.7,usda_sr_legacy_2018-04
 usda:172679,"Bread, oatmeal, toasted",,baked,cooked,veg,292,9.2,52.7,4.8,4.3,8.84,486,2.94,72,0.02,0,31.2,usda_sr_legacy_2018-04
 usda:167935,"Bread, pan dulce, sweet yeast bread",,baked,prepared,egg,367,9.42,56.38,11.58,2.3,12.5,228,2.87,86,0.11,0,21.54,usda_sr_legacy_2018-04
-usda:174915,"Bread, pita, white",pita bread|white pita,baked,prepared,veg,275,9.1,55.7,1.2,2.2,1.3,536,2.62,86,0,0,32.1,usda_sr_legacy_2018-04
-usda:174916,"Bread, pita, whole wheat",whole wheat pita,baked,prepared,veg,262,9.8,55.89,1.71,6.1,2.87,421,3.06,15,0,0,30.6,usda_sr_legacy_2018-04
 usda:167943,"Bread, potato",,baked,prepared,veg,266,12.5,47.07,3.13,6.3,9.38,375,2.25,188,0.15,0.1,33.55,usda_sr_legacy_2018-04
 usda:174917,"Bread, protein (includes gluten)",,baked,prepared,veg,245,12.1,43.8,2.2,3,1.44,404,4.15,124,0,0,40,usda_sr_legacy_2018-04
 usda:174918,"Bread, pumpernickel",,baked,prepared,veg,250,8.7,47.5,3.1,6.5,0.53,596,2.87,68,0,0,37.9,usda_sr_legacy_2018-04
@@ -30,10 +27,9 @@ usda:174929,"Bread, sticks, plain",,baked,prepared,veg,412,12,68.4,9.5,3,1.26,71
 usda:172686,"Bread, wheat",,baked,prepared,veg,274,10.67,47.54,4.53,4,5.73,473,3.6,125,0,0,35.25,usda_sr_legacy_2018-04
 usda:171850,"Bread, wheat, sprouted",,baked,prepared,veg,188,13.16,33.88,0,5.3,2.63,474,1.89,0,0,0,50.88,usda_sr_legacy_2018-04
 usda:171851,"Bread, wheat, sprouted, toasted",,baked,cooked,veg,205,14.3,36.82,0,5.7,2.86,515,2.06,0,0,0,46.61,usda_sr_legacy_2018-04
-usda:172687,"Bread, wheat, toasted",,baked,cooked,veg,313,12.96,55.77,4.27,4.7,6.42,601,4.09,165,0,0,24.23,usda_sr_legacy_2018-04
-usda:2758993,"Bread, white",white bread|bread|bread slice,baked,prepared,veg,263,9.5,50,2.84,2.2,7.4,420,4.06,288,,0,35.6,usda_foundation_2026-10
-usda:2758994,"Bread, whole wheat",brown bread|whole wheat bread|atta bread,baked,prepared,veg,261,12.9,44.5,3.5,5.9,5.65,408,2.78,132,,0,37,usda_foundation_2026-10
-usda:172796,"Burger bun, plain",burger bun|hotdog bun|bun,baked,prepared,veg,279,9.77,50.12,3.91,1.8,7.28,494,3.43,144,0.2,0,34.34,usda_sr_legacy_2018-04
+usda:2758994,Brown bread (whole wheat),"brown bread|whole wheat bread|atta bread|bread, whole wheat",baked,prepared,veg,261,12.9,44.5,3.5,5.9,5.65,408,2.78,132,,0,37,usda_foundation_2026-10
+usda:172689,Brown toast (whole wheat),"brown toast|whole wheat toast|brown bread toast|bread, whole-wheat, commercially prepared, toasted",baked,cooked,veg,306,16.27,51.16,4.07,7.5,5.77,565,2.96,130,0,0,24.25,usda_sr_legacy_2018-04
+usda:172796,Burger bun,"hotdog bun|bun|burger bun, plain",baked,prepared,veg,279,9.77,50.12,3.91,1.8,7.28,494,3.43,144,0.2,0,34.34,usda_sr_legacy_2018-04
 usda:172711,"Cake, cheesecake, commercially prepared",,baked,prepared,egg,321,5.5,25.5,22.5,0.4,21.8,438,0.63,51,0.17,0.5,45.6,usda_sr_legacy_2018-04
 usda:174939,"Cake, fruitcake, commercially prepared",,baked,prepared,egg,324,2.9,61.6,9.1,3.7,27.42,101,2.07,33,0.01,0,25.3,usda_sr_legacy_2018-04
 usda:174943,"Cake, snack cakes, creme-filled, sponge",,baked,prepared,egg,374,3.47,64.03,11.54,1,37.3,470,1.36,24,0.19,0.1,19.6,usda_sr_legacy_2018-04
@@ -73,7 +69,6 @@ usda:172751,"Croutons, plain",,baked,prepared,veg,407,11.9,73.5,6.6,5.1,,698,4.0
 usda:172752,"Croutons, seasoned",,baked,prepared,veg,465,10.8,63.5,18.3,5,4.41,1333,2.82,96,0.14,0,3.6,usda_sr_legacy_2018-04
 usda:172754,"Danish pastry, cheese",,baked,prepared,egg,374,8,37.2,21.9,1,6.95,417,1.8,35,0.2,0,31.4,usda_sr_legacy_2018-04
 usda:172753,"Danish pastry, cinnamon, enriched",,baked,prepared,egg,403,7,44.6,22.4,1.3,19.78,414,1.96,71,0.1,0,24.3,usda_sr_legacy_2018-04
-usda:172793,"Dinner roll (pav bun), plain",pav|ladi pav|dinner roll,baked,prepared,veg,310,10.86,52.04,6.47,2,5.55,467,3.72,178,0.13,0,28.44,usda_sr_legacy_2018-04
 usda:172756,"Doughnuts, french crullers, glazed",,baked,prepared,egg,412,3.1,59.5,18.3,1.2,35.11,345,2.42,26,0.05,0,17.9,usda_sr_legacy_2018-04
 usda:174093,"English muffins, whole grain white",,baked,prepared,veg,245,7.02,50.17,1.75,3.5,1.75,386,2.53,140,0,0,39.48,usda_sr_legacy_2018-04
 usda:167945,"Focaccia, Italian flatbread, plain",,baked,prepared,veg,249,8.77,35.82,7.89,1.8,1.75,561,3.16,35,0,0,45.91,usda_sr_legacy_2018-04
@@ -85,14 +80,17 @@ usda:172767,"Muffins, blueberry, toaster-type",,baked,prepared,egg,313,4.6,53.3,
 usda:175002,"Muffins, corn, commercially prepared",,baked,prepared,egg,305,5.9,51,8.4,3.4,17.78,385,2.81,74,0.09,0,32.6,usda_sr_legacy_2018-04
 usda:172761,"Muffins, English, wheat",,baked,prepared,veg,223,8.7,44.8,2,4.6,1.56,353,2.87,178,0,0,42.3,usda_sr_legacy_2018-04
 usda:172762,"Muffins, English, whole-wheat",,baked,prepared,veg,203,8.8,40.4,2.1,6.7,8.09,364,2.45,265,0,0,45.7,usda_sr_legacy_2018-04
-usda:171845,"Naan, plain, commercial",packaged naan,baked,prepared,veg,291,9.62,50.43,5.65,2.2,3.55,465,3.25,84,,,32.6,usda_sr_legacy_2018-04
-usda:174077,"Naan, whole wheat, commercial",packaged whole wheat naan,baked,prepared,veg,286,10.2,46.21,6.7,4.8,3.4,467,1.73,59,0,0,34.9,usda_sr_legacy_2018-04
-usda:174076,"Paratha, whole wheat, commercial",frozen paratha|packaged paratha,baked,prepared,veg,326,6.36,45.35,13.2,9.6,4.15,452,1.61,25,0,0,33.5,usda_sr_legacy_2018-04
+usda:2758995,Multigrain bread,"bread, multigrain",baked,prepared,veg,271,12.9,43.9,4.84,5.9,6.89,400,2.41,106,,0,36.4,usda_foundation_2026-10
+usda:171845,Packaged plain naan,"packaged naan|naan, plain, commercial",baked,prepared,veg,291,9.62,50.43,5.65,2.2,3.55,465,3.25,84,,,32.6,usda_sr_legacy_2018-04
+usda:171844,Packaged plain roti,"roti (chapati), plain, commercial",baked,prepared,veg,297,11.25,46.36,7.45,4.9,2.72,409,3.01,93,,,33,usda_sr_legacy_2018-04
+usda:174077,Packaged whole wheat naan,"naan, whole wheat, commercial",baked,prepared,veg,286,10.2,46.21,6.7,4.8,3.4,467,1.73,59,0,0,34.9,usda_sr_legacy_2018-04
+usda:174076,Packaged whole wheat paratha,"frozen paratha|packaged paratha|paratha, whole wheat, commercial",baked,prepared,veg,326,6.36,45.35,13.2,9.6,4.15,452,1.61,25,0,0,33.5,usda_sr_legacy_2018-04
+usda:174075,Packaged whole wheat roti,"packaged roti|frozen chapati|roti (chapati), whole wheat, commercial",baked,prepared,veg,299,7.85,46.13,9.2,9.7,2.93,298,2.2,36,0,0,35.43,usda_sr_legacy_2018-04
+usda:172793,Pav bun,"pav|ladi pav|dinner roll|dinner roll (pav bun), plain",baked,prepared,veg,310,10.86,52.04,6.47,2,5.55,467,3.72,178,0.13,0,28.44,usda_sr_legacy_2018-04
 usda:172791,Phyllo dough,,baked,prepared,veg,299,7.1,52.6,6,1.9,0.18,483,3.21,11,0,0,32.6,usda_sr_legacy_2018-04
 usda:172777,"Pie, banana cream, prepared from recipe",,baked,prepared,egg,269,4.4,32.9,13.6,0.7,12.06,240,1.04,75,0.25,0.8,47.9,usda_sr_legacy_2018-04
 usda:172778,"Pie, blueberry, commercially prepared",,baked,prepared,veg,232,1.8,34.9,10,1,9.89,287,0.3,8,0.01,0,52.5,usda_sr_legacy_2018-04
 usda:172780,"Pie, cherry, commercially prepared",,baked,prepared,veg,260,2,39.8,11,0.8,14.29,246,0.48,12,0.01,0,46.2,usda_sr_legacy_2018-04
-usda:175016,"Pie, coconut creme, commercially prepared",,baked,prepared,veg,298,2.1,37.3,16.6,1.3,18.52,204,0.8,29,0.12,0.2,43.2,usda_sr_legacy_2018-04
 usda:172783,"Pie, egg custard, commercially prepared",,baked,prepared,egg,210,5.5,20.8,11.6,1.6,11.58,275,0.58,80,0.43,0.8,60.9,usda_sr_legacy_2018-04
 usda:172784,"Pie, fried pies, fruit",,baked,cooked,veg,316,3,42.6,16.1,2.6,21.4,333,1.22,22,0.08,0,37.6,usda_sr_legacy_2018-04
 usda:175019,"Pie, mince, prepared from recipe",,baked,prepared,non-veg,289,2.6,48,10.8,2.6,28.31,254,1.49,22,0,0,37.4,usda_sr_legacy_2018-04
@@ -108,12 +106,15 @@ usda:172794,"Rolls, dinner, whole-wheat",,baked,prepared,veg,266,8.7,51.1,4.7,7.
 usda:172795,"Rolls, french",,baked,prepared,veg,277,8.6,50.2,4.3,3.2,0.31,574,2.71,91,0,0,34.8,usda_sr_legacy_2018-04
 usda:175031,"Rolls, hard (includes kaiser)",,baked,prepared,veg,293,9.9,52.7,4.3,2.3,1.77,544,3.28,95,0,0,31,usda_sr_legacy_2018-04
 usda:168126,"Rolls, pumpernickel",,baked,prepared,veg,276,10.8,51.87,2.8,5.4,0.4,492,2.78,67,0,0,32,usda_sr_legacy_2018-04
-usda:171844,"Roti (chapati), plain, commercial",packaged plain roti,baked,prepared,veg,297,11.25,46.36,7.45,4.9,2.72,409,3.01,93,,,33,usda_sr_legacy_2018-04
-usda:174075,"Roti (chapati), whole wheat, commercial",packaged roti|frozen chapati,baked,prepared,veg,299,7.85,46.13,9.2,9.7,2.93,298,2.2,36,0,0,35.43,usda_sr_legacy_2018-04
 usda:175032,"Strudel, apple",,baked,prepared,egg,274,3.3,41.1,11.2,2.2,25.75,135,0.42,15,0.22,0,43.5,usda_sr_legacy_2018-04
 usda:172800,"Taco shells, baked",,baked,cooked,veg,476,6.41,63.49,21.79,6.7,1.5,324,1.64,100,0,0,6.4,usda_sr_legacy_2018-04
+usda:174925,Toast (white bread),"toast|white toast|plain toast|bread toast|toasted bread|bread, white, commercially prepared, toasted",baked,cooked,veg,290,9,54.5,4,2.9,6.2,537,3.33,119,0.02,0,30.4,usda_sr_legacy_2018-04
 usda:2758997,"Tortilla, corn, shelf stable",,baked,prepared,veg,215,4.31,44.2,2.31,4.5,4.02,34.9,0.79,35.2,,0,48.4,usda_foundation_2026-10
 usda:2758996,"Tortilla, wheat flour, shelf stable",,baked,prepared,veg,299,7.88,50.3,7.39,2.6,3.71,730,3.43,138,,0,31.8,usda_foundation_2026-10
+usda:2758993,White bread,"bread|bread slice|bread, white",baked,prepared,veg,263,9.5,50,2.84,2.2,7.4,420,4.06,288,,0,35.6,usda_foundation_2026-10
+usda:174915,White pita bread,"pita bread|white pita|bread, pita, white",baked,prepared,veg,275,9.1,55.7,1.2,2.2,1.3,536,2.62,86,0,0,32.1,usda_sr_legacy_2018-04
+usda:174916,Whole wheat pita bread,"whole wheat pita|bread, pita, whole wheat",baked,prepared,veg,262,9.8,55.89,1.71,6.1,2.87,421,3.06,15,0,0,30.6,usda_sr_legacy_2018-04
+usda:173469,Apple cider vinegar,"seb ka sirka|vinegar, apple cider",condiments,prepared,veg,21,0,0.93,0,0,0.4,5,0.2,7,0,0,93.81,usda_sr_legacy_2018-04
 usda:171832,"Dip, bean, original flavor",,condiments,prepared,veg,119,5.44,15.89,3.7,4.9,0.99,443,1.6,26,0,0,72.95,usda_sr_legacy_2018-04
 usda:174068,"Dip, salsa con queso, cheese and salsa- medium",,condiments,prepared,veg,143,3.14,11.14,9.51,0.7,1.95,796,0.14,98,0.25,0,73.72,usda_sr_legacy_2018-04
 usda:2758988,"Dressing, Ranch",,condiments,prepared,egg,438,1.31,7.56,44.7,,,,,,,0,44,usda_foundation_2026-10
@@ -136,13 +137,13 @@ usda:174542,"Sauce, white, thin, prepared-from-recipe, with butter",,condiments,
 usda:171610,"Sauce, worcestershire",,condiments,prepared,non-veg,77,0,19.17,0,0,10.03,1300,5.3,107,0,0,78.54,usda_sr_legacy_2018-04
 usda:174277,Soy sauce,soya sauce,condiments,prepared,veg,53,8.14,4.93,0.57,0.8,0.4,5493,1.45,33,0,0,71.15,usda_sr_legacy_2018-04
 usda:168556,Tomato ketchup,ketchup|sauce,condiments,prepared,veg,101,1.04,27.4,0.1,0.3,21.27,907,0.35,15,0,0,68.51,usda_sr_legacy_2018-04
-usda:173469,"Vinegar, apple cider",apple cider vinegar|seb ka sirka,condiments,prepared,veg,21,0,0.93,0,0,0.4,5,0.2,7,0,0,93.81,usda_sr_legacy_2018-04
-usda:172237,"Vinegar, white distilled",vinegar|sirka|white vinegar,condiments,prepared,veg,18,0,0.04,0,0,0.04,2,0.03,6,0,0,94.78,usda_sr_legacy_2018-04
 usda:171831,Wasabi,,condiments,prepared,veg,292,2.23,46.13,10.9,6.1,13.2,3390,0.5,41,0,0,31.7,usda_sr_legacy_2018-04
+usda:172237,White vinegar,"vinegar|sirka|vinegar, white distilled",condiments,prepared,veg,18,0,0.04,0,0,0.04,2,0.03,6,0,0,94.78,usda_sr_legacy_2018-04
+usda:1999631,Almond milk,"almond milk, unsweetened",dairy,prepared,veg,14.6,0.56,0.34,1.22,0,0,59.6,0.29,173,0.34,0.93,97.4,usda_foundation_2026-10
 usda:174820,"Almond milk, chocolate, ready-to-drink",,dairy,prepared,veg,50,0.63,9.38,1.25,0.4,8.75,71,0.53,188,1.25,1,88.43,usda_sr_legacy_2018-04
 usda:168751,"Almond milk, sweetened, vanilla flavor, ready-to-drink",,dairy,prepared,veg,38,0.42,6.59,1.04,0.4,6.25,63,0.3,188,1.25,1,91.8,usda_sr_legacy_2018-04
-usda:1999631,"Almond milk, unsweetened",almond milk,dairy,prepared,veg,14.6,0.56,0.34,1.22,0,0,59.6,0.29,173,0.34,0.93,97.4,usda_foundation_2026-10
-usda:172225,"Buttermilk, fluid, whole",plain buttermilk,dairy,prepared,veg,62,3.21,4.88,3.31,0,4.88,105,0.03,115,0.46,1.3,87.91,usda_sr_legacy_2018-04
+usda:171280,Buffalo milk,"bhains ka doodh|full cream doodh|milk, indian buffalo, fluid",dairy,prepared,veg,97,3.75,5.18,6.89,0,,52,0.12,169,0.36,,83.39,usda_sr_legacy_2018-04
+usda:173414,Cheddar cheese,"cheese|cheese slice|cheese, cheddar",dairy,prepared,veg,403,22.87,3.37,33.31,0,0.48,653,0.14,710,1.1,0.6,36.75,usda_sr_legacy_2018-04
 usda:170856,"Cheese food, cold pack, American",,dairy,prepared,veg,331,19.66,8.32,24.46,0,,966,0.84,497,1.28,,43.12,usda_sr_legacy_2018-04
 usda:171252,"Cheese food, pasteurized process, American, vitamin D fortified",,dairy,prepared,veg,330,16.86,8.56,25.63,0,5.59,1284,0.26,682,1.33,2.5,44,usda_sr_legacy_2018-04
 usda:171289,"Cheese product, pasteurized process, American, vitamin D fortified",,dairy,prepared,veg,307,16.09,8.85,23.06,0,6.24,1279,0.95,1375,1.52,6.5,45.07,usda_sr_legacy_2018-04
@@ -152,16 +153,13 @@ usda:172176,"Cheese, brick",,dairy,prepared,veg,371,23.24,2.79,29.68,0,0.51,560,
 usda:172177,"Cheese, brie",,dairy,prepared,veg,334,20.75,0.45,27.68,0,0.45,629,0.5,184,1.65,0.5,48.42,usda_sr_legacy_2018-04
 usda:172178,"Cheese, camembert",,dairy,prepared,veg,300,19.8,0.46,24.26,0,0.46,842,0.33,388,1.3,0.4,51.8,usda_sr_legacy_2018-04
 usda:173413,"Cheese, caraway",,dairy,prepared,veg,376,25.18,3.06,29.2,0,,690,0.64,673,0.27,,39.28,usda_sr_legacy_2018-04
-usda:173414,"Cheese, cheddar",cheddar cheese|cheese|cheese slice,dairy,prepared,veg,403,22.87,3.37,33.31,0,0.48,653,0.14,710,1.1,0.6,36.75,usda_sr_legacy_2018-04
 usda:170899,"Cheese, cheddar, sharp, sliced",,dairy,prepared,veg,410,24.25,2.13,33.82,0,0.27,644,0.16,711,0.88,1,36.15,usda_sr_legacy_2018-04
 usda:173415,"Cheese, cheshire",,dairy,prepared,veg,387,23.37,4.78,30.6,0,,700,0.21,643,0.83,,37.65,usda_sr_legacy_2018-04
 usda:173416,"Cheese, colby",,dairy,prepared,veg,394,23.76,2.57,32.11,0,0.52,604,0.76,685,0.83,0.6,38.2,usda_sr_legacy_2018-04
 usda:172179,"Cheese, cottage, creamed",,dairy,prepared,veg,98,11.12,3.38,4.3,0,2.67,315,0.07,83,0.43,0.1,79.79,usda_sr_legacy_2018-04
 usda:173417,"Cheese, cottage, low-fat (1%)",,dairy,prepared,veg,72,12.39,2.72,1.02,0,2.72,406,0.14,61,0.63,0,82.48,usda_sr_legacy_2018-04
-usda:173418,"Cheese, cream",cream cheese,dairy,prepared,veg,350,6.15,5.52,34.44,0,3.76,314,0.11,97,0.22,0,52.62,usda_sr_legacy_2018-04
 usda:746765,"Cheese, dry white, queso seco",,dairy,dry,veg,326,24.5,2.07,24.3,,0.43,1810,0.18,661,1.7,1.83,42.2,usda_foundation_2026-10
 usda:173419,"Cheese, edam",,dairy,prepared,veg,357,24.99,1.43,28.57,0,0,973,0.44,731,1.54,0.5,41,usda_sr_legacy_2018-04
-usda:173420,"Cheese, feta",feta cheese,dairy,prepared,veg,265,14.21,3.88,21.49,0,0,1139,0.65,493,1.69,0.4,55.22,usda_sr_legacy_2018-04
 usda:170843,"Cheese, fontina",,dairy,prepared,veg,389,25.6,1.55,31.14,0,1.55,800,0.23,550,1.68,0.6,37.92,usda_sr_legacy_2018-04
 usda:172223,"Cheese, fresh, queso fresco",queso fresco,dairy,raw,veg,299,18.09,2.98,23.82,0,2.32,751,0.2,566,1.68,2.7,51.42,usda_sr_legacy_2018-04
 usda:171240,"Cheese, gjetost",,dairy,prepared,veg,466,9.65,42.65,29.51,0,,600,0.52,400,2.42,,13.44,usda_sr_legacy_2018-04
@@ -176,8 +174,6 @@ usda:171288,"Cheese, Mexican blend",,dairy,prepared,veg,384,23.54,0.13,32.14,0,0
 usda:172201,"Cheese, mexican, queso anejo",,dairy,prepared,veg,373,21.44,4.63,29.98,0,4.63,1131,0.47,680,1.38,0.5,38.06,usda_sr_legacy_2018-04
 usda:170844,"Cheese, monterey",,dairy,prepared,veg,373,24.48,0.68,30.28,0,0.5,600,0.72,746,0.83,0.6,41.01,usda_sr_legacy_2018-04
 usda:329370,"Cheese, mozzarella, low moisture, part-skim",,dairy,prepared,veg,298,23.7,4.44,20.4,,1.81,699,0.2,693,1.65,,47.7,usda_foundation_2026-10
-usda:170847,"Cheese, mozzarella, part-skim",,dairy,prepared,veg,254,24.26,2.77,15.92,0,1.13,619,0.22,782,0.82,0.3,53.78,usda_sr_legacy_2018-04
-usda:170845,"Cheese, mozzarella, whole milk",mozzarella|mozzarella cheese,dairy,prepared,veg,299,22.17,2.4,22.14,0,0,486,0.44,505,2.28,0.4,50.01,usda_sr_legacy_2018-04
 usda:171245,"Cheese, muenster",,dairy,prepared,veg,368,23.41,1.12,30.04,0,1.12,628,0.41,717,1.47,0.6,41.77,usda_sr_legacy_2018-04
 usda:171246,"Cheese, neufchatel",,dairy,prepared,veg,253,9.15,3.59,22.78,0,3.19,334,0.13,117,0.3,,63.11,usda_sr_legacy_2018-04
 usda:325036,"Cheese, parmesan, grated",,dairy,prepared,veg,421,29.6,12.4,28,,0.07,1750,0.45,884,1.35,,22.8,usda_foundation_2026-10
@@ -193,40 +189,49 @@ usda:171250,"Cheese, roquefort",,dairy,prepared,veg,369,21.54,2,30.64,0,,1809,0.
 usda:746767,"Cheese, swiss",,dairy,prepared,veg,393,27,1.44,31,,0,185,0.13,890,3.02,0,37.6,usda_foundation_2026-10
 usda:170852,"Cheese, tilsit",,dairy,prepared,veg,340,24.41,1.88,25.98,0,,753,0.23,700,2.1,,42.86,usda_sr_legacy_2018-04
 usda:172224,"Cheese, white, queso blanco",,dairy,prepared,veg,310,20.38,2.53,24.31,,1.76,704,0.18,690,1.75,0.7,48.7,usda_sr_legacy_2018-04
+usda:171275,Condensed milk,"milkmaid|milk, sweetened condensed",dairy,canned,veg,321,7.91,54.4,8.7,0,54.4,127,0.19,284,0.44,0.2,27.16,usda_sr_legacy_2018-04
+usda:173418,Cream cheese,"cheese, cream",dairy,prepared,veg,350,6.15,5.52,34.44,0,3.76,314,0.11,97,0.22,0,52.62,usda_sr_legacy_2018-04
 usda:171255,"Cream, fluid, half and half",,dairy,prepared,veg,131,3.13,4.3,11.5,0,4.13,61,0.05,107,0.19,0,80.57,usda_sr_legacy_2018-04
-usda:170859,"Cream, heavy whipping",malai|fresh cream|heavy cream|cream,dairy,prepared,veg,340,2.84,2.84,36.08,0,2.92,27,0.1,66,0.16,1.6,57.71,usda_sr_legacy_2018-04
-usda:170857,"Cream, light (table cream)",light cream|table cream,dairy,prepared,veg,195,2.96,3.66,19.1,0,3.67,72,0.05,91,0.14,1.1,73.75,usda_sr_legacy_2018-04
 usda:171257,"Cream, sour, cultured",,dairy,prepared,veg,198,2.44,4.63,19.35,0,3.41,31,0.07,101,0.21,0,73.07,usda_sr_legacy_2018-04
+usda:171284,Curd (dahi),"dahi|curd|plain curd|yogurt|plain dahi|yogurt, plain, whole milk",dairy,prepared,veg,61,3.47,4.66,3.25,0,4.66,46,0.05,121,0.37,0.1,87.9,usda_sr_legacy_2018-04
+usda:170886,"Curd (dahi), low-fat","low fat dahi|toned dahi|low fat curd|yogurt, plain, low-fat",dairy,prepared,veg,63,5.25,7.04,1.55,0,7.04,70,0.08,183,0.56,0,85.07,usda_sr_legacy_2018-04
+usda:170887,"Curd (dahi), skim","yogurt, plain, skim milk",dairy,prepared,veg,56,5.73,7.68,0.18,0,7.68,77,0.09,199,0.61,0,85.23,usda_sr_legacy_2018-04
 usda:173461,Dulce de Leche,,dairy,prepared,veg,315,6.84,55.35,7.35,0,49.74,129,0.17,251,0.31,0.2,28.71,usda_sr_legacy_2018-04
 usda:171258,Eggnog,,dairy,prepared,egg,88,4.55,8.05,4.19,0,8.05,54,0.2,130,0.45,1.2,82.54,usda_sr_legacy_2018-04
+usda:171276,Evaporated milk,"milk, evaporated",dairy,canned,veg,134,6.81,10.04,7.56,0,10.04,106,0.19,261,0.16,2,74.04,usda_sr_legacy_2018-04
+usda:173420,Feta cheese,"cheese, feta",dairy,prepared,veg,265,14.21,3.88,21.49,0,0,1139,0.65,493,1.69,0.4,55.22,usda_sr_legacy_2018-04
+usda:170859,Fresh cream (malai),"malai|fresh cream|heavy cream|cream|cream, heavy whipping",dairy,prepared,veg,340,2.84,2.84,36.08,0,2.92,27,0.1,66,0.16,1.6,57.71,usda_sr_legacy_2018-04
+usda:171278,Goat milk,"milk, goat, fluid",dairy,prepared,veg,69,3.56,4.45,4.14,0,4.45,50,0.05,134,0.07,1.3,87.03,usda_sr_legacy_2018-04
+usda:171304,Greek yogurt (hung curd),"greek yogurt|hung curd|chakka dahi|yogurt, greek, plain, whole milk",dairy,prepared,veg,97,9,3.98,5,0,4,35,0,100,0.75,0,81.3,usda_sr_legacy_2018-04
+usda:170903,"Greek yogurt, low-fat","low fat greek yogurt|yogurt, greek, plain, low-fat",dairy,prepared,veg,73,9.95,3.94,1.92,0,3.56,34,0.04,115,0.52,0,83.56,usda_sr_legacy_2018-04
+usda:170894,"Greek yogurt, nonfat","yogurt, greek, plain, nonfat",dairy,prepared,veg,59,10.19,3.6,0.39,0,3.24,36,0.07,110,0.75,0,85.1,usda_sr_legacy_2018-04
 usda:172228,"Ice cream cone, chocolate covered, with nuts, flavors other than chocolate",,dairy,prepared,veg,354,5.21,34.38,21.88,1,25,94,0,63,0.36,0.1,37.43,usda_sr_legacy_2018-04
 usda:172227,Ice cream cookie sandwich,,dairy,prepared,veg,240,3.7,39.6,7.4,1.2,21.3,162,1.1,73,0.01,0,48.7,usda_sr_legacy_2018-04
 usda:172226,Ice cream sandwich,,dairy,prepared,veg,237,4.29,37.14,8.57,0,18.57,129,0.26,86,0.05,0,48.9,usda_sr_legacy_2018-04
 usda:171306,Ice cream sundae cone,,dairy,prepared,veg,254,3,28.89,14,1,21.26,115,0.36,60,0.35,0.1,53.31,usda_sr_legacy_2018-04
 usda:173466,"Ice cream, bar or stick, chocolate covered",,dairy,prepared,veg,331,4.1,24.5,24.1,0.8,18.3,68,0.29,119,0.49,0.2,46.3,usda_sr_legacy_2018-04
 usda:173465,"Ice cream, soft serve, chocolate",,dairy,prepared,veg,222,4.1,22.2,13,0.7,21.16,61,0.21,131,0.5,0.7,59.8,usda_sr_legacy_2018-04
+usda:170857,Light cream,"table cream|cream, light (table cream)",dairy,prepared,veg,195,2.96,3.66,19.1,0,3.67,72,0.05,91,0.14,1.1,73.75,usda_sr_legacy_2018-04
 usda:170890,"Milk dessert bar, frozen, made from lowfat milk",,dairy,frozen,veg,147,4.41,32,1.47,6.6,22.06,92,0.53,184,0.14,0.1,61.43,usda_sr_legacy_2018-04
-usda:173454,"Milk powder, whole, dry",milk powder|dry whole milk|khoya base,dairy,dry,veg,496,26.32,38.42,26.71,0,38.42,371,0.47,912,3.25,0.5,2.47,usda_sr_legacy_2018-04
 usda:170884,"Milk shakes, thick vanilla",,dairy,prepared,veg,112,3.86,17.75,3.03,0,17.75,95,0.1,146,0.52,1.2,74.45,usda_sr_legacy_2018-04
 usda:171274,"Milk, buttermilk, dried",,dairy,dried,veg,387,34.3,49,5.78,0,49,517,0.3,1184,3.82,0.5,2.97,usda_sr_legacy_2018-04
 usda:170874,"Milk, buttermilk, fluid, cultured, lowfat",,dairy,prepared,veg,40,3.31,4.79,1.07,0,5.36,148,0.05,116,0.22,0,90.13,usda_sr_legacy_2018-04
 usda:171277,"Milk, chocolate beverage, hot cocoa, homemade",,dairy,prepared,veg,77,3.52,10.74,2.34,1,9.66,44,0.42,114,0.49,1.1,82.45,usda_sr_legacy_2018-04
-usda:171276,"Milk, evaporated",evaporated milk,dairy,canned,veg,134,6.81,10.04,7.56,0,10.04,106,0.19,261,0.16,2,74.04,usda_sr_legacy_2018-04
 usda:170862,"Milk, filled, fluid, with lauric acid oil",,dairy,prepared,veg,63,3.33,4.74,3.4,0,4.74,57,0.05,128,0.34,0,87.73,usda_sr_legacy_2018-04
-usda:171278,"Milk, goat, fluid",,dairy,prepared,veg,69,3.56,4.45,4.14,0,4.45,50,0.05,134,0.07,1.3,87.03,usda_sr_legacy_2018-04
-usda:171280,"Milk, Indian buffalo, fluid",buffalo milk|bhains ka doodh|full cream doodh,dairy,prepared,veg,97,3.75,5.18,6.89,0,,52,0.12,169,0.36,,83.39,usda_sr_legacy_2018-04
+usda:746782,"Milk, full cream","milk|doodh|cow milk|whole milk|full cream milk|milk, whole (3.25% fat)",dairy,prepared,veg,60,3.27,4.63,3.2,,4.81,38,0,123,0.54,0.96,88.1,usda_foundation_2026-10
 usda:171266,"Milk, producer, fluid, 3.7% milkfat",,dairy,prepared,veg,64,3.28,4.65,3.66,0,,49,0.05,119,0.36,,87.69,usda_sr_legacy_2018-04
-usda:171267,"Milk, reduced fat (2%)",toned milk|toned doodh|low fat milk|2% milk,dairy,prepared,veg,50,3.3,4.8,1.98,0,5.06,47,0.02,120,0.53,1.2,89.21,usda_sr_legacy_2018-04
 usda:170882,"Milk, sheep, fluid",,dairy,prepared,veg,108,5.98,5.36,7,0,,44,0.1,193,0.71,,80.7,usda_sr_legacy_2018-04
-usda:171269,"Milk, skim (nonfat)",skim milk|double toned milk|fat free milk,dairy,prepared,veg,34,3.37,4.96,0.08,0,5.09,42,0.03,122,0.5,1.2,90.84,usda_sr_legacy_2018-04
-usda:171275,"Milk, sweetened condensed",condensed milk|milkmaid,dairy,canned,veg,321,7.91,54.4,8.7,0,54.4,127,0.19,284,0.44,0.2,27.16,usda_sr_legacy_2018-04
-usda:746782,"Milk, whole (3.25% fat)",milk|doodh|cow milk|whole milk|full cream milk,dairy,prepared,veg,60,3.27,4.63,3.2,,4.81,38,0,123,0.54,0.96,88.1,usda_foundation_2026-10
+usda:171269,"Milk, skim","skim milk|double toned milk|fat free milk|milk, skim (nonfat)",dairy,prepared,veg,34,3.37,4.96,0.08,0,5.09,42,0.03,122,0.5,1.2,90.84,usda_sr_legacy_2018-04
+usda:171267,"Milk, toned (2%)","toned milk|toned doodh|low fat milk|2% milk|milk, reduced fat (2%)",dairy,prepared,veg,50,3.3,4.8,1.98,0,5.06,47,0.02,120,0.53,1.2,89.21,usda_sr_legacy_2018-04
+usda:170845,Mozzarella cheese,"mozzarella|cheese, mozzarella, whole milk",dairy,prepared,veg,299,22.17,2.4,22.14,0,0,486,0.44,505,2.28,0.4,50.01,usda_sr_legacy_2018-04
+usda:170847,"Mozzarella cheese, part-skim","cheese, mozzarella, part-skim",dairy,prepared,veg,254,24.26,2.77,15.92,0,1.13,619,0.22,782,0.82,0.3,53.78,usda_sr_legacy_2018-04
 usda:170892,"Nutritional supplement for people with diabetes, liquid",,dairy,prepared,veg,88,4.4,11.88,3.08,2.2,2.64,92,1.98,110,0.66,1.1,79.74,usda_sr_legacy_2018-04
-usda:2257046,"Oat milk, unsweetened",oat milk,dairy,prepared,veg,48.3,0.8,5.1,2.75,0,2.32,42,0.26,148,0.51,1.7,90.6,usda_foundation_2026-10
+usda:2257046,Oat milk,"oat milk, unsweetened",dairy,prepared,veg,48.3,0.8,5.1,2.75,0,2.32,42,0.26,148,0.51,1.7,90.6,usda_foundation_2026-10
 own:paneer,Paneer,indian cottage cheese|chenna|chhena|malai paneer|raw paneer,dairy,prepared,veg,303,18.5,3.8,23.7,0,3.8,,,490,,,,own_estimate
+usda:172225,Plain buttermilk,"buttermilk, fluid, whole",dairy,prepared,veg,62,3.21,4.88,3.31,0,4.88,105,0.03,115,0.46,1.3,87.91,usda_sr_legacy_2018-04
 usda:171259,"Sour dressing, non-butterfat, cultured, filled cream-type",,dairy,prepared,veg,178,3.25,4.68,16.57,0,4.68,48,0.03,113,0.33,0,74.79,usda_sr_legacy_2018-04
+usda:1999630,Soy milk,"soymilk|soy milk, unsweetened",dairy,prepared,veg,38.5,3.55,1.29,2.12,0,0.56,34.3,0.54,101,0.39,0.68,92.4,usda_foundation_2026-10
 usda:2257044,"Soy milk, sweetened, plain, refrigerated",,dairy,prepared,veg,40.7,2.78,3,1.96,0,,39.4,0.37,155,1.33,4.63,91.5,usda_foundation_2026-10
-usda:1999630,"Soy milk, unsweetened",soy milk|soymilk,dairy,prepared,veg,38.5,3.55,1.29,2.12,0,0.56,34.3,0.54,101,0.39,0.68,92.4,usda_foundation_2026-10
 usda:174293,"Soymilk, chocolate, unfortified",,dairy,prepared,veg,63,2.26,9.95,1.53,0.4,7.86,53,0.48,25,0.7,0,85.61,usda_sr_legacy_2018-04
 usda:174295,"Soymilk, chocolate, with added calcium, vitamins A and D",,dairy,prepared,veg,63,2.26,9.95,1.53,0.4,7.86,53,0.48,126,0.7,1,85.61,usda_sr_legacy_2018-04
 usda:172446,"Soymilk, original and vanilla, unfortified",,dairy,prepared,veg,54,3.27,6.28,1.75,0.6,3.99,51,0.64,25,0,0,88.05,usda_sr_legacy_2018-04
@@ -235,22 +240,17 @@ usda:171281,"Whey, acid, dried",,dairy,dried,veg,339,11.73,73.45,0.54,0,73.45,96
 usda:170885,"Whey, acid, fluid",,dairy,prepared,veg,24,0.76,5.12,0.09,0,5.12,48,0.08,103,0.18,,93.42,usda_sr_legacy_2018-04
 usda:171283,"Whey, sweet, dried",,dairy,dried,veg,353,12.93,74.46,1.07,0,74.46,1079,0.88,796,2.37,0,3.19,usda_sr_legacy_2018-04
 usda:171282,"Whey, sweet, fluid",,dairy,prepared,veg,27,0.85,5.14,0.36,0,5.14,54,0.06,47,0.28,,93.12,usda_sr_legacy_2018-04
+usda:173454,Whole milk powder,"milk powder|dry whole milk|khoya base|milk powder, whole, dry",dairy,dry,veg,496,26.32,38.42,26.71,0,38.42,371,0.47,912,3.25,0.5,2.47,usda_sr_legacy_2018-04
 usda:170908,"Yogurt, frozen, flavors other than chocolate, lowfat",,dairy,frozen,veg,139,8,21,2.5,0,21,45,0,200,0.05,0,68.08,usda_sr_legacy_2018-04
 usda:170905,"Yogurt, Greek, fruit, whole milk",,dairy,prepared,veg,106,7.33,12.29,3,0,12,37,0,100,0.5,0,76.81,usda_sr_legacy_2018-04
-usda:170903,"Yogurt, Greek, plain, low-fat",low fat greek yogurt,dairy,prepared,veg,73,9.95,3.94,1.92,0,3.56,34,0.04,115,0.52,0,83.56,usda_sr_legacy_2018-04
-usda:170894,"Yogurt, Greek, plain, nonfat",,dairy,prepared,veg,59,10.19,3.6,0.39,0,3.24,36,0.07,110,0.75,0,85.1,usda_sr_legacy_2018-04
-usda:171304,"Yogurt, Greek, plain, whole milk",greek yogurt|hung curd|chakka dahi,dairy,prepared,veg,97,9,3.98,5,0,4,35,0,100,0.75,0,81.3,usda_sr_legacy_2018-04
 usda:171300,"Yogurt, Greek, strawberry, lowfat",,dairy,prepared,veg,105,8.17,12.29,2.57,1,11.23,33,0.07,88,0.5,0,76.41,usda_sr_legacy_2018-04
 usda:170907,"Yogurt, Greek, vanilla, lowfat",,dairy,prepared,veg,95,8.64,9.54,2.5,0,9.54,40,0.04,100,0.64,0.9,78.76,usda_sr_legacy_2018-04
-usda:170886,"Yogurt, plain, low-fat",low fat dahi|toned dahi|low fat curd,dairy,prepared,veg,63,5.25,7.04,1.55,0,7.04,70,0.08,183,0.56,0,85.07,usda_sr_legacy_2018-04
-usda:170887,"Yogurt, plain, skim milk",,dairy,prepared,veg,56,5.73,7.68,0.18,0,7.68,77,0.09,199,0.61,0,85.23,usda_sr_legacy_2018-04
-usda:171284,"Yogurt, plain, whole milk",dahi|curd|plain curd|yogurt|plain dahi,dairy,prepared,veg,61,3.47,4.66,3.25,0,4.66,46,0.05,121,0.37,0.1,87.9,usda_sr_legacy_2018-04
 usda:170906,"Yogurt, vanilla, non-fat",,dairy,prepared,veg,78,2.94,17.04,0,0,5.88,47,0,118,0.53,0.9,79,usda_sr_legacy_2018-04
 usda:173175,"Acai berry drink, fortified",,drinks,prepared,veg,62,0.83,12.83,0.83,1.2,11.1,13,0.16,19,3.4,0,84.88,usda_sr_legacy_2018-04
 usda:171687,"Acerola juice, raw",,drinks,raw,veg,23,0.4,4.8,0.3,0.3,4.5,3,0.5,10,0,,94.3,usda_sr_legacy_2018-04
-usda:173933,"Apple juice, unsweetened",apple juice,drinks,canned,veg,46,0.1,11.3,0.13,0.2,9.62,4,0.12,8,0,0,88.24,usda_sr_legacy_2018-04
-usda:168749,"Beer, light",light beer,drinks,prepared,veg,29,0.24,1.64,0,0,0.09,4,0.03,4,0.02,0,94.88,usda_sr_legacy_2018-04
-usda:168746,"Beer, regular",beer,drinks,prepared,veg,43,0.46,3.55,0,0,0,4,0.02,4,0.02,0,91.96,usda_sr_legacy_2018-04
+usda:173933,Apple juice,"apple juice, unsweetened",drinks,canned,veg,46,0.1,11.3,0.13,0.2,9.62,4,0.12,8,0,0,88.24,usda_sr_legacy_2018-04
+usda:171890,Black coffee,"americano|brewed coffee|coffee, brewed, plain",drinks,cooked,veg,1,0.12,0,0.02,0,0,2,0.01,2,0,0,99.39,usda_sr_legacy_2018-04
+usda:173227,Black tea,"lal chai|tea, black, brewed",drinks,cooked,veg,1,0,0.3,0,0,0,3,0.02,0,0,0,99.7,usda_sr_legacy_2018-04
 usda:173947,"Blackberry juice, canned",,drinks,canned,veg,38,0.3,7.8,0.6,0.1,7.7,1,0.48,12,0,0,90.9,usda_sr_legacy_2018-04
 usda:173199,"Carbonated beverage, cream soda",,drinks,prepared,veg,51,0,13.3,0,0,13.3,12,0.05,5,0,0,86.7,usda_sr_legacy_2018-04
 usda:174842,"Carbonated, club soda",,drinks,prepared,veg,0,0,0,0,0,0,21,0.01,5,0,0,99.9,usda_sr_legacy_2018-04
@@ -263,42 +263,43 @@ usda:171869,"Carbonated, tonic water",,drinks,prepared,veg,34,0,8.8,0,0,8.8,12,0
 usda:167807,"Cherry juice, tart",,drinks,prepared,veg,59,0.31,13.7,0.54,,12.21,4,0.42,13,0,0,85.18,usda_sr_legacy_2018-04
 usda:174117,Chocolate syrup,,drinks,prepared,veg,279,2.1,65.1,1.13,2.6,49.65,72,2.11,14,0,0,31,usda_sr_legacy_2018-04
 usda:171882,"Clam and tomato juice, canned",,drinks,canned,non-veg,48,0.6,10.95,0.2,0.4,3.31,362,0.15,8,0.03,,87.4,usda_sr_legacy_2018-04
-usda:174831,"Coconut water, unsweetened",coconut water|nariyal pani|tender coconut water,drinks,prepared,veg,18,0.22,4.24,0,0,3.92,26,0.03,7,0,0,95.03,usda_sr_legacy_2018-04
+usda:174831,Coconut water,"nariyal pani|tender coconut water|coconut water, unsweetened",drinks,prepared,veg,18,0.22,4.24,0,0,3.92,26,0.03,7,0,0,95.03,usda_sr_legacy_2018-04
 usda:171881,"Coffee, brewed, breakfast blend",,drinks,cooked,veg,2,0.3,0.17,0,0,0,1,0.02,2,0,0,99.47,usda_sr_legacy_2018-04
-usda:171890,"Coffee, brewed, plain",black coffee|americano|brewed coffee,drinks,cooked,veg,1,0.12,0,0.02,0,0,2,0.01,2,0,0,99.39,usda_sr_legacy_2018-04
-usda:171893,"Coffee, instant, powder",instant coffee|coffee powder,drinks,dry,veg,353,12.2,75.4,0.5,0,0,37,4.41,141,0,0,3.1,usda_sr_legacy_2018-04
-usda:174852,"Cola, regular",cola|coke|pepsi|cold drink,drinks,prepared,veg,42,0,10.36,0.25,0,9.94,3,0.02,1,0,0,89.36,usda_sr_legacy_2018-04
+usda:174852,Cola,"coke|pepsi|cold drink|cola, regular",drinks,prepared,veg,42,0,10.36,0.25,0,9.94,3,0.02,1,0,0,89.36,usda_sr_legacy_2018-04
 usda:171903,"Cranberry juice cocktail, bottled",,drinks,prepared,veg,54,0,13.52,0.1,0,11.87,2,0.1,3,0,0,86.17,usda_sr_legacy_2018-04
 usda:168117,"Cranberry juice, unsweetened",,drinks,prepared,veg,46,0.39,12.2,0.13,0.1,12.1,2,0.25,8,0,0,87.13,usda_sr_legacy_2018-04
 usda:174140,"Cranberry-apple juice drink, bottled",,drinks,prepared,veg,63,0,15.85,0.11,0,14.5,2,0.07,3,0,0,83.78,usda_sr_legacy_2018-04
-usda:174815,Distilled spirits (80 proof),whiskey|whisky|vodka|rum|gin|spirits,drinks,prepared,veg,231,0,0,0,0,0,1,0.04,0,0,0,66.6,usda_sr_legacy_2018-04
+usda:173647,Drinking water,"water|pani|paani|water, drinking",drinks,prepared,veg,0,0,0,0,0,0,4,0,3,0,0,99.9,usda_sr_legacy_2018-04
 usda:174108,"Energy drink, Citrus",,drinks,prepared,veg,45,0,11.27,0,0,10.42,10,0,8,0,0,88.45,usda_sr_legacy_2018-04
 usda:171916,"Grape drink, canned",,drinks,canned,veg,61,0,15.72,0,0,13.06,16,0.07,52,0,0,84.2,usda_sr_legacy_2018-04
 usda:173213,"Grape juice drink, canned",,drinks,canned,veg,57,0,14.55,0,0.1,14.11,9,0.13,7,0,0,85.3,usda_sr_legacy_2018-04
 usda:174679,"Grapefruit juice, white, canned, sweetened",,drinks,canned,veg,46,0.58,11.13,0.09,0.1,11.03,2,0.36,8,0,0,87.38,usda_sr_legacy_2018-04
 usda:173039,"Grapefruit juice, white, raw",,drinks,raw,veg,39,0.5,9.2,0.1,0.1,9.1,1,0.2,9,0,0,90,usda_sr_legacy_2018-04
+usda:171917,Green tea,"tea, green, brewed",drinks,cooked,veg,1,0.22,0,0,0,0,1,0.02,0,0,0,99.93,usda_sr_legacy_2018-04
+usda:171893,Instant coffee powder,"instant coffee|coffee powder|coffee, instant, powder",drinks,dry,veg,353,12.2,75.4,0.5,0,0,37,4.41,141,0,0,3.1,usda_sr_legacy_2018-04
 usda:174111,Kiwi Strawberry Juice Drink,,drinks,prepared,veg,47,0,12.26,0,0,11.63,11,0.15,0,0,0,87.74,usda_sr_legacy_2018-04
-usda:167747,"Lemon juice, raw",lemon juice|nimbu ras,drinks,raw,veg,22,0.35,6.9,0.24,0.3,2.52,1,0.08,6,0,0,92.31,usda_sr_legacy_2018-04
+usda:167747,Lemon juice,"nimbu ras|lemon juice, raw",drinks,raw,veg,22,0.35,6.9,0.24,0.3,2.52,1,0.08,6,0,0,92.31,usda_sr_legacy_2018-04
 usda:173666,"Lemonade, frozen concentrate, pink",,drinks,frozen,veg,192,0.22,48.86,0.69,0.3,46.46,4,0.08,8,0,,50.09,usda_sr_legacy_2018-04
+usda:168749,Light beer,"beer, light",drinks,prepared,veg,29,0.24,1.64,0,0,0.09,4,0.03,4,0.02,0,94.88,usda_sr_legacy_2018-04
+usda:168156,Lime juice,"lime juice, raw",drinks,raw,veg,25,0.42,8.42,0.07,0.4,1.69,2,0.09,14,0,0,90.79,usda_sr_legacy_2018-04
 usda:168157,"Lime juice, canned or bottled, unsweetened",,drinks,canned,veg,21,0.25,6.69,0.23,0.4,1.37,16,0.23,12,0,0,92.52,usda_sr_legacy_2018-04
-usda:168156,"Lime juice, raw",,drinks,raw,veg,25,0.42,8.42,0.07,0.4,1.69,2,0.09,14,0,0,90.79,usda_sr_legacy_2018-04
 usda:174863,"Malt beverage, includes non-alcoholic beer",,drinks,prepared,veg,37,0.21,8.05,0.12,0,8.05,13,0.06,7,0.02,0,91.15,usda_sr_legacy_2018-04
 usda:173223,"Orange and apricot juice drink, canned",,drinks,canned,veg,51,0.3,12.7,0.1,0.1,12.06,2,0.1,5,0,0,86.7,usda_sr_legacy_2018-04
 usda:174868,"Orange drink, canned, with added vitamin C",,drinks,canned,veg,49,0,12.34,0.07,0,11.03,3,0.04,5,0,0,87.47,usda_sr_legacy_2018-04
+usda:169098,Orange juice,"orange juice, raw",drinks,raw,veg,45,0.7,10.4,0.2,0.2,8.4,1,0.2,11,0,0,88.3,usda_sr_legacy_2018-04
 usda:169044,Orange juice drink,,drinks,prepared,veg,54,0.2,13.41,0,0.2,9.36,2,0.11,2,0,,86.2,usda_sr_legacy_2018-04
 usda:169099,"Orange juice, canned, unsweetened",,drinks,canned,veg,47,0.68,11.01,0.15,0.3,8.76,4,0.1,10,0,0,87.72,usda_sr_legacy_2018-04
-usda:169098,"Orange juice, raw",orange juice,drinks,raw,veg,45,0.7,10.4,0.2,0.2,8.4,1,0.2,11,0,0,88.3,usda_sr_legacy_2018-04
 usda:167792,Orange Pineapple Juice Blend,,drinks,prepared,veg,51,0.41,12.2,0.08,0.2,10.57,4,0.18,8,0,0,87.24,usda_sr_legacy_2018-04
 usda:169109,"Passion-fruit juice, purple, raw",,drinks,raw,veg,51,0.39,13.6,0.05,0.2,13.4,6,0.24,4,0,0,85.62,usda_sr_legacy_2018-04
 usda:173225,"Pineapple and orange juice drink, canned",,drinks,canned,veg,50,1.3,11.8,0,0.1,11.59,3,0.27,5,0,0,86.9,usda_sr_legacy_2018-04
 usda:167787,"Pomegranate juice, bottled",,drinks,prepared,veg,54,0.15,13.13,0.29,0.1,12.65,9,0.1,11,0,0,85.95,usda_sr_legacy_2018-04
 usda:173181,Protein powder soy based,,drinks,dry,veg,388,55.56,28.89,5.56,6.7,22.22,733,12,178,0,0,4.13,usda_sr_legacy_2018-04
 usda:167753,"Prune juice, canned",,drinks,canned,veg,71,0.61,17.45,0.03,1,16.45,4,1.18,12,0,0,81.24,usda_sr_legacy_2018-04
+usda:173190,Red wine,"wine, table, red",drinks,prepared,veg,85,0.07,2.61,0,0,0.62,4,0.46,8,0,0,86.49,usda_sr_legacy_2018-04
+usda:168746,Regular beer,"beer|beer, regular",drinks,prepared,veg,43,0.46,3.55,0,0,0,4,0.02,4,0.02,0,91.96,usda_sr_legacy_2018-04
 usda:171942,"Rice milk, unsweetened",,drinks,prepared,veg,47,0.28,9.17,0.97,0.3,5.28,39,0.2,118,0.63,1,89.28,usda_sr_legacy_2018-04
 usda:169925,"Tangerine juice, raw",,drinks,raw,veg,43,0.5,10.1,0.2,0.2,9.9,1,0.2,18,0,0,88.9,usda_sr_legacy_2018-04
-usda:173227,"Tea, black, brewed",black tea|lal chai,drinks,cooked,veg,1,0,0.3,0,0,0,3,0.02,0,0,0,99.7,usda_sr_legacy_2018-04
 usda:174144,"Tea, black, ready to drink",,drinks,prepared,veg,0,0,0,0,0,0,2,0,0,0,0,97.89,usda_sr_legacy_2018-04
-usda:171917,"Tea, green, brewed",green tea,drinks,cooked,veg,1,0.22,0,0,0,0,1,0.02,0,0,0,99.93,usda_sr_legacy_2018-04
 usda:171885,"Tea, green, ready-to-drink, diet",,drinks,prepared,veg,4,0,0.93,0,0,0.93,6,0,1,0,0,98.71,usda_sr_legacy_2018-04
 usda:173232,"Tea, herb, other than chamomile, brewed",,drinks,cooked,veg,1,0,0.2,0,0,0,1,0.08,2,0,0,99.7,usda_sr_legacy_2018-04
 usda:171946,"Tea, hibiscus, brewed",,drinks,cooked,veg,0,0,0,0,0,0,4,0.08,8,0,0,99.58,usda_sr_legacy_2018-04
@@ -306,13 +307,13 @@ usda:173231,"Tea, instant, lemon, diet",,drinks,prepared,veg,2,0.02,0.44,0,0,0.0
 usda:175089,"Tea, instant, lemon, sweetened, powder",,drinks,dry,veg,401,0.12,98.55,0.73,0.7,95.29,5,0.21,2,0,0,0.13,usda_sr_legacy_2018-04
 usda:171915,"Tropical Punch, ready-to-drink",,drinks,prepared,veg,10,0,2.5,0,0,2.5,13,0,0,0,0,97.49,usda_sr_legacy_2018-04
 usda:174158,"Water, bottled, generic",,drinks,prepared,veg,0,0,0,0,0,0,2,0,10,0,0,99.98,usda_sr_legacy_2018-04
-usda:173647,"Water, drinking",water|pani|paani|drinking water,drinks,prepared,veg,0,0,0,0,0,0,4,0,3,0,0,99.9,usda_sr_legacy_2018-04
 usda:175103,"Water, tap, municipal",,drinks,prepared,veg,0,0,0,0,0,0,3,0,3,0,0,99.9,usda_sr_legacy_2018-04
+usda:174815,Whiskey / spirits (40%),whiskey|whisky|vodka|rum|gin|spirits|distilled spirits (80 proof),drinks,prepared,veg,231,0,0,0,0,0,1,0.04,0,0,0,66.6,usda_sr_legacy_2018-04
+usda:174837,White wine,"wine, table, white",drinks,prepared,veg,82,0.07,2.6,0,0,0.96,5,0.27,9,0,0,86.86,usda_sr_legacy_2018-04
 usda:174157,"Wine, non-alcoholic",,drinks,prepared,veg,6,0.5,1.1,0,0,1.1,7,0.4,9,0,0,98.2,usda_sr_legacy_2018-04
-usda:173190,"Wine, table, red",red wine,drinks,prepared,veg,85,0.07,2.61,0,0,0.62,4,0.46,8,0,0,86.49,usda_sr_legacy_2018-04
-usda:174837,"Wine, table, white",white wine,drinks,prepared,veg,82,0.07,2.6,0,0,0.96,5,0.27,9,0,0,86.86,usda_sr_legacy_2018-04
-usda:172183,"Egg white, raw",egg white|ande ki safedi,eggs,raw,egg,52,10.9,0.73,0.17,0,0.71,166,0.08,7,0.09,0,87.57,usda_sr_legacy_2018-04
-usda:172184,"Egg yolk, raw",egg yolk|ande ki zardi,eggs,raw,egg,322,15.86,3.59,26.54,0,0.56,48,2.73,129,1.95,5.4,52.31,usda_sr_legacy_2018-04
+usda:173424,Boiled egg,"egg|anda|ubla anda|hard boiled egg|egg, whole, hard-boiled",eggs,cooked,egg,155,12.58,1.12,10.61,0,1.12,124,1.19,50,1.11,2.2,74.62,usda_sr_legacy_2018-04
+usda:172183,Egg white,"ande ki safedi|egg white, raw",eggs,raw,egg,52,10.9,0.73,0.17,0,0.71,166,0.08,7,0.09,0,87.57,usda_sr_legacy_2018-04
+usda:172184,Egg yolk,"ande ki zardi|egg yolk, raw",eggs,raw,egg,322,15.86,3.59,26.54,0,0.56,48,2.73,129,1.95,5.4,52.31,usda_sr_legacy_2018-04
 usda:172189,"Egg, duck, whole, fresh, raw",,eggs,raw,egg,185,12.81,1.45,13.77,0,0.93,146,3.85,64,5.4,1.7,70.83,usda_sr_legacy_2018-04
 usda:172190,"Egg, goose, whole, fresh, raw",,eggs,raw,egg,185,13.87,1.35,13.27,0,0.94,138,3.64,60,5.1,1.7,70.43,usda_sr_legacy_2018-04
 usda:172191,"Egg, quail, whole, fresh, raw",,eggs,raw,egg,158,13.05,0.41,11.09,0,0.4,141,3.65,64,1.58,1.4,74.35,usda_sr_legacy_2018-04
@@ -320,17 +321,16 @@ usda:172204,"Egg, white, dried",,eggs,dried,egg,382,81.1,7.8,0,0,5.4,1280,0.15,6
 usda:170895,"Egg, white, dried, stabilized, glucose reduced",,eggs,dried,egg,357,84.08,4.51,0.32,0,0,1299,0.18,101,0.2,0,5.48,usda_sr_legacy_2018-04
 usda:172203,"Egg, white, raw, frozen, pasteurized",,eggs,frozen,egg,48,10.2,1.04,0,0,0.25,169,0.04,8,0.03,0,88.17,usda_sr_legacy_2018-04
 usda:172188,"Egg, whole, dried",,eggs,dried,egg,592,48.05,1.13,43.9,0,0.56,476,7.2,244,2.96,8.3,2.78,usda_sr_legacy_2018-04
-usda:173423,"Egg, whole, fried",fried egg|half fry|half fry anda|sunny side up,eggs,cooked,egg,196,13.61,0.83,14.84,0,0.4,207,1.89,62,0.97,2.2,69.47,usda_sr_legacy_2018-04
-usda:173424,"Egg, whole, hard-boiled",egg|anda|boiled egg|ubla anda|hard boiled egg,eggs,cooked,egg,155,12.58,1.12,10.61,0,1.12,124,1.19,50,1.11,2.2,74.62,usda_sr_legacy_2018-04
-usda:172185,"Egg, whole, plain omelet",plain omelet|plain omelette,eggs,cooked,egg,154,10.57,0.64,11.66,0,0.31,155,1.48,48,0.76,1.7,76.13,usda_sr_legacy_2018-04
-usda:172186,"Egg, whole, poached",poached egg,eggs,cooked,egg,143,12.51,0.71,9.47,0,0.37,297,1.75,56,0.71,2,75.85,usda_sr_legacy_2018-04
-usda:748967,"Egg, whole, raw",raw egg|kacha anda,eggs,prepared,egg,148,12.4,0.96,9.96,0,0.2,129,1.67,48,1.02,2.46,75.8,usda_foundation_2026-10
 usda:171287,"Egg, whole, raw, fresh",,eggs,raw,egg,143,12.56,0.72,9.51,0,0.37,142,1.75,56,0.89,2,76.15,usda_sr_legacy_2018-04
 usda:172202,"Egg, whole, raw, frozen, pasteurized",,eggs,frozen,egg,147,12.33,1.01,9.95,0,0.25,128,1.74,62,1,2.6,75.81,usda_sr_legacy_2018-04
-usda:172187,"Egg, whole, scrambled",scrambled egg,eggs,cooked,egg,149,9.99,1.61,10.98,0,1.39,145,1.31,66,0.76,1.8,76.4,usda_sr_legacy_2018-04
 usda:173428,"Egg, yolk, dried",,eggs,dried,egg,669,33.63,0.66,59.13,0,0.23,149,9.56,289,5.11,10.4,3.08,usda_sr_legacy_2018-04
 usda:173421,"Egg, yolk, raw, frozen, pasteurized",,eggs,frozen,egg,296,15.53,0.81,25.6,0,0.16,67,4.55,134,1.9,6,56.44,usda_sr_legacy_2018-04
 usda:169904,"Eggs, scrambled, frozen mixture",,eggs,cooked,egg,131,13.1,7.5,5.6,0,7.5,162,0.23,17,0.17,1.8,72.7,usda_sr_legacy_2018-04
+usda:173423,Fried egg,"half fry|half fry anda|sunny side up|egg, whole, fried",eggs,cooked,egg,196,13.61,0.83,14.84,0,0.4,207,1.89,62,0.97,2.2,69.47,usda_sr_legacy_2018-04
+usda:172185,Plain omelette,"plain omelet|egg, whole, plain omelet",eggs,cooked,egg,154,10.57,0.64,11.66,0,0.31,155,1.48,48,0.76,1.7,76.13,usda_sr_legacy_2018-04
+usda:172186,Poached egg,"egg, whole, poached",eggs,cooked,egg,143,12.51,0.71,9.47,0,0.37,297,1.75,56,0.71,2,75.85,usda_sr_legacy_2018-04
+usda:748967,Raw egg,"kacha anda|egg, whole, raw",eggs,prepared,egg,148,12.4,0.96,9.96,0,0.2,129,1.67,48,1.02,2.46,75.8,usda_foundation_2026-10
+usda:172187,Scrambled egg,"egg, whole, scrambled",eggs,cooked,egg,149,9.99,1.61,10.98,0,1.39,145,1.31,66,0.76,1.8,76.4,usda_sr_legacy_2018-04
 usda:174212,"Abalone, mixed species, raw",,fish,raw,non-veg,105,17.1,6.01,0.76,0,0,301,3.19,31,0.73,0,74.56,usda_sr_legacy_2018-04
 usda:2768188,"Alaska Pollock, raw",,fish,raw,non-veg,78.5,17.3,0.06,0.99,0,,115,0.24,40.4,1.76,0,80.4,usda_foundation_2026-10
 usda:174214,"Clam, mixed species, raw",,fish,raw,non-veg,86,14.67,3.57,0.96,0,0,601,1.62,39,11.28,0,78.98,usda_sr_legacy_2018-04
@@ -348,10 +348,6 @@ usda:171956,"Fish, Atlantic cod, cooked",,fish,cooked,non-veg,105,22.83,0,0.86,0
 usda:171955,"Fish, Atlantic cod, raw",,fish,raw,non-veg,82,17.81,0,0.67,0,0,54,0.38,16,0.91,0.9,81.22,usda_sr_legacy_2018-04
 usda:171949,"Fish, bluefish, raw",,fish,raw,non-veg,124,20.04,0,4.24,0,,60,0.48,7,5.39,,70.86,usda_sr_legacy_2018-04
 usda:171950,"Fish, burbot, raw",,fish,raw,non-veg,90,19.31,0,0.81,0,,97,0.9,50,0.8,,79.26,usda_sr_legacy_2018-04
-usda:174231,"Fish, butterfish, cooked",,fish,cooked,non-veg,187,22.15,0,10.28,0,,114,0.64,28,1.83,,66.83,usda_sr_legacy_2018-04
-usda:171951,"Fish, butterfish, raw",pomfret raw,fish,raw,non-veg,146,17.28,0,8.02,0,,89,0.5,22,1.9,,74.13,usda_sr_legacy_2018-04
-usda:174185,"Fish, carp, cooked",cooked fish|grilled fish|carp cooked|machli,fish,cooked,non-veg,162,22.86,0,7.17,0,,63,1.59,52,1.47,,69.63,usda_sr_legacy_2018-04
-usda:171952,"Fish, carp, raw",rohu raw|katla raw|carp raw|raw fish,fish,raw,non-veg,127,17.83,0,5.6,0,0,49,1.24,41,1.53,24.7,76.31,usda_sr_legacy_2018-04
 usda:175166,"Fish, catfish, channel, farmed, cooked, dry heat",,fish,cooked,non-veg,144,18.44,0,7.19,0,0,119,0.28,9,2.78,0.3,74.65,usda_sr_legacy_2018-04
 usda:175165,"Fish, catfish, channel, farmed, raw",,fish,raw,non-veg,119,15.23,0,5.94,0,0,98,0.23,8,2.88,0.2,79.06,usda_sr_legacy_2018-04
 usda:2684445,"Fish, catfish, farm raised, raw",,fish,raw,non-veg,134,16.5,0,7.31,,,60.5,0,7.8,2.27,,75.9,usda_foundation_2026-10
@@ -374,8 +370,6 @@ usda:171965,"Fish, halibut, Greenland, raw",,fish,raw,non-veg,186,14.37,0,13.84,
 usda:175117,"Fish, herring, Atlantic, cooked, dry heat",,fish,cooked,non-veg,203,23.03,0,11.59,0,0,115,1.41,74,13.14,5.4,64.16,usda_sr_legacy_2018-04
 usda:175118,"Fish, herring, Atlantic, pickled",,fish,prepared,non-veg,262,14.19,9.64,18,0,7.71,870,1.22,77,4.27,2.8,55.22,usda_sr_legacy_2018-04
 usda:175116,"Fish, herring, Atlantic, raw",,fish,raw,non-veg,158,17.96,0,9.04,0,0,90,1.1,57,13.67,4.2,72.05,usda_sr_legacy_2018-04
-usda:175122,"Fish, king mackerel, raw",mackerel|bangda|surmai,fish,raw,non-veg,105,20.28,0,2,0,,158,1.78,31,15.6,,75.85,usda_sr_legacy_2018-04
-usda:334194,"Fish, light tuna, canned in water",canned tuna|tuna,fish,canned,non-veg,90,19,0.08,0.94,,0,219,1.67,18,2.57,1.2,79,usda_foundation_2026-10
 usda:173670,"Fish, ling, raw",,fish,raw,non-veg,87,18.99,0,0.64,0,,135,0.65,34,0.56,,79.63,usda_sr_legacy_2018-04
 usda:173671,"Fish, lingcod, raw",,fish,raw,non-veg,85,17.66,0,1.06,0,,59,0.32,14,3.6,,81.03,usda_sr_legacy_2018-04
 usda:175119,"Fish, mackerel, Atlantic, raw",,fish,raw,non-veg,205,18.6,0,13.89,0,0,90,1.63,12,8.71,16.1,63.55,usda_sr_legacy_2018-04
@@ -406,14 +400,12 @@ usda:173690,"Fish, salmon, pink, canned, total can contents",,fish,canned,non-ve
 usda:172001,"Fish, salmon, pink, cooked, dry heat",,fish,cooked,non-veg,153,24.58,0,5.28,0,0,90,0.45,8,4.73,13,70.65,usda_sr_legacy_2018-04
 usda:175138,"Fish, salmon, pink, raw",,fish,raw,non-veg,127,20.5,0,4.4,0,0,75,0.38,7,4.15,10.9,75.52,usda_sr_legacy_2018-04
 usda:173692,"Fish, salmon, sockeye, cooked, dry heat",,fish,cooked,non-veg,156,26.48,0,5.57,0,0,92,0.52,11,4.47,16.7,67.33,usda_sr_legacy_2018-04
-usda:175139,"Fish, sardines, canned in oil",,fish,canned,non-veg,208,24.62,0,11.45,0,0,307,2.92,382,8.94,4.8,59.61,usda_sr_legacy_2018-04
 usda:175141,"Fish, scup, raw",,fish,raw,non-veg,105,18.88,0,2.73,0,0,42,0.53,40,1.4,1.2,75.37,usda_sr_legacy_2018-04
 usda:175142,"Fish, sea bass, mixed species, raw",,fish,raw,non-veg,97,18.43,0,2,0,0,68,0.29,10,0.3,5.6,78.27,usda_sr_legacy_2018-04
 usda:173696,"Fish, shad, american, raw",,fish,raw,non-veg,197,16.93,0,13.77,0,0,51,0.97,47,0.15,4.8,68.19,usda_sr_legacy_2018-04
 usda:173697,"Fish, shark, mixed species, raw",,fish,raw,non-veg,130,20.98,0,4.51,0,0,79,0.84,34,1.49,0.6,73.58,usda_sr_legacy_2018-04
 usda:175146,"Fish, smelt, rainbow, raw",,fish,raw,non-veg,97,17.63,0,2.42,0,0,60,0.9,60,3.44,0.8,78.77,usda_sr_legacy_2018-04
 usda:173698,"Fish, snapper, mixed species, raw",,fish,raw,non-veg,100,20.51,0,1.34,0,0,64,0.18,32,3,10.2,76.87,usda_sr_legacy_2018-04
-usda:2684440,"Fish, sockeye salmon, raw",salmon|raw salmon,fish,raw,non-veg,136,22.3,0,4.94,,,53.3,0.4,14.8,5.16,,72.5,usda_foundation_2026-10
 usda:173700,"Fish, spot, raw",,fish,raw,non-veg,123,18.51,0,4.9,0,,29,0.32,14,3,,75.95,usda_sr_legacy_2018-04
 usda:175148,"Fish, sturgeon, mixed species, cooked, dry heat",,fish,cooked,non-veg,135,20.7,0,5.18,0,0,69,0.9,17,2.5,12.9,69.94,usda_sr_legacy_2018-04
 usda:173701,"Fish, sturgeon, mixed species, raw",,fish,raw,non-veg,105,16.14,0,4.04,0,0,54,0.7,13,2.2,10.3,76.55,usda_sr_legacy_2018-04
@@ -421,9 +413,7 @@ usda:175149,"Fish, sturgeon, mixed species, smoked",,fish,prepared,non-veg,173,3
 usda:173702,"Fish, surimi",,fish,prepared,non-veg,99,15.18,6.85,0.9,0,0,143,0.26,9,1.6,,76.34,usda_sr_legacy_2018-04
 usda:173704,"Fish, swordfish, cooked, dry heat",,fish,cooked,non-veg,172,23.45,0,7.93,0,0,97,0.45,6,1.62,16.6,68.26,usda_sr_legacy_2018-04
 usda:173703,"Fish, swordfish, raw",,fish,raw,non-veg,144,19.66,0,6.65,0,0,81,0.38,5,1.7,13.9,73.38,usda_sr_legacy_2018-04
-usda:175177,"Fish, tilapia, cooked",,fish,cooked,non-veg,128,26.15,0,2.65,0,0,56,0.69,14,1.86,3.7,71.59,usda_sr_legacy_2018-04
 usda:2684442,"Fish, tilapia, farm raised, raw",,fish,raw,non-veg,100,19,0,2.48,,,93.7,0,8.6,0.76,,78.3,usda_foundation_2026-10
-usda:175176,"Fish, tilapia, raw",,fish,raw,non-veg,96,20.08,0,1.7,0,0,52,0.56,10,1.58,3.1,78.08,usda_sr_legacy_2018-04
 usda:175153,"Fish, trout, mixed species, raw",,fish,raw,non-veg,148,20.77,0,6.61,0,0,52,1.5,43,7.79,3.9,71.42,usda_sr_legacy_2018-04
 usda:173718,"Fish, trout, rainbow, farmed, cooked, dry heat",,fish,cooked,non-veg,168,23.8,0,7.38,0,0,61,0.36,30,4.11,19,68.72,usda_sr_legacy_2018-04
 usda:173717,"Fish, trout, rainbow, farmed, raw",,fish,raw,non-veg,141,19.94,0,6.18,0,0,51,0.31,25,4.3,15.9,73.8,usda_sr_legacy_2018-04
@@ -437,6 +427,7 @@ usda:173712,"Fish, whitefish, mixed species, smoked",,fish,prepared,non-veg,108,
 usda:175161,"Fish, whiting, mixed species, cooked, dry heat",,fish,cooked,non-veg,116,23.48,0,1.69,0,0,132,0.42,62,2.6,1.8,74.71,usda_sr_legacy_2018-04
 usda:173713,"Fish, whiting, mixed species, raw",,fish,raw,non-veg,90,18.31,0,1.31,0,0,72,0.34,48,2.3,1.4,80.27,usda_sr_legacy_2018-04
 usda:168129,"Jellyfish, dried, salted",,fish,dried,non-veg,36,5.5,0,1.4,0,0,9690,2.27,2,0.02,0,68,usda_sr_legacy_2018-04
+usda:175122,"King mackerel (surmai), raw","mackerel|bangda|surmai|fish, king mackerel, raw",fish,raw,non-veg,105,20.28,0,2,0,,158,1.78,31,15.6,,75.85,usda_sr_legacy_2018-04
 usda:174209,"Lobster, northern, cooked, moist heat",,fish,cooked,non-veg,89,19,0,0.86,0,0,486,0.29,96,1.43,0,78.11,usda_sr_legacy_2018-04
 usda:174208,"Lobster, northern, raw",,fish,raw,non-veg,77,16.52,0,0.75,0,0,423,0.26,84,1.25,0,80.95,usda_sr_legacy_2018-04
 usda:2747657,"Lobster, tail only, frozen, wild caught",,fish,frozen,non-veg,58.8,13,0.89,0.37,,,509,0.17,71.6,0.99,,83.7,usda_foundation_2026-10
@@ -448,13 +439,19 @@ usda:171981,"Oyster, eastern, canned",,fish,canned,non-veg,68,7.06,3.91,2.47,0,0
 usda:175171,"Oyster, eastern, wild, cooked, dry heat",,fish,cooked,non-veg,79,8.87,4.23,2.65,0,0.96,132,7.16,92,12.91,0,82.98,usda_sr_legacy_2018-04
 usda:171978,"Oyster, eastern, wild, raw",,fish,raw,non-veg,51,5.71,2.72,1.71,0,0.62,85,4.61,59,8.75,0,89.04,usda_sr_legacy_2018-04
 usda:174250,"Oyster, Pacific, cooked, moist heat",,fish,cooked,non-veg,163,18.9,9.9,4.6,0,0,212,9.2,16,28.8,,64.12,usda_sr_legacy_2018-04
+usda:174231,"Pomfret / butterfish, cooked","fish, butterfish, cooked",fish,cooked,non-veg,187,22.15,0,10.28,0,,114,0.64,28,1.83,,66.83,usda_sr_legacy_2018-04
+usda:171951,"Pomfret / butterfish, raw","pomfret raw|fish, butterfish, raw",fish,raw,non-veg,146,17.28,0,8.02,0,,89,0.5,22,1.9,,74.13,usda_sr_legacy_2018-04
+usda:175179,"Prawns (shrimp), raw","raw prawns|jhinga|raw shrimp|shrimp (prawns), raw",fish,raw,non-veg,85,20.1,0,0.51,,,119,0.52,64,,,78.45,usda_sr_legacy_2018-04
+usda:174185,"Rohu / carp fish, cooked","cooked fish|grilled fish|carp cooked|machli|fish, carp, cooked",fish,cooked,non-veg,162,22.86,0,7.17,0,,63,1.59,52,1.47,,69.63,usda_sr_legacy_2018-04
+usda:171952,"Rohu / carp fish, raw","rohu raw|katla raw|carp raw|raw fish|fish, carp, raw",fish,raw,non-veg,127,17.83,0,5.6,0,0,49,1.24,41,1.53,24.7,76.31,usda_sr_legacy_2018-04
+usda:2684440,"Salmon, raw","salmon|raw salmon|fish, sockeye salmon, raw",fish,raw,non-veg,136,22.3,0,4.94,,,53.3,0.4,14.8,5.16,,72.5,usda_foundation_2026-10
 usda:175174,"Salmon, sockeye, canned, total can contents",,fish,canned,non-veg,153,20.63,0,7.17,0,0,433,0.57,198,0.4,19,71.07,usda_sr_legacy_2018-04
+usda:175139,"Sardines, canned in oil","fish, sardines, canned in oil",fish,canned,non-veg,208,24.62,0,11.45,0,0,307,2.92,382,8.94,4.8,59.61,usda_sr_legacy_2018-04
 usda:167742,"Scallop, (bay and sea), cooked, steamed",,fish,cooked,non-veg,111,20.54,5.41,0.84,0,0,667,0.58,10,2.15,0,70.25,usda_sr_legacy_2018-04
 usda:174220,"Scallop, mixed species, raw",,fish,raw,non-veg,69,12.06,3.18,0.49,0,0,392,0.38,6,1.41,0,82.53,usda_sr_legacy_2018-04
 usda:2747666,"Scallops, bay, Patagonian, frozen, wild caught",,fish,frozen,non-veg,78.5,16.4,2.28,0.42,,,252,0.17,14,0.67,,79.4,usda_foundation_2026-10
 usda:2747667,"Scallops, sea, frozen, wild caught",,fish,frozen,non-veg,66.4,13.5,1.97,0.49,,,313,0.21,10.5,1.28,,82.5,usda_foundation_2026-10
 usda:2747668,"Sea bass, Chilean, frozen, wild caught",,fish,frozen,non-veg,209,14.9,0.14,16.6,,,109,0,6.8,0.59,2.1,67.5,usda_foundation_2026-10
-usda:175179,"Shrimp (prawns), raw",raw prawns|jhinga|raw shrimp,fish,raw,non-veg,85,20.1,0,0.51,,,119,0.52,64,,,78.45,usda_sr_legacy_2018-04
 usda:2684443,"Shrimp, farm raised, raw",,fish,raw,non-veg,75.7,15.6,0.48,0.8,,,475,0.52,64.6,1,,81.3,usda_foundation_2026-10
 usda:171972,"Shrimp, mixed species, canned",,fish,canned,non-veg,100,20.42,0,1.36,0,0,870,2.13,145,0.74,0,75.85,usda_sr_legacy_2018-04
 usda:171970,"Shrimp, mixed species, cooked, breaded and fried",,fish,cooked,non-veg,242,21.39,11.47,12.28,0.4,0.8,344,1.26,67,1.87,0.1,52.86,usda_sr_legacy_2018-04
@@ -464,10 +461,14 @@ usda:2747670,"Snow crab, legs only, frozen",,fish,frozen,non-veg,69.2,15.5,1.11,
 usda:2747671,"Squid (calamari), frozen, tubes only",,fish,frozen,non-veg,43.9,8.81,0.93,0.55,,,272,0,10.6,1.12,,88.9,usda_foundation_2026-10
 usda:174223,"Squid, mixed species, raw",,fish,raw,non-veg,92,15.58,3.08,1.38,0,0,44,0.68,32,1.3,0,78.55,usda_sr_legacy_2018-04
 usda:2747672,"Swordfish, frozen, wild caught",,fish,frozen,non-veg,152,19.2,0.45,8.12,,,56.9,0.1,3.6,0.87,,70.9,usda_foundation_2026-10
+usda:175177,"Tilapia fish, cooked","fish, tilapia, cooked",fish,cooked,non-veg,128,26.15,0,2.65,0,0,56,0.69,14,1.86,3.7,71.59,usda_sr_legacy_2018-04
+usda:175176,"Tilapia fish, raw","fish, tilapia, raw",fish,raw,non-veg,96,20.08,0,1.7,0,0,52,0.56,10,1.58,3.1,78.08,usda_sr_legacy_2018-04
+usda:334194,"Tuna, canned in water","canned tuna|tuna|fish, light tuna, canned in water",fish,canned,non-veg,90,19,0.08,0.94,,0,219,1.67,18,2.57,1.2,79,usda_foundation_2026-10
 usda:167745,"Turtle, green, raw",,fish,raw,non-veg,89,19.8,0,0.5,0,0,68,1.4,118,1,0,78.5,usda_sr_legacy_2018-04
 usda:171983,"Whelk, unspecified, raw",,fish,raw,non-veg,137,23.84,7.76,0.4,0,0,206,5.03,57,9.07,0,66,usda_sr_legacy_2018-04
 usda:167782,"Abiyuch, raw",,fruit,raw,veg,69,1.5,17.6,0.1,5.3,8.55,20,1.61,8,,,79.9,usda_sr_legacy_2018-04
-usda:171688,"Apple, with skin, raw",apple|seb,fruit,raw,veg,52,0.26,13.81,0.17,2.4,10.39,1,0.12,6,0,0,85.56,usda_sr_legacy_2018-04
+usda:173030,Amla (gooseberry),"amla|gooseberry|gooseberry, raw",fruit,raw,veg,44,0.88,10.18,0.58,4.3,,1,0.31,25,0,,87.87,usda_sr_legacy_2018-04
+usda:171688,Apple,"seb|apple, with skin, raw",fruit,raw,veg,52,0.26,13.81,0.17,2.4,10.39,1,0.12,6,0,0,85.56,usda_sr_legacy_2018-04
 usda:173930,"Apples, canned, sweetened, sliced, drained, heated",,fruit,canned,veg,67,0.18,16.84,0.43,2,14.84,3,0.24,4,0,0,82.28,usda_sr_legacy_2018-04
 usda:171692,"Apples, dried, sulfured, stewed, without added sugar",,fruit,cooked,veg,57,0.22,15.32,0.07,2,13.32,20,0.33,3,0,0,84.13,usda_sr_legacy_2018-04
 usda:171691,"Apples, dried, sulfured, uncooked",,fruit,dried,veg,243,0.93,65.89,0.32,8.7,57.19,87,1.4,14,0,0,31.76,usda_sr_legacy_2018-04
@@ -490,7 +491,7 @@ usda:2710824,"Avocado, Hass, peeled, raw",,fruit,raw,veg,206,1.81,8.32,20.3,,,0,
 usda:171705,"Avocados, raw, all commercial varieties",,fruit,raw,veg,160,2,8.53,14.66,6.7,0.66,7,0.55,12,0,0,73.23,usda_sr_legacy_2018-04
 usda:171706,"Avocados, raw, California",,fruit,raw,veg,167,1.96,8.64,15.41,6.8,0.3,8,0.61,13,0,0,72.33,usda_sr_legacy_2018-04
 usda:171707,"Avocados, raw, Florida",,fruit,raw,veg,120,2.23,7.82,10.06,5.6,2.42,2,0.17,10,0,0,78.81,usda_sr_legacy_2018-04
-usda:173944,"Banana, raw",banana|kela,fruit,raw,veg,89,1.09,22.84,0.33,2.6,12.23,1,0.26,5,0,0,74.91,usda_sr_legacy_2018-04
+usda:173944,Banana,"kela|banana, raw",fruit,raw,veg,89,1.09,22.84,0.33,2.6,12.23,1,0.26,5,0,0,74.91,usda_sr_legacy_2018-04
 usda:1105073,"Bananas, overripe, raw",,fruit,raw,veg,85,0.73,20.1,0.22,1.7,15.8,,,,,,78.3,usda_foundation_2026-10
 usda:1105314,"Bananas, ripe and slightly ripe, raw",,fruit,raw,veg,97,0.74,23,0.29,1.7,15.8,0,0,5,,,75.3,usda_foundation_2026-10
 usda:171710,"Blackberries, frozen, unsweetened",,fruit,frozen,veg,64,1.18,15.67,0.43,5,10.67,1,0.8,29,0,0,82.21,usda_sr_legacy_2018-04
@@ -510,6 +511,7 @@ usda:173954,"Cherries, sour, red, raw",,fruit,raw,veg,50,1,12.18,0.3,1.6,8.49,3,
 usda:2346399,"Cherries, sweet, dark red, raw",,fruit,raw,veg,63.3,1.04,16.2,0.19,,13.9,0,0.1,12.3,,,82.2,usda_foundation_2026-10
 usda:171719,"Cherries, sweet, raw",,fruit,raw,veg,63,1.06,16.01,0.2,2.1,12.82,0,0.36,13,0,0,82.25,usda_sr_legacy_2018-04
 usda:171708,"Cherries, tart, dried, sweetened",,fruit,dried,veg,333,1.25,80.45,0.73,2.5,67.15,13,0.68,38,0,0,16.6,usda_sr_legacy_2018-04
+usda:167759,Chikoo (sapodilla),"chikoo|chiku|sapota|sapodilla|sapodilla (chikoo), raw",fruit,raw,veg,83,0.44,19.96,1.1,5.3,,12,0.8,21,0,,78,usda_sr_legacy_2018-04
 usda:168195,"Clementines, raw",,fruit,raw,veg,47,0.85,12.02,0.15,1.7,9.18,1,0.14,30,,0,86.58,usda_sr_legacy_2018-04
 usda:171721,"Crabapples, raw",,fruit,raw,veg,76,0.4,19.95,0.3,,,1,0.36,18,0,,78.94,usda_sr_legacy_2018-04
 usda:171723,"Cranberries, dried, sweetened",,fruit,dried,veg,308,0.17,82.8,1.09,5.3,72.56,5,0.39,9,0,0,15.79,usda_sr_legacy_2018-04
@@ -517,64 +519,63 @@ usda:171722,"Cranberries, raw",,fruit,raw,veg,46,0.46,11.97,0.13,3.6,4.27,2,0.23
 usda:173961,"Cranberry sauce, canned, sweetened",,fruit,canned,veg,159,0.9,40.4,0.15,1.1,31.75,5,0.41,3,0,0,58.45,usda_sr_legacy_2018-04
 usda:173964,"Currants, red and white, raw",,fruit,raw,veg,56,1.4,13.8,0.2,4.3,7.37,1,1,33,0,0,83.95,usda_sr_legacy_2018-04
 usda:171724,"Currants, zante, dried",,fruit,dried,veg,290,3.43,76.98,0.22,4.4,62.28,43,1.88,88,0,0,17.6,usda_sr_legacy_2018-04
-usda:171726,"Dates, Deglet Noor",chhuhara|deglet noor dates,fruit,prepared,veg,282,2.45,75.03,0.39,8,63.35,2,1.02,39,0,0,20.53,usda_sr_legacy_2018-04
-usda:168191,"Dates, Medjool",dates|khajoor|khajur|medjool dates,fruit,prepared,veg,277,1.81,74.97,0.15,6.7,66.47,1,0.9,64,,0,21.32,usda_sr_legacy_2018-04
+usda:168191,Dates (khajoor),"dates|khajoor|khajur|medjool dates|dates, medjool",fruit,prepared,veg,277,1.81,74.97,0.15,6.7,66.47,1,0.9,64,,0,21.32,usda_sr_legacy_2018-04
+usda:174665,Dried figs (anjeer),"anjeer|dried figs|figs, dried",fruit,dried,veg,249,3.3,63.87,0.93,9.8,47.92,10,2.03,162,0,0,30.05,usda_sr_legacy_2018-04
+usda:171726,Dry dates (chhuhara),"chhuhara|deglet noor dates|dates, deglet noor",fruit,prepared,veg,282,2.45,75.03,0.39,8,63.35,2,1.02,39,0,0,20.53,usda_sr_legacy_2018-04
 usda:168192,"Durian, raw or frozen",,fruit,frozen,veg,147,1.47,27.09,5.33,3.8,,2,0.43,6,0,,64.99,usda_sr_legacy_2018-04
 usda:171727,"Elderberries, raw",,fruit,raw,veg,73,0.66,18.4,0.5,7,,6,1.6,38,0,,79.8,usda_sr_legacy_2018-04
 usda:168176,"Feijoa, raw",,fruit,raw,veg,61,0.71,15.21,0.42,6.4,8.2,3,0.14,17,0,,83.28,usda_sr_legacy_2018-04
-usda:174665,"Figs, dried",anjeer|dried figs,fruit,dried,veg,249,3.3,63.87,0.93,9.8,47.92,10,2.03,162,0,0,30.05,usda_sr_legacy_2018-04
 usda:174666,"Figs, dried, stewed",,fruit,cooked,veg,107,1.42,27.57,0.4,4.2,23.35,4,0.88,70,0,0,69.8,usda_sr_legacy_2018-04
-usda:173021,"Figs, raw",fresh figs|fresh anjeer,fruit,raw,veg,74,0.75,19.18,0.3,2.9,16.26,1,0.37,35,0,0,79.11,usda_sr_legacy_2018-04
+usda:173021,Fresh figs,"fresh anjeer|figs, raw",fruit,raw,veg,74,0.75,19.18,0.3,2.9,16.26,1,0.37,35,0,0,79.11,usda_sr_legacy_2018-04
 usda:173032,"Goji berries, dried",,fruit,dried,veg,349,14.26,77.06,0.39,13,45.61,298,6.8,190,,,7.5,usda_sr_legacy_2018-04
-usda:173030,"Gooseberry, raw",amla|gooseberry,fruit,raw,veg,44,0.88,10.18,0.58,4.3,,1,0.31,25,0,,87.87,usda_sr_legacy_2018-04
 usda:174673,"Grapefruit, raw, pink and red, all areas",,fruit,raw,veg,42,0.77,10.66,0.14,1.6,6.89,0,0.08,22,0,0,88.06,usda_sr_legacy_2018-04
 usda:174676,"Grapefruit, raw, white, all areas",,fruit,raw,veg,33,0.69,8.41,0.1,1.1,7.31,0,0.06,12,0,0,90.48,usda_sr_legacy_2018-04
+usda:174683,Grapes,"angoor|grapes, raw",fruit,raw,veg,69,0.72,18.1,0.16,0.9,15.48,2,0.36,10,0,0,80.54,usda_sr_legacy_2018-04
 usda:174682,"Grapes, american type (slip skin), raw",,fruit,raw,veg,67,0.63,17.15,0.35,0.9,16.25,2,0.29,14,0,0,81.3,usda_sr_legacy_2018-04
-usda:174683,"Grapes, raw",grapes|angoor,fruit,raw,veg,69,0.72,18.1,0.16,0.9,15.48,2,0.36,10,0,0,80.54,usda_sr_legacy_2018-04
 usda:2346412,"Grapes, red, seedless, raw",,fruit,raw,veg,77.2,0.91,20.2,0.16,,17.3,7,0.16,10.2,,,78.2,usda_foundation_2026-10
 usda:168196,"Guanabana nectar, canned",,fruit,canned,veg,59,0.11,14.93,0.17,0.1,13.07,8,0.36,7,0,0,84.72,usda_sr_legacy_2018-04
+usda:173044,Guava,"amrood|guava, raw",fruit,raw,veg,68,2.55,14.32,0.95,5.4,8.92,2,0.26,18,0,0,80.8,usda_sr_legacy_2018-04
 usda:168210,"Guava nectar, with sucralose, canned",,fruit,canned,veg,48,0.3,13.3,0.07,1.2,10.15,6,0.54,8,0,0,86.23,usda_sr_legacy_2018-04
 usda:174686,"Guava sauce, cooked",,fruit,cooked,veg,36,0.32,9.48,0.14,3.6,5.88,4,0.18,7,0,0,89.56,usda_sr_legacy_2018-04
-usda:173044,"Guava, raw",guava|amrood,fruit,raw,veg,68,2.55,14.32,0.95,5.4,8.92,2,0.26,18,0,0,80.8,usda_sr_legacy_2018-04
 usda:173045,"Guavas, strawberry, raw",,fruit,raw,veg,69,0.58,17.36,0.6,5.4,,37,0.22,21,0,,80.66,usda_sr_legacy_2018-04
-usda:174687,"Jackfruit, raw",jackfruit|kathal,fruit,raw,veg,95,1.72,23.25,0.64,1.5,19.08,2,0.23,24,0,,73.46,usda_sr_legacy_2018-04
+usda:174687,Jackfruit (kathal),"jackfruit|kathal|jackfruit, raw",fruit,raw,veg,95,1.72,23.25,0.64,1.5,19.08,2,0.23,24,0,,73.46,usda_sr_legacy_2018-04
 usda:168151,"Jujube, raw",,fruit,raw,veg,79,1.2,20.23,0.2,,,3,0.48,21,0,,77.86,usda_sr_legacy_2018-04
 usda:2710831,"Kiwifruit (kiwi), green, peeled, raw",,fruit,raw,veg,58.5,1.01,13.8,0.64,2.13,8.56,2.3,0.04,24.4,,,83.8,usda_foundation_2026-10
 usda:327046,"Kiwifruit, green, raw",,fruit,raw,veg,58,1.06,14,0.44,3,8.99,5,0.24,35,,,83.9,usda_foundation_2026-10
 usda:168154,"Kumquats, raw",,fruit,raw,veg,71,1.88,15.9,0.86,6.5,9.36,10,0.86,62,0,0,80.85,usda_sr_legacy_2018-04
-usda:167746,"Lemon, raw",lemon|nimbu,fruit,raw,veg,29,1.1,9.32,0.3,2.8,2.5,2,0.6,26,0,0,88.98,usda_sr_legacy_2018-04
-usda:168155,"Lime, raw",lime|kagzi nimbu,fruit,raw,veg,30,0.7,10.54,0.2,2.8,1.69,2,0.6,33,0,0,88.26,usda_sr_legacy_2018-04
+usda:167746,Lemon,"nimbu|lemon, raw",fruit,raw,veg,29,1.1,9.32,0.3,2.8,2.5,2,0.6,26,0,0,88.98,usda_sr_legacy_2018-04
+usda:168155,Lime,"kagzi nimbu|lime, raw",fruit,raw,veg,30,0.7,10.54,0.2,2.8,1.69,2,0.6,33,0,0,88.26,usda_sr_legacy_2018-04
 usda:169087,"Litchis, dried",,fruit,dried,veg,277,3.8,70.7,1.2,4.6,66.1,3,1.7,33,0,0,22.3,usda_sr_legacy_2018-04
 usda:169088,"Loganberries, frozen",,fruit,frozen,veg,55,1.52,13.02,0.31,5.3,7.7,1,0.64,26,0,0,84.61,usda_sr_legacy_2018-04
 usda:169907,"Longans, dried",,fruit,dried,veg,286,4.9,74,0.4,,,48,5.4,45,0,,17.6,usda_sr_legacy_2018-04
 usda:169089,"Longans, raw",,fruit,raw,veg,60,1.31,15.14,0.1,1.1,,0,0.13,1,0,,82.75,usda_sr_legacy_2018-04
 usda:169908,"Loquats, raw",,fruit,raw,veg,47,0.43,12.14,0.2,1.7,,1,0.28,16,0,,86.73,usda_sr_legacy_2018-04
-usda:169086,"Lychee, raw",lychee|litchi,fruit,raw,veg,66,0.83,16.53,0.44,1.3,15.23,1,0.31,5,0,0,81.76,usda_sr_legacy_2018-04
+usda:169086,Lychee,"litchi|lychee, raw",fruit,raw,veg,66,0.83,16.53,0.44,1.3,15.23,1,0.31,5,0,0,81.76,usda_sr_legacy_2018-04
 usda:169909,"Mammy-apple, (mamey), raw",,fruit,raw,veg,51,0.5,12.5,0.5,3,,15,0.7,11,0,,86.2,usda_sr_legacy_2018-04
 usda:2710832,"Mandarin, seedless, peeled, raw",,fruit,raw,veg,55.6,1.04,13.4,0.46,1.33,9.12,0,0,44,,,84.6,usda_foundation_2026-10
+usda:169910,Mango,"aam|mango, raw",fruit,raw,veg,60,0.82,14.98,0.38,1.6,13.66,1,0.16,11,0,0,83.46,usda_sr_legacy_2018-04
 usda:167785,"Mango nectar, canned",,fruit,canned,veg,51,0.11,13.12,0.06,0.3,12.45,5,0.36,17,0,0,86.63,usda_sr_legacy_2018-04
 usda:2710834,"Mango, Ataulfo, peeled, raw",,fruit,raw,veg,70.6,0.69,17.4,0.68,1.29,11.1,0,0,10,,,80.8,usda_foundation_2026-10
 usda:169091,"Mango, dried, sweetened",,fruit,dried,veg,319,2.45,78.58,1.18,2.4,66.27,162,0.23,0,0,0,16.6,usda_sr_legacy_2018-04
-usda:169910,"Mango, raw",mango|aam,fruit,raw,veg,60,0.82,14.98,0.38,1.6,13.66,1,0.16,11,0,0,83.46,usda_sr_legacy_2018-04
 usda:169090,"Mangosteen, canned, syrup pack",,fruit,canned,veg,73,0.41,17.91,0.58,1.8,,7,0.3,12,0,0,80.94,usda_sr_legacy_2018-04
 usda:169912,"Melon balls, frozen",,fruit,frozen,veg,33,0.84,7.94,0.25,0.7,,31,0.29,10,0,0,90.26,usda_sr_legacy_2018-04
 usda:169093,"Melons, casaba, raw",,fruit,raw,veg,28,1.11,6.58,0.1,0.9,5.69,9,0.34,11,0,0,91.85,usda_sr_legacy_2018-04
 usda:169911,"Melons, honeydew, raw",,fruit,raw,veg,36,0.54,9.09,0.14,0.8,8.12,18,0.17,6,0,0,89.82,usda_sr_legacy_2018-04
 usda:169913,"Mulberries, raw",,fruit,raw,veg,43,1.44,9.8,0.39,1.7,8.1,10,1.85,39,0,0,87.68,usda_sr_legacy_2018-04
-usda:169092,"Muskmelon (cantaloupe), raw",muskmelon|kharbooja|cantaloupe,fruit,raw,veg,34,0.84,8.16,0.19,0.9,7.86,16,0.21,9,0,0,90.15,usda_sr_legacy_2018-04
+usda:169092,Muskmelon,"kharbooja|cantaloupe|muskmelon (cantaloupe), raw",fruit,raw,veg,34,0.84,8.16,0.19,0.9,7.86,16,0.21,9,0,0,90.15,usda_sr_legacy_2018-04
 usda:167789,"Nance, frozen, unsweetened",,fruit,frozen,veg,73,0.66,16.97,1.16,7.5,8.31,3,0.38,46,,,80.64,usda_sr_legacy_2018-04
 usda:327357,"Nectarines, raw",,fruit,raw,veg,39,1.06,9.18,0.28,1.5,7.89,13,0.3,2,,,89,usda_foundation_2026-10
 usda:169915,"Oheloberries, raw",,fruit,raw,veg,28,0.38,6.84,0.22,,,1,0.09,7,0,,92.3,usda_sr_legacy_2018-04
 usda:332791,"Olives, green, Manzanilla, stuffed with pimiento",,fruit,prepared,veg,130,1.15,4.96,12.9,4,0,1620,0.31,121,,,76.7,usda_foundation_2026-10
 usda:169096,"Olives, pickled, canned or bottled, green",,fruit,canned,veg,145,1.03,3.84,15.32,3.3,0.54,1556,0.49,52,0,0,75.28,usda_sr_legacy_2018-04
 usda:169094,"Olives, ripe, canned (small-extra large)",,fruit,canned,veg,116,0.84,6.04,10.9,1.6,0,735,6.28,88,0,0,79.99,usda_sr_legacy_2018-04
-usda:169097,"Orange, raw",orange|santra|narangi,fruit,raw,veg,47,0.94,11.75,0.12,2.4,9.35,0,0.1,40,0,0,86.75,usda_sr_legacy_2018-04
+usda:169097,Orange,"santra|narangi|orange, raw",fruit,raw,veg,47,0.94,11.75,0.12,2.4,9.35,0,0.1,40,0,0,86.75,usda_sr_legacy_2018-04
 usda:169916,"Oranges, raw, California, valencias",,fruit,raw,veg,49,1.04,11.89,0.3,2.5,,0,0.09,40,0,0,86.34,usda_sr_legacy_2018-04
 usda:169918,"Oranges, raw, Florida",,fruit,raw,veg,46,0.7,11.54,0.21,2.4,9.14,0,0.09,43,0,0,87.14,usda_sr_legacy_2018-04
 usda:746771,"Oranges, raw, navels",,fruit,raw,veg,47,0.91,11.8,0.15,2,8.57,9,0.33,43,,,86.7,usda_foundation_2026-10
 usda:169919,"Oranges, raw, with peel",,fruit,raw,veg,63,1.3,15.5,0.3,4.5,,2,0.8,70,0,,82.3,usda_sr_legacy_2018-04
+usda:169926,Papaya,"papita|papaya, raw",fruit,raw,veg,43,0.47,10.82,0.26,1.7,7.82,8,0.25,20,0,0,88.06,usda_sr_legacy_2018-04
 usda:169107,"Papaya nectar, canned",,fruit,canned,veg,57,0.17,14.51,0.15,0.6,13.91,5,0.34,10,0,0,85.02,usda_sr_legacy_2018-04
-usda:169926,"Papaya, raw",papaya|papita,fruit,raw,veg,43,0.47,10.82,0.26,1.7,7.82,8,0.25,20,0,0,88.06,usda_sr_legacy_2018-04
 usda:169108,"Passion-fruit, (granadilla), purple, raw",,fruit,raw,veg,97,2.2,23.38,0.7,10.4,11.2,28,1.6,12,0,0,72.93,usda_sr_legacy_2018-04
 usda:168185,"Peach nectar, canned, with added ascorbic acid",,fruit,canned,veg,50,0.21,11.93,0.51,0.1,11.16,8,0.07,6,0,0,87.28,usda_sr_legacy_2018-04
 usda:169935,"Peaches, dried, sulfured, stewed, without added sugar",,fruit,cooked,veg,77,1.16,19.69,0.25,2.7,16.99,2,1.31,9,0,0,78.1,usda_sr_legacy_2018-04
@@ -592,9 +593,9 @@ usda:167778,"Pears, raw, bosc",,fruit,raw,veg,67,0.36,16.1,0.09,3.1,10.23,1,0.15
 usda:167777,"Pears, raw, red anjou",,fruit,raw,veg,62,0.33,14.94,0.14,3,9.54,1,0.19,11,,,84.24,usda_sr_legacy_2018-04
 usda:169942,"Persimmons, japanese, dried",,fruit,dried,veg,274,1.38,73.43,0.59,14.5,,2,0.74,25,0,0,23.01,usda_sr_legacy_2018-04
 usda:169941,"Persimmons, japanese, raw",,fruit,raw,veg,70,0.58,18.59,0.19,3.6,12.53,1,0.15,8,0,0,80.32,usda_sr_legacy_2018-04
+usda:169124,Pineapple,"ananas|pineapple, raw",fruit,raw,veg,50,0.54,13.12,0.12,1.4,9.85,1,0.29,13,0,0,86,usda_sr_legacy_2018-04
 usda:167767,"Pineapple, canned, juice pack, drained",,fruit,canned,veg,60,0.51,15.56,0.11,1.3,14.26,1,0.28,16,0,0,83.51,usda_sr_legacy_2018-04
 usda:169946,"Pineapple, frozen, chunks, sweetened",,fruit,frozen,veg,86,0.4,22.2,0.1,1.1,21.1,2,0.4,9,0,0,77.1,usda_sr_legacy_2018-04
-usda:169124,"Pineapple, raw",pineapple|ananas,fruit,raw,veg,50,0.54,13.12,0.12,1.4,9.85,1,0.29,13,0,0,86,usda_sr_legacy_2018-04
 usda:168194,"Pineapple, raw, extra sweet variety",,fruit,raw,veg,51,0.53,13.5,0.11,1.4,10.32,1,0.28,13,,0,85.66,usda_sr_legacy_2018-04
 usda:168216,"Plantains, green, boiled",,fruit,cooked,veg,121,1.09,29.15,0.08,2.6,2.25,2,0.3,3,,,69.08,usda_sr_legacy_2018-04
 usda:168199,"Plantains, green, fried",,fruit,cooked,veg,309,1.5,49.17,11.81,3.5,3.63,2,0.67,4,,,36.08,usda_sr_legacy_2018-04
@@ -607,12 +608,12 @@ usda:2710837,"Plum, black, with skin, raw",,fruit,raw,veg,52.7,0.58,13.5,0.28,1.
 usda:167751,"Plums, dried (prunes), stewed, without added sugar",,fruit,cooked,veg,107,0.96,28.08,0.16,3.1,24.98,1,0.41,19,0,0,69.73,usda_sr_legacy_2018-04
 usda:168162,"Plums, dried (prunes), uncooked",,fruit,dried,veg,240,2.18,63.88,0.38,7.1,38.13,2,0.93,43,0,0,30.92,usda_sr_legacy_2018-04
 usda:169949,"Plums, raw",,fruit,raw,veg,46,0.7,11.42,0.28,1.4,9.92,0,0.17,6,0,0,87.23,usda_sr_legacy_2018-04
-usda:169134,"Pomegranate, raw",pomegranate|anaar|anar,fruit,raw,veg,83,1.67,18.7,1.17,4,13.67,3,0.3,10,0,0,77.93,usda_sr_legacy_2018-04
+usda:169134,Pomegranate,"anaar|anar|pomegranate, raw",fruit,raw,veg,83,1.67,18.7,1.17,4,13.67,3,0.3,10,0,0,77.93,usda_sr_legacy_2018-04
 usda:167750,"Prickly pears, raw",,fruit,raw,veg,41,0.73,9.57,0.51,3.6,,5,0.3,56,0,,87.55,usda_sr_legacy_2018-04
 usda:167780,Prune puree,,fruit,prepared,veg,257,2.1,65.1,0.2,3.3,39,23,2.8,31,,,30,usda_sr_legacy_2018-04
 usda:167754,"Pummelo, raw",,fruit,raw,veg,38,0.76,9.62,0.04,1,,1,0.11,4,0,,89.1,usda_sr_legacy_2018-04
 usda:168163,"Quinces, raw",,fruit,raw,veg,57,0.4,15.3,0.1,1.9,,4,0.7,11,0,,83.8,usda_sr_legacy_2018-04
-usda:168165,"Raisins, dark, seedless",raisins|kishmish,fruit,dried,veg,299,3.3,79.32,0.25,4.5,65.18,26,1.79,62,0,0,15.46,usda_sr_legacy_2018-04
+usda:168165,Raisins (kishmish),"raisins|kishmish|raisins, dark, seedless",fruit,dried,veg,299,3.3,79.32,0.25,4.5,65.18,26,1.79,62,0,0,15.46,usda_sr_legacy_2018-04
 usda:168164,"Raisins, golden, seedless",,fruit,dried,veg,301,3.28,80.02,0.2,3.3,65.7,24,0.98,64,0,0,14.9,usda_sr_legacy_2018-04
 usda:168166,"Raisins, seeded",,fruit,dried,veg,296,2.52,78.47,0.54,6.8,,28,2.59,28,0,0,16.57,usda_sr_legacy_2018-04
 usda:167757,"Raspberries, frozen, red, sweetened",,fruit,frozen,veg,103,0.7,26.16,0.16,4.4,21.76,1,0.65,15,0,0,72.75,usda_sr_legacy_2018-04
@@ -624,56 +625,52 @@ usda:167758,"Rhubarb, raw",,fruit,raw,veg,21,0.9,4.54,0.2,1.8,1.1,4,0.22,86,0,0,
 usda:168171,"Rose-apples, raw",,fruit,raw,veg,25,0.6,5.7,0.3,,,0,0.07,29,0,,93,usda_sr_legacy_2018-04
 usda:168170,"Roselle, raw",,fruit,raw,veg,49,0.96,11.31,0.64,,,6,1.48,215,0,,86.58,usda_sr_legacy_2018-04
 usda:167783,"Rowal, raw",,fruit,raw,veg,111,2.3,23.9,2,6.2,14.1,4,2.2,15,,,71.4,usda_sr_legacy_2018-04
-usda:167759,"Sapodilla (chikoo), raw",chikoo|chiku|sapota|sapodilla,fruit,raw,veg,83,0.44,19.96,1.1,5.3,,12,0.8,21,0,,78,usda_sr_legacy_2018-04
 usda:167760,"Sapote, mamey, raw",,fruit,raw,veg,124,1.45,32.1,0.46,5.4,20.14,7,0.78,18,0,,64.87,usda_sr_legacy_2018-04
 usda:167761,"Soursop, raw",,fruit,raw,veg,66,1,16.84,0.3,3.3,13.54,14,0.6,14,0,0,81.16,usda_sr_legacy_2018-04
 usda:168174,"Strawberries, frozen, sweetened, sliced",,fruit,frozen,veg,96,0.53,25.92,0.13,1.9,24.01,3,0.59,11,0,0,73.18,usda_sr_legacy_2018-04
 usda:168173,"Strawberries, frozen, unsweetened",,fruit,frozen,veg,35,0.43,9.13,0.11,2.1,4.56,2,0.75,16,0,0,89.97,usda_sr_legacy_2018-04
 usda:167762,"Strawberries, raw",,fruit,raw,veg,32,0.67,7.68,0.3,2,4.89,1,0.41,16,0,0,90.95,usda_sr_legacy_2018-04
+usda:167763,Tamarind (imli),"tamarind|imli|tamarind, raw",fruit,raw,veg,239,2.8,62.5,0.6,5.1,38.8,28,2.8,74,0,0,31.4,usda_sr_legacy_2018-04
 usda:167786,"Tamarind nectar, canned",,fruit,canned,veg,57,0.09,14.73,0.12,0.5,12.7,7,0.75,10,0,,84.97,usda_sr_legacy_2018-04
-usda:167763,"Tamarind, raw",tamarind|imli,fruit,raw,veg,239,2.8,62.5,0.6,5.1,38.8,28,2.8,74,0,0,31.4,usda_sr_legacy_2018-04
 usda:169106,"Tangerines, (mandarin oranges), canned, juice pack",,fruit,canned,veg,37,0.62,9.57,0.03,0.7,8.87,5,0.27,11,0,0,89.51,usda_sr_legacy_2018-04
 usda:169105,"Tangerines, (mandarin oranges), raw",,fruit,raw,veg,53,0.81,13.34,0.31,1.8,10.58,2,0.15,37,0,0,85.17,usda_sr_legacy_2018-04
-usda:167765,"Watermelon, raw",watermelon|tarbooz,fruit,raw,veg,30,0.61,7.55,0.15,0.4,6.2,1,0.24,7,0,0,91.45,usda_sr_legacy_2018-04
+usda:167765,Watermelon,"tarbooz|watermelon, raw",fruit,raw,veg,30,0.61,7.55,0.15,0.4,6.2,1,0.24,7,0,0,91.45,usda_sr_legacy_2018-04
 usda:2747676,"Watermelon, seedless, rind only, raw",,fruit,raw,veg,19.4,0.53,4.17,0.07,1.54,2.22,3.8,0,16.9,,,94.7,usda_foundation_2026-10
-usda:169761,All-purpose wheat flour (maida),maida|refined wheat flour|all purpose flour|refined flour,grains,dry,veg,364,10.33,76.31,0.98,2.7,0.27,2,1.17,15,0,0,11.92,usda_sr_legacy_2018-04
-usda:170683,"Amaranth grain, cooked",,grains,cooked,veg,102,3.8,18.69,1.58,2.1,,6,2.1,47,,,75.16,usda_sr_legacy_2018-04
-usda:170682,"Amaranth grain, raw",rajgira|ramdana|amaranth,grains,dry,veg,371,13.56,65.25,7.02,6.7,1.69,4,7.61,159,0,0,11.29,usda_sr_legacy_2018-04
 usda:2779249,"Amaranth, puffed, organic",,grains,dry,veg,385,12.1,74.1,4.43,6.7,,0,4.64,155,,,7.56,usda_foundation_2026-10
 usda:170684,Arrowroot flour,,grains,dry,veg,357,0.3,88.15,0.1,3.4,,2,0.33,40,0,0,11.37,usda_sr_legacy_2018-04
+usda:168893,Atta (whole wheat flour),atta|gehun ka atta|chapati flour|roti flour|whole wheat flour|wheat flour|whole wheat flour (atta),grains,dry,veg,340,13.21,71.97,2.5,10.7,0.41,2,3.6,34,0,0,10.74,usda_sr_legacy_2018-04
+usda:169702,"Bajra (pearl millet), raw","bajra|pearl millet|millet|millet, raw",grains,raw,veg,378,11.02,72.85,4.22,8.5,,5,3.01,8,0,0,8.67,usda_sr_legacy_2018-04
+usda:170283,"Barley (jau), dry","jau|barley|barley, hulled, dry",grains,dry,veg,354,12.48,73.48,2.3,17.3,0.8,12,3.6,33,0,0,9.44,usda_sr_legacy_2018-04
 usda:169739,Barley flour or meal,,grains,dry,veg,345,10.5,74.52,1.6,10.1,0.8,4,2.68,32,0,0,12.11,usda_sr_legacy_2018-04
 usda:169740,Barley malt flour,,grains,dry,veg,361,10.28,78.3,1.84,7.1,0.8,11,4.71,37,0,0,8.21,usda_sr_legacy_2018-04
-usda:170283,"Barley, hulled, dry",jau|barley,grains,dry,veg,354,12.48,73.48,2.3,17.3,0.8,12,3.6,33,0,0,9.44,usda_sr_legacy_2018-04
-usda:170285,"Barley, pearled, cooked",,grains,cooked,veg,123,2.26,28.22,0.44,3.8,0.28,3,1.33,11,0,0,68.8,usda_sr_legacy_2018-04
-usda:170284,"Barley, pearled, raw",pearl barley,grains,raw,veg,352,9.91,77.72,1.16,15.6,0.8,9,2.5,29,0,0,10.09,usda_sr_legacy_2018-04
+usda:169728,Boiled pasta,"plain pasta|pasta, cooked",grains,cooked,veg,131,5.15,24.93,1.05,,,6,1.14,6,0.14,,68.56,usda_sr_legacy_2018-04
+usda:168898,Brown rice flour,"rice flour, brown",grains,dry,veg,363,7.23,76.48,2.78,4.6,0.66,8,1.98,11,0,0,11.97,usda_sr_legacy_2018-04
+usda:169704,"Brown rice, cooked","brown rice|brown chawal|cooked brown rice|rice, brown, long-grain, cooked",grains,cooked,veg,123,2.74,25.58,0.97,1.6,0.24,4,0.56,3,0,0,70.27,usda_sr_legacy_2018-04
 usda:2779256,"Brown rice, puffed",,grains,dry,veg,377,7.81,80.3,2.76,2.7,,0,0.92,8.1,,,7.94,usda_foundation_2026-10
+usda:169703,"Brown rice, raw","raw brown rice|brown chawal raw|rice, brown, long-grain, raw",grains,raw,veg,367,7.54,76.25,3.2,3.6,0.66,5,1.29,9,0,0,11.8,usda_sr_legacy_2018-04
 usda:170286,Buckwheat,,grains,dry,veg,343,13.25,71.5,3.4,10,,1,2.2,18,0,0,9.75,usda_sr_legacy_2018-04
-usda:170687,"Buckwheat flour, whole-groat",kuttu atta|kuttu ka atta|buckwheat flour,grains,dry,veg,335,12.62,70.59,3.1,10,2.6,11,4.06,41,0,0,11.15,usda_sr_legacy_2018-04
 usda:170685,"Buckwheat groats, roasted, dry",,grains,cooked,veg,346,11.73,74.95,2.71,10.3,,11,2.47,17,0,0,8.41,usda_sr_legacy_2018-04
 usda:2779247,"Buckwheat, puffed, organic",,grains,dry,veg,372,8.81,79.9,1.93,3.46,,0,1.42,12.5,,,8.38,usda_foundation_2026-10
 usda:2512378,"Buckwheat, whole grain",,grains,dry,veg,332,11.1,71.1,3.04,4.05,,0,2.44,13.6,,,13,usda_foundation_2026-10
-usda:170287,"Bulgur (cracked wheat), cooked",cooked dalia|cooked broken wheat,grains,cooked,veg,83,3.08,18.58,0.24,4.5,0.1,5,0.96,10,0,0,77.76,usda_sr_legacy_2018-04
-usda:170688,"Bulgur (cracked wheat), dry",dalia|daliya|broken wheat|cracked wheat|lapsi,grains,dry,veg,342,12.29,75.87,1.33,12.5,0.41,17,2.46,35,0,0,9,usda_sr_legacy_2018-04
 usda:2710820,"Bulgur, dry, raw",,grains,raw,veg,349,11.8,75.9,2.42,11.7,,2.2,2.62,34.1,,,8.48,usda_foundation_2026-10
 usda:2710819,"Chia seeds, dry, raw",,grains,raw,veg,490,17,38.3,32.9,,,0,6.04,595,,,7.45,usda_foundation_2026-10
 usda:2779267,"Chickpea flour, pre-gelatinized",,grains,dry,veg,391,22.1,59.8,7.05,8.73,2.81,2.9,4.06,49.1,,,8.34,usda_foundation_2026-10
 usda:2779255,"Chickpeas, puffed",,grains,dry,veg,402,23.4,61.6,6.92,9.01,,0,3.75,31.2,,,5.3,usda_foundation_2026-10
 usda:169696,"Corn flour, masa, white",,grains,dry,veg,363,8.46,76.59,3.69,6.4,1.61,5,1.47,138,0,0,9.79,usda_sr_legacy_2018-04
-usda:170290,"Corn flour, whole-grain, yellow",makki atta|makki ka atta|yellow corn flour,grains,dry,veg,361,6.93,76.85,3.86,7.3,0.64,5,2.38,7,0,0,10.91,usda_sr_legacy_2018-04
 usda:169695,"Corn flour, yellow, degermed",,grains,dry,veg,375,5.59,82.75,1.39,1.9,0.64,1,0.91,2,0,0,9.81,usda_sr_legacy_2018-04
 usda:170288,"Corn grain, yellow",,grains,dry,veg,365,9.42,74.26,4.74,7.3,0.64,35,2.71,7,0,0,10.37,usda_sr_legacy_2018-04
 usda:2779266,"Corn, flour, pre-gelatinized",,grains,dry,veg,372,6.62,83.9,1.13,2.55,,0,0.41,0,,,8.05,usda_foundation_2026-10
 usda:172015,"Cornmeal, degermed, white",,grains,dry,veg,370,7.11,79.45,1.75,3.9,1.61,7,1.1,3,0,0,11.18,usda_sr_legacy_2018-04
-usda:169697,"Cornmeal, whole-grain, yellow",yellow cornmeal|makki meal,grains,dry,veg,362,8.12,76.89,3.59,7.3,0.64,35,3.45,6,0,0,10.26,usda_sr_legacy_2018-04
 usda:169698,Cornstarch,cornflour|corn starch,grains,dry,veg,381,0.26,91.27,0.05,0.9,0,9,0.47,2,0,0,8.32,usda_sr_legacy_2018-04
 usda:169700,"Couscous, cooked",,grains,cooked,veg,112,3.79,23.22,0.16,1.4,0.1,5,0.38,8,0,0,72.57,usda_sr_legacy_2018-04
 usda:169699,"Couscous, dry",,grains,dry,veg,376,12.76,77.43,0.64,5,,10,1.08,24,0,0,8.56,usda_sr_legacy_2018-04
+usda:170688,"Dalia (cracked wheat), dry","dalia|daliya|broken wheat|cracked wheat|lapsi|bulgur (cracked wheat), dry",grains,dry,veg,342,12.29,75.87,1.33,12.5,0.41,17,2.46,35,0,0,9,usda_sr_legacy_2018-04
+usda:170287,"Dalia, cooked","cooked dalia|cooked broken wheat|bulgur (cracked wheat), cooked",grains,cooked,veg,83,3.08,18.58,0.24,4.5,0.1,5,0.96,10,0,0,77.76,usda_sr_legacy_2018-04
 usda:2710827,"Einkorn, grain, dry, raw",,grains,raw,veg,346,15.1,68.7,3.81,8.91,,0,3.69,41.4,,,10.5,usda_foundation_2026-10
 usda:2710828,"Farro, pearled, dry, raw",,grains,raw,veg,344,12.6,72.1,3.1,7.31,,0.8,3.2,25.9,,,10.5,usda_foundation_2026-10
 usda:2003586,"Flour, 00",,grains,dry,veg,366,11.4,74.4,1.52,2.66,,0,0.99,18.7,,,12.2,usda_foundation_2026-10
 usda:2512371,"Flour, amaranth",,grains,dry,veg,378,13.2,68.8,6.24,7.21,,0,7.56,135,,,9.49,usda_foundation_2026-10
 usda:2512376,"Flour, barley",,grains,dry,veg,357,8.72,77.4,2.45,12.8,,20.3,3.3,35.6,,,9.9,usda_foundation_2026-10
-usda:2512374,"Flour, buckwheat",,grains,dry,veg,334,8.88,75,2.48,10.4,,0,3.84,30.6,,,12,usda_foundation_2026-10
 usda:790276,"Flour, corn, yellow, fine meal, enriched",,grains,dry,veg,364,6.2,80.8,1.74,4.3,1.04,0,4.44,0,,,10.8,usda_foundation_2026-10
 usda:2261421,"Flour, oat, whole grain",,grains,dry,veg,386,13.2,69.9,6.31,10.5,,3.6,4,42.8,,,8.86,usda_foundation_2026-10
 usda:2512372,"Flour, quinoa",,grains,dry,veg,378,11.9,69.5,6.6,6.3,,6.3,4.53,37.6,,,9.95,usda_foundation_2026-10
@@ -684,71 +681,74 @@ usda:2512375,"Flour, rye",,grains,dry,veg,351,8.4,77.2,1.91,13.7,,0,2.54,32.2,,,
 usda:2003589,"Flour, semolina, fine",,grains,dry,veg,366,13.3,72,1.84,3.68,,0.4,2.43,19.8,,,12.1,usda_foundation_2026-10
 usda:2512373,"Flour, sorghum",,grains,dry,veg,364,8.27,77.4,3.59,6.02,,0,3.72,11.4,,,9.41,usda_foundation_2026-10
 usda:2003587,"Flour, spelt, whole grain",,grains,dry,veg,341,14.5,70.7,2.54,9.34,,0,3.77,30,,,10.7,usda_foundation_2026-10
-usda:790085,"Flour, whole wheat",,grains,dry,veg,370,15.1,71.2,2.73,10.6,,3,3.86,38,,,9.44,usda_foundation_2026-10
 usda:2710829,"Fonio, grain, dry, raw",,grains,raw,veg,377,7.17,81.3,1.69,2.2,,3,2.66,11.6,,,9.37,usda_foundation_2026-10
 usda:169701,"Hominy, canned, white",,grains,canned,veg,72,1.48,14.26,0.88,2.5,1.51,267,0.62,10,0,0,82.53,usda_sr_legacy_2018-04
 own:instant-noodles-dry,"Instant masala noodles, dry",dry maggi|raw maggi|maggi pack,grains,dry,veg,384,8.2,59.6,12.5,,1.8,1000,,,,,,own_estimate
+usda:169716,"Jowar (sorghum), raw","jowar|sorghum|sorghum grain, raw",grains,dry,veg,329,10.62,72.09,3.46,6.7,2.53,2,3.36,13,0,0,12.4,usda_sr_legacy_2018-04
 usda:2779245,"Kamut, puffed, organic",,grains,dry,veg,372,17.8,70.3,2.18,8.2,,3.3,3.96,22.2,,,8,usda_foundation_2026-10
 usda:2779268,"Kernza flour, pre-gelatinized",,grains,dry,veg,387,19.6,68.4,3.84,16,1.7,0,5.16,135,,,5.64,usda_foundation_2026-10
 usda:2710830,"Khorasan, grain, dry, raw",,grains,raw,veg,348,14.8,71.8,2.8,10.5,,3.9,3.87,24.1,,,8.9,usda_foundation_2026-10
 usda:2779244,"Khorasan, puffed, organic",,grains,dry,veg,378,18.5,71,2.18,7.72,,0,3.99,26.4,,,6.87,usda_foundation_2026-10
+usda:170687,Kuttu atta (buckwheat flour),"kuttu atta|kuttu ka atta|buckwheat flour|buckwheat flour, whole-groat",grains,dry,veg,335,12.62,70.59,3.1,10,2.6,11,4.06,41,0,0,11.15,usda_sr_legacy_2018-04
+usda:168904,"Macaroni, vegetable, enriched, cooked",,grains,cooked,veg,128,4.53,26.61,0.11,4.3,1.15,6,0.49,11,0,0,68.37,usda_sr_legacy_2018-04
+usda:168903,"Macaroni, vegetable, enriched, dry",,grains,dry,veg,367,13.14,74.88,1.04,4.3,,43,4.28,34,0,0,9.89,usda_sr_legacy_2018-04
+usda:169761,Maida (refined flour),maida|refined wheat flour|all purpose flour|refined flour|all-purpose wheat flour (maida),grains,dry,veg,364,10.33,76.31,0.98,2.7,0.27,2,1.17,15,0,0,11.92,usda_sr_legacy_2018-04
+usda:170290,Makki atta (yellow corn flour),"makki atta|makki ka atta|yellow corn flour|corn flour, whole-grain, yellow",grains,dry,veg,361,6.93,76.85,3.86,7.3,0.64,5,2.38,7,0,0,10.91,usda_sr_legacy_2018-04
 usda:172023,Millet flour,,grains,dry,veg,382,10.75,75.12,4.25,3.5,1.66,4,3.94,14,,,8.67,usda_sr_legacy_2018-04
 usda:168871,"Millet, cooked",,grains,cooked,veg,119,3.51,23.67,1,1.3,0.13,2,0.63,3,0,0,71.41,usda_sr_legacy_2018-04
 usda:2779265,"Millet, flour, pre-gelatinized",,grains,dry,veg,393,12.9,75.2,4.5,3.46,,0,2.76,11.8,,,6.13,usda_foundation_2026-10
 usda:167724,"Millet, puffed",,grains,dry,veg,354,13,80,3.4,2.7,0.55,5,2.81,8,0,0,2.5,usda_sr_legacy_2018-04
 usda:2779243,"Millet, puffed, organic",,grains,dry,veg,385,12.3,73.9,4.44,3.8,,0,3.77,10.4,,,8.13,usda_foundation_2026-10
-usda:169702,"Millet, raw",bajra|pearl millet|millet,grains,raw,veg,378,11.02,72.85,4.22,8.5,,5,3.01,8,0,0,8.67,usda_sr_legacy_2018-04
 usda:2512379,"Millet, whole grain",,grains,dry,veg,381,10,74.4,4.19,2.62,,0,2.53,9.1,,,10.2,usda_foundation_2026-10
 usda:2779242,"Mushroom corn, puffed, organic",,grains,dry,veg,384,9.62,75.6,4.84,5.88,,0,1.95,6.7,,,8.55,usda_foundation_2026-10
 usda:168905,"Noodles, chinese, chow mein",,grains,dry,veg,471,10.88,63.64,21.24,6.7,0,866,6.43,0,0,0,1.58,usda_sr_legacy_2018-04
 usda:169755,"Noodles, egg, dry",,grains,dry,egg,384,14.16,71.27,4.44,3.3,1.88,21,1.9,35,0.29,0.3,9.01,usda_sr_legacy_2018-04
 usda:169732,"Noodles, egg, enriched, cooked",,grains,cooked,egg,138,4.54,25.16,2.07,1.2,0.4,5,1.47,12,0.09,0.1,67.73,usda_sr_legacy_2018-04
 usda:169741,"Oat flour, partially debranned",,grains,dry,veg,404,14.66,65.7,9.12,6.5,0.8,19,4,55,0,0,8.55,usda_sr_legacy_2018-04
-usda:173905,"Oats, cooked with water",oatmeal|cooked oats|plain oats|oats porridge,grains,cooked,veg,71,2.54,12,1.52,1.7,0.27,4,0.9,9,0,0,83.61,usda_sr_legacy_2018-04
+usda:173905,"Oats porridge, cooked","oatmeal|cooked oats|plain oats|oats porridge|oats, cooked with water",grains,cooked,veg,71,2.54,12,1.52,1.7,0.27,4,0.9,9,0,0,83.61,usda_sr_legacy_2018-04
 usda:2779253,"Oats, puffed",,grains,dry,veg,402,14.6,70.6,6.85,8.79,1.2,0,3.8,40.3,,,6.36,usda_foundation_2026-10
-usda:173904,"Oats, rolled, dry",oats|rolled oats|raw oats|dry oats,grains,dry,veg,379,13.15,67.7,6.52,10.1,0.99,6,4.25,52,0,0,10.84,usda_sr_legacy_2018-04
 usda:2346397,"Oats, whole grain, steel cut",,grains,dry,veg,379,12.5,69.8,5.8,12,,0.3,3.8,51.3,,,10.1,usda_foundation_2026-10
-usda:169728,"Pasta, cooked",boiled pasta|plain pasta,grains,cooked,veg,131,5.15,24.93,1.05,,,6,1.14,6,0.14,,68.56,usda_sr_legacy_2018-04
+usda:169758,"Parboiled rice (poha base), dry","dry poha|parboiled rice dry|sella chawal|rice, white, parboiled, dry",grains,dry,veg,374,7.51,80.89,1.03,1.8,0.33,2,0.74,71,0,0,9.86,usda_sr_legacy_2018-04
+usda:169759,"Parboiled rice, cooked","parboiled rice cooked|sella chawal cooked|rice, white, parboiled, cooked",grains,cooked,veg,123,2.91,26.05,0.37,0.9,0.11,2,0.24,19,0,0,70.36,usda_sr_legacy_2018-04
 usda:168927,"Pasta, dry",dry pasta|dry macaroni|seviyan dry,grains,dry,veg,371,13.04,74.67,1.51,3.2,2.67,6,1.3,21,0,0,9.9,usda_sr_legacy_2018-04
 usda:2758998,"Pasta, dry, enriched, spaghetti",,grains,dry,veg,371,15.1,73.5,1.85,4.2,10.5,2.4,3.89,18.3,,0,8.63,usda_foundation_2026-10
 usda:2759000,"Pasta, dry, whole grain, spaghetti",,grains,dry,veg,376,15.4,72.6,2.66,8.8,5.92,4.6,4.52,28.3,,0,7.56,usda_foundation_2026-10
 usda:168910,"Pasta, whole-wheat, cooked",,grains,cooked,veg,149,5.99,30.07,1.71,3.9,0.75,4,1.72,13,0,0,61.8,usda_sr_legacy_2018-04
 usda:169738,"Pasta, whole-wheat, dry",,grains,dry,veg,352,13.87,73.37,2.93,9.2,2.74,6,3.62,29,0,0,8.21,usda_sr_legacy_2018-04
+usda:170285,"Pearl barley, cooked","barley, pearled, cooked",grains,cooked,veg,123,2.26,28.22,0.44,3.8,0.28,3,1.33,11,0,0,68.8,usda_sr_legacy_2018-04
+usda:170284,"Pearl barley, raw","pearl barley|barley, pearled, raw",grains,raw,veg,352,9.91,77.72,1.16,15.6,0.8,9,2.5,29,0,0,10.09,usda_sr_legacy_2018-04
+usda:173912,Puffed rice (murmura),"murmura|muri|kurmura|puffed rice|rice, puffed, dry",grains,dry,veg,402,6.3,89.8,0.5,1.7,,3,31.7,6,0,,3,usda_sr_legacy_2018-04
 usda:168917,"Quinoa, cooked",,grains,cooked,veg,120,4.4,21.3,1.92,2.8,0.87,7,1.49,17,0,0,71.61,usda_sr_legacy_2018-04
 usda:168874,"Quinoa, dry",,grains,dry,veg,368,14.12,64.16,6.07,7,,5,4.57,47,0,0,13.28,usda_sr_legacy_2018-04
 usda:2779252,"Quinoa, puffed",,grains,dry,veg,398,13.5,70.8,6.79,4.67,,0,3.57,45.8,,,6.78,usda_foundation_2026-10
 usda:2779241,"Quinoa, puffed, organic",,grains,dry,veg,379,8.25,78.4,3.59,3.84,,0,1.79,38.9,,,8.43,usda_foundation_2026-10
-usda:168898,"Rice flour, brown",,grains,dry,veg,363,7.23,76.48,2.78,4.6,0.66,8,1.98,11,0,0,11.97,usda_sr_legacy_2018-04
-usda:169714,"Rice flour, white",rice flour|chawal ka atta,grains,dry,veg,366,5.95,80.13,1.42,2.4,0.12,0,0.35,10,0,0,11.89,usda_sr_legacy_2018-04
+usda:170683,"Rajgira (amaranth), cooked","amaranth grain, cooked",grains,cooked,veg,102,3.8,18.69,1.58,2.1,,6,2.1,47,,,75.16,usda_sr_legacy_2018-04
+usda:170682,"Rajgira (amaranth), raw","rajgira|ramdana|amaranth|amaranth grain, raw",grains,dry,veg,371,13.56,65.25,7.02,6.7,1.69,4,7.61,159,0,0,11.29,usda_sr_legacy_2018-04
+usda:169714,Rice flour,"chawal ka atta|rice flour, white",grains,dry,veg,366,5.95,80.13,1.42,2.4,0.12,0,0.35,10,0,0,11.89,usda_sr_legacy_2018-04
 usda:168914,"Rice noodles, cooked",,grains,cooked,veg,108,1.79,24.01,0.2,1,0.03,19,0.14,4,0,0,73.82,usda_sr_legacy_2018-04
 usda:169742,"Rice noodles, dry",rice vermicelli|sevai dry,grains,dry,veg,364,5.95,80.18,0.56,1.6,0.12,182,0.7,18,0,0,11.91,usda_sr_legacy_2018-04
 usda:2710825,"Rice, black, raw",,grains,raw,veg,361,7.57,77.2,3.44,4.18,,0,1.12,14.4,,,10.5,usda_foundation_2026-10
-usda:169704,"Rice, brown, long-grain, cooked",brown rice|brown chawal|cooked brown rice,grains,cooked,veg,123,2.74,25.58,0.97,1.6,0.24,4,0.56,3,0,0,70.27,usda_sr_legacy_2018-04
-usda:169703,"Rice, brown, long-grain, raw",raw brown rice|brown chawal raw,grains,raw,veg,367,7.54,76.25,3.2,3.6,0.66,5,1.29,9,0,0,11.8,usda_sr_legacy_2018-04
 usda:168875,"Rice, brown, medium-grain, cooked",,grains,cooked,veg,112,2.32,23.51,0.83,1.8,,1,0.53,10,0,0,72.96,usda_sr_legacy_2018-04
 usda:169706,"Rice, brown, medium-grain, raw",,grains,raw,veg,362,7.5,76.17,2.68,3.4,,4,1.8,33,0,0,12.37,usda_sr_legacy_2018-04
-usda:173912,"Rice, puffed, dry",murmura|muri|kurmura|puffed rice,grains,dry,veg,402,6.3,89.8,0.5,1.7,,3,31.7,6,0,,3,usda_sr_legacy_2018-04
-usda:2710838,"Rice, red, dry, raw",,grains,raw,veg,360,8.56,76.2,3.44,4.2,,0.4,1.2,9.2,,,10.5,usda_foundation_2026-10
-usda:169757,"Rice, white, cooked",plain rice|steamed rice|boiled rice|white rice|chawal|bhaat|rice,grains,cooked,veg,130,2.69,28.17,0.28,0.4,0.05,1,0.2,10,0,0,68.44,usda_sr_legacy_2018-04
+usda:169757,"Rice, cooked","plain rice|steamed rice|boiled rice|white rice|chawal|bhaat|rice|rice, white, cooked",grains,cooked,veg,130,2.69,28.17,0.28,0.4,0.05,1,0.2,10,0,0,68.44,usda_sr_legacy_2018-04
+usda:168877,"Rice, raw","raw white rice|kacha chawal|basmati rice raw|raw rice|rice, white, long-grain, raw",grains,raw,veg,365,7.13,79.95,0.66,1.3,0.12,5,4.31,28,0,0,11.62,usda_sr_legacy_2018-04
 usda:169711,"Rice, white, glutinous, cooked",,grains,cooked,veg,97,2.02,21.09,0.19,1,0.05,5,0.14,2,0,0,76.63,usda_sr_legacy_2018-04
 usda:168883,"Rice, white, glutinous, uncooked",,grains,dry,veg,370,6.81,81.68,0.55,2.8,,7,1.6,11,0,0,10.46,usda_sr_legacy_2018-04
-usda:168877,"Rice, white, long-grain, raw",raw white rice|kacha chawal|basmati rice raw|raw rice,grains,raw,veg,365,7.13,79.95,0.66,1.3,0.12,5,4.31,28,0,0,11.62,usda_sr_legacy_2018-04
-usda:169759,"Rice, white, parboiled, cooked",parboiled rice cooked|sella chawal cooked,grains,cooked,veg,123,2.91,26.05,0.37,0.9,0.11,2,0.24,19,0,0,70.36,usda_sr_legacy_2018-04
-usda:169758,"Rice, white, parboiled, dry",dry poha|parboiled rice dry|sella chawal,grains,dry,veg,374,7.51,80.89,1.03,1.8,0.33,2,0.74,71,0,0,9.86,usda_sr_legacy_2018-04
-usda:168882,"Rice, white, short-grain, cooked",,grains,cooked,veg,130,2.36,28.73,0.19,,,0,1.46,1,0,0,68.53,usda_sr_legacy_2018-04
-usda:168931,"Rice, white, short-grain, raw",,grains,raw,veg,358,6.5,79.15,0.52,,,1,0.8,3,0,0,13.29,usda_sr_legacy_2018-04
+usda:173904,"Rolled oats, dry","oats|rolled oats|raw oats|dry oats|oats, rolled, dry",grains,dry,veg,379,13.15,67.7,6.52,10.1,0.99,6,4.25,52,0,0,10.84,usda_sr_legacy_2018-04
 usda:168885,"Rye flour, dark",,grains,dry,veg,325,15.91,68.63,2.22,23.8,2.31,2,4.97,37,0,0,10.75,usda_sr_legacy_2018-04
 usda:168886,"Rye flour, medium",,grains,dry,veg,349,10.88,75.43,1.52,11.8,1.1,2,2.54,24,0,0,10.97,usda_sr_legacy_2018-04
 usda:168884,Rye grain,,grains,dry,veg,338,10.34,75.86,1.63,15.1,0.98,2,2.63,24,0,0,10.6,usda_sr_legacy_2018-04
-usda:168933,"Semolina (suji), dry",suji|sooji|rava|semolina,grains,dry,veg,360,12.68,72.83,1.05,3.9,,1,1.23,17,0,0,12.67,usda_sr_legacy_2018-04
-usda:169716,"Sorghum grain, raw",jowar|sorghum,grains,dry,veg,329,10.62,72.09,3.46,6.7,2.53,2,3.36,13,0,0,12.4,usda_sr_legacy_2018-04
+usda:169717,"Sabudana (sago), dry","sabudana|sago|tapioca pearls|tapioca, pearl, dry",grains,dry,veg,358,0.19,88.69,0.02,0.9,3.35,1,1.58,20,0,0,10.99,usda_sr_legacy_2018-04
+usda:168882,"Short-grain rice, cooked","rice, white, short-grain, cooked",grains,cooked,veg,130,2.36,28.73,0.19,,,0,1.46,1,0,0,68.53,usda_sr_legacy_2018-04
+usda:168931,"Short-grain rice, raw","rice, white, short-grain, raw",grains,raw,veg,358,6.5,79.15,0.52,,,1,0.8,3,0,0,13.29,usda_sr_legacy_2018-04
 usda:2779264,"Sorghum, flour, pre-gelatinized",,grains,dry,veg,374,9.69,76.6,3.2,5.34,,0,2.12,15.6,,,9.31,usda_foundation_2026-10
 usda:2779251,"Sorghum, puffed",,grains,dry,veg,377,9.38,78.4,2.9,6.22,,0,2.64,9.6,,,8.11,usda_foundation_2026-10
 usda:2779240,"Sorghum, puffed, organic",,grains,dry,veg,381,9.25,79.2,3.01,6.68,,0,5.77,13.6,,,7.42,usda_foundation_2026-10
+usda:2710842,"Sorghum, whole grain, white, dry, raw",,grains,raw,veg,341,10.1,73.6,4.22,8.27,,0.3,3.9,14.9,,,10.6,usda_foundation_2026-10
 usda:168911,"Spaghetti, spinach, dry",,grains,dry,veg,372,13.35,74.81,1.57,10.6,2.72,36,2.13,58,0,0,8.34,usda_sr_legacy_2018-04
 usda:169746,"Spelt, cooked",,grains,cooked,veg,127,5.5,26.44,0.85,3.9,,5,1.67,10,0,,66.56,usda_sr_legacy_2018-04
 usda:169745,"Spelt, uncooked",,grains,dry,veg,338,14.57,70.19,2.43,10.7,6.82,8,4.44,27,0,,11.02,usda_sr_legacy_2018-04
-usda:169717,"Tapioca, pearl, dry",sabudana|sago|tapioca pearls,grains,dry,veg,358,0.19,88.69,0.02,0.9,3.35,1,1.58,20,0,0,10.99,usda_sr_legacy_2018-04
+usda:168933,"Suji (semolina), dry","suji|sooji|rava|semolina|semolina (suji), dry",grains,dry,veg,360,12.68,72.83,1.05,3.9,,1,1.23,17,0,0,12.67,usda_sr_legacy_2018-04
 usda:168918,"Teff, cooked",,grains,cooked,veg,101,3.87,19.86,0.65,2.8,,8,2.05,49,0,,74.93,usda_sr_legacy_2018-04
 usda:169747,"Teff, uncooked",,grains,dry,veg,367,13.3,73.13,2.38,8,1.84,12,7.63,180,,,8.82,usda_sr_legacy_2018-04
 usda:169718,Triticale,,grains,dry,veg,336,13.05,72.13,2.09,,,5,2.57,37,0,0,10.51,usda_sr_legacy_2018-04
@@ -768,10 +768,10 @@ usda:168891,"Wheat, soft red winter",,grains,dry,veg,331,10.35,74.24,1.56,12.5,0
 usda:169720,"Wheat, soft white",,grains,dry,veg,340,10.69,75.36,1.99,12.7,0.41,2,5.37,34,0,0,10.42,usda_sr_legacy_2018-04
 usda:169725,"Wheat, sprouted",,grains,dry,veg,198,7.49,42.53,1.27,1.1,,16,2.14,28,0,0,47.75,usda_sr_legacy_2018-04
 usda:2779263,"White rice, flour, pre-gelatinized",,grains,dry,veg,379,8.75,83.8,1.01,0.84,,0,0.3,5.1,,,5.98,usda_foundation_2026-10
-usda:168893,Whole wheat flour (atta),atta|gehun ka atta|chapati flour|roti flour|whole wheat flour|wheat flour,grains,dry,veg,340,13.21,71.97,2.5,10.7,0.41,2,3.6,34,0,0,10.74,usda_sr_legacy_2018-04
 usda:168897,"Wild rice, cooked",,grains,cooked,veg,101,3.99,21.34,0.34,1.8,0.73,3,0.6,3,0,0,73.93,usda_sr_legacy_2018-04
 usda:169726,"Wild rice, raw",,grains,raw,veg,357,14.73,74.9,1.08,6.2,2.5,7,1.96,21,0,0,7.76,usda_sr_legacy_2018-04
 usda:2779246,"Winter wheat, hard red, puffed, organic",,grains,dry,veg,375,11,77.9,2.21,10.6,0.97,0,2.8,33.1,,,7.25,usda_foundation_2026-10
+usda:169697,Yellow cornmeal,"makki meal|cornmeal, whole-grain, yellow",grains,dry,veg,362,8.12,76.89,3.59,7.3,0.64,35,3.45,6,0,0,10.26,usda_sr_legacy_2018-04
 usda:174602,Bacon and beef sticks,,meat,prepared,non-veg,517,29.1,0.8,44.2,0,0.8,1420,1.86,14,1.9,,21.6,usda_sr_legacy_2018-04
 usda:171601,"Barbecue loaf, pork, beef",,meat,prepared,non-veg,173,15.84,6.4,8.9,0,,1334,1.16,55,1.68,0.9,64.82,usda_sr_legacy_2018-04
 usda:173846,"Bear, cooked, simmered",,meat,cooked,non-veg,259,32.42,0,13.39,0,0,71,10.73,5,2.47,0,53.55,usda_sr_legacy_2018-04
@@ -811,8 +811,6 @@ usda:171624,"Frankfurter, chicken",,meat,prepared,non-veg,223,15.51,2.74,16.19,0
 usda:172968,"Frankfurter, meat",,meat,prepared,non-veg,290,10.26,4.17,25.76,0,,1090,1.09,99,1.57,,56.31,usda_sr_legacy_2018-04
 usda:172964,"Frankfurter, pork",,meat,prepared,non-veg,269,12.81,0.28,23.68,0.1,0,816,3.7,267,0.49,,59.85,usda_sr_legacy_2018-04
 usda:171625,"Frankfurter, turkey",,meat,prepared,non-veg,223,12.23,3.81,17.29,0,1.21,911,1.47,148,0.82,0.6,62.99,usda_sr_legacy_2018-04
-usda:175303,"Goat meat (mutton), raw",raw mutton|bakra|goat meat raw|gosht,meat,raw,non-veg,109,20.6,0,2.31,0,,82,2.83,13,1.13,,75.84,usda_sr_legacy_2018-04
-usda:175304,"Goat meat (mutton), roasted",roasted mutton|cooked goat meat,meat,cooked,non-veg,143,27.1,0,3.03,0,0,86,3.73,17,1.19,0,68.21,usda_sr_legacy_2018-04
 usda:171628,Ham and cheese loaf or roll,,meat,prepared,non-veg,241,13.6,4,18.7,0,0,1000,0.91,58,0.81,1.1,60.3,usda_sr_legacy_2018-04
 usda:171626,"Ham, chopped, canned",,meat,canned,non-veg,239,16.06,0.26,18.83,0,0,1280,0.95,7,0.7,0.6,60.77,usda_sr_legacy_2018-04
 usda:171627,"Ham, chopped, not canned",,meat,canned,non-veg,221,16.5,0,16.7,0,5,1194,0.83,7,0.92,0.7,65.3,usda_sr_legacy_2018-04
@@ -832,6 +830,8 @@ usda:174571,"Luncheon meat, pork, canned",,meat,canned,non-veg,334,12.5,2.1,30.3
 usda:172931,"Luxury loaf, pork",,meat,prepared,non-veg,141,18.4,4.9,4.8,0,,1225,1.05,36,1.37,0.7,68.2,usda_sr_legacy_2018-04
 usda:174573,"Mortadella, beef, pork",,meat,prepared,non-veg,311,16.37,3.05,25.39,0,0,1246,1.4,18,1.48,1,52.3,usda_sr_legacy_2018-04
 usda:172932,"Mother's loaf, pork",,meat,prepared,non-veg,282,12.07,7.53,22.3,0,,1127,1.32,43,1.05,1,54.9,usda_sr_legacy_2018-04
+usda:175303,"Mutton (goat), raw","raw mutton|bakra|goat meat raw|gosht|goat meat (mutton), raw",meat,raw,non-veg,109,20.6,0,2.31,0,,82,2.83,13,1.13,,75.84,usda_sr_legacy_2018-04
+usda:175304,"Mutton (goat), roasted","roasted mutton|cooked goat meat|goat meat (mutton), roasted",meat,cooked,non-veg,143,27.1,0,3.03,0,0,86,3.73,17,1.19,0,68.21,usda_sr_legacy_2018-04
 usda:172926,"Olive loaf, pork",,meat,prepared,non-veg,235,11.8,9.2,16.5,0,0,964,0.54,109,1.26,1.1,58.2,usda_sr_legacy_2018-04
 usda:172927,"Pastrami, turkey",,meat,prepared,non-veg,139,16.3,3.34,6.21,0.1,3.34,1123,4.2,11,0.24,0.2,71.73,usda_sr_legacy_2018-04
 usda:172928,"Pate, chicken liver, canned",,meat,canned,non-veg,201,13.45,6.55,13.1,0,0,386,9.19,10,8.07,0,65.64,usda_sr_legacy_2018-04
@@ -875,9 +875,9 @@ usda:174884,"Veal, seam fat only, raw",,meat,raw,non-veg,444,12.53,0,43.75,0,0,8
 usda:2262074,"Almond butter, creamy",,nuts,prepared,veg,603,20.8,21.2,53,9.72,,1,4.11,264,,,1.75,usda_foundation_2026-10
 usda:168588,"Almond butter, plain",,nuts,prepared,veg,614,20.96,18.82,55.5,10.3,4.43,7,3.49,347,0,0,1.64,usda_sr_legacy_2018-04
 usda:170160,Almond paste,,nuts,prepared,veg,458,9,47.81,27.74,4.8,36.25,9,1.6,172,0,0,14.08,usda_sr_legacy_2018-04
+usda:170567,Almonds (badam),"almonds|badam|almonds, raw",nuts,dry,veg,579,21.15,21.55,49.93,12.5,4.35,1,3.71,269,0,0,4.41,usda_sr_legacy_2018-04
 usda:170158,"Almonds, dry roasted",,nuts,cooked,veg,598,20.96,21.01,52.54,10.9,4.86,3,3.73,268,0,0,2.41,usda_sr_legacy_2018-04
 usda:170159,"Almonds, oil roasted",,nuts,prepared,veg,607,21.23,17.68,55.17,10.5,4.55,1,3.68,291,0,0,2.8,usda_sr_legacy_2018-04
-usda:170567,"Almonds, raw",almonds|badam,nuts,dry,veg,579,21.15,21.55,49.93,12.5,4.35,1,3.71,269,0,0,4.41,usda_sr_legacy_2018-04
 usda:2346393,"Almonds, whole, raw",,nuts,raw,veg,584,21.5,20,51.1,10.8,,0,3.74,254,,,4.26,usda_foundation_2026-10
 usda:2515373,"Brazilnuts, raw",,nuts,raw,veg,621,15,21.6,57.4,5.98,,0,2.47,168,,,2.26,usda_foundation_2026-10
 usda:170145,"Breadfruit seeds, boiled",,nuts,cooked,veg,168,5.3,32,2.3,4.8,,23,0.6,61,0,0,59.3,usda_sr_legacy_2018-04
@@ -887,18 +887,18 @@ usda:170570,"Butternuts, dried",,nuts,dried,veg,612,24.9,12.05,56.98,4.7,,1,4.02
 usda:170163,"Cashew butter, plain",,nuts,prepared,veg,587,17.56,27.57,49.41,2,,15,5.03,43,0,0,2.96,usda_sr_legacy_2018-04
 usda:170571,"Cashew nuts, dry roasted",,nuts,cooked,veg,574,15.31,32.69,46.35,3,5.01,16,6,45,0,0,1.7,usda_sr_legacy_2018-04
 usda:170572,"Cashew nuts, oil roasted",,nuts,prepared,veg,580,16.84,29.87,47.77,3.3,5.01,13,6.05,43,0,0,3.48,usda_sr_legacy_2018-04
-usda:170162,"Cashews, raw",cashews|kaju|cashew nuts,nuts,raw,veg,553,18.22,30.19,43.85,3.3,5.91,12,6.68,37,0,0,5.2,usda_sr_legacy_2018-04
+usda:170162,Cashews (kaju),"cashews|kaju|cashew nuts|cashews, raw",nuts,raw,veg,553,18.22,30.19,43.85,3.3,5.91,12,6.68,37,0,0,5.2,usda_sr_legacy_2018-04
 usda:170190,"Chestnuts, european, roasted",,nuts,cooked,veg,245,3.17,52.96,2.2,5.1,10.6,2,0.91,29,0,0,40.48,usda_sr_legacy_2018-04
-usda:170554,"Chia seeds, dried",chia seeds|chia|sabja proxy,nuts,dried,veg,486,16.54,42.12,30.74,34.4,,16,7.72,631,0,,5.8,usda_sr_legacy_2018-04
+usda:170554,Chia seeds,"chia|sabja proxy|chia seeds, dried",nuts,dried,veg,486,16.54,42.12,30.74,34.4,,16,7.72,631,0,,5.8,usda_sr_legacy_2018-04
 usda:170171,"Coconut cream, canned, sweetened",,nuts,prepared,veg,357,1.17,53.21,16.31,0.2,51.5,36,0.13,4,0,0,28.97,usda_sr_legacy_2018-04
-usda:168585,"Coconut meat, dried (desiccated)",dry coconut|khopra|desiccated coconut,nuts,dried,veg,684,5.3,21.52,69.08,,,37,3.36,26,0,0,1.67,usda_sr_legacy_2018-04
-usda:170169,"Coconut meat, fresh, raw",coconut|fresh coconut|kacha nariyal,nuts,raw,veg,354,3.33,15.23,33.49,9,6.23,20,2.43,14,0,0,46.99,usda_sr_legacy_2018-04
-usda:170172,"Coconut milk, raw",coconut milk|nariyal doodh,nuts,prepared,veg,230,2.29,5.54,23.84,2.2,3.34,15,1.64,16,0,0,67.62,usda_sr_legacy_2018-04
+usda:170172,Coconut milk,"nariyal doodh|coconut milk, raw",nuts,prepared,veg,230,2.29,5.54,23.84,2.2,3.34,15,1.64,16,0,0,67.62,usda_sr_legacy_2018-04
+usda:168585,Desiccated coconut,"dry coconut|khopra|coconut meat, dried (desiccated)",nuts,dried,veg,684,5.3,21.52,69.08,,,37,3.36,26,0,0,1.67,usda_sr_legacy_2018-04
+usda:169414,Flaxseed (alsi),"flaxseed|alsi|flax seeds|flaxseed, whole",nuts,dry,veg,534,18.29,28.88,42.16,27.3,1.55,30,5.73,255,0,0,6.96,usda_sr_legacy_2018-04
 usda:2262075,"Flaxseed, ground",,nuts,dry,veg,514,18,34.4,37.3,23.1,,36.7,5.78,230,,,6.8,usda_foundation_2026-10
-usda:169414,"Flaxseed, whole",flaxseed|alsi|flax seeds,nuts,dry,veg,534,18.29,28.88,42.16,27.3,1.55,30,5.73,255,0,0,6.96,usda_sr_legacy_2018-04
 usda:2261420,"Flour, almond",,nuts,dry,veg,578,26.2,16.2,50.2,9.27,,0.9,3.22,232,,,4.32,usda_foundation_2026-10
 usda:2515377,"Flour, chestnut",,nuts,dry,veg,385,5.29,80.5,4.64,8.71,,0,1.62,55.8,,,7.33,usda_foundation_2026-10
 usda:2515382,"Flour, coconut",,nuts,dry,veg,424,16.1,58.9,15.3,34.2,,46.9,8.02,36,,,4.69,usda_foundation_2026-10
+usda:170169,Fresh coconut,"coconut|kacha nariyal|coconut meat, fresh, raw",nuts,raw,veg,354,3.33,15.23,33.49,9,6.23,20,2.43,14,0,0,46.99,usda_sr_legacy_2018-04
 usda:170176,"Ginkgo nuts, canned",,nuts,canned,veg,111,2.29,22.1,1.62,9.3,,307,0.29,4,0,0,72.95,usda_sr_legacy_2018-04
 usda:170584,"Ginkgo nuts, raw",,nuts,raw,veg,182,4.32,37.6,1.68,,,7,1,2,0,0,55.2,usda_sr_legacy_2018-04
 usda:170581,Hazelnuts or filberts,,nuts,dry,veg,628,14.95,16.7,60.75,9.7,4.34,0,4.7,114,0,0,5.31,usda_sr_legacy_2018-04
@@ -906,15 +906,16 @@ usda:170583,"Hazelnuts or filberts, dry roasted",,nuts,cooked,veg,646,15.03,17.6
 usda:2515375,"Hazelnuts or filberts, raw",,nuts,raw,veg,602,13.5,26.5,53.5,8.41,,0,3.46,135,,,4.31,usda_foundation_2026-10
 usda:170148,"Hemp seed, hulled",,nuts,dry,veg,553,31.56,8.67,48.75,4,1.5,5,7.95,70,,,4.96,usda_sr_legacy_2018-04
 usda:170177,"Hickorynuts, dried",,nuts,dried,veg,657,12.72,18.25,64.37,6.4,,1,2.12,61,0,0,2.65,usda_sr_legacy_2018-04
-usda:170149,"Lotus seeds, dried",raw makhana|fox nuts|lotus seeds,nuts,dried,veg,332,15.41,64.47,1.97,,,5,3.53,163,0,0,14.16,usda_sr_legacy_2018-04
 usda:168591,"Lotus seeds, raw",,nuts,raw,veg,89,4.13,17.28,0.53,,,1,0.95,44,0,0,77,usda_sr_legacy_2018-04
 usda:170179,"Macadamia nuts, dry roasted",,nuts,cooked,veg,718,7.79,13.38,76.08,8,4.14,4,2.65,70,0,0,1.61,usda_sr_legacy_2018-04
 usda:170178,"Macadamia nuts, raw",,nuts,raw,veg,718,7.91,13.82,75.77,8.6,4.57,5,3.69,85,0,0,1.36,usda_sr_legacy_2018-04
+usda:170149,"Makhana (lotus seeds), raw","raw makhana|fox nuts|lotus seeds|lotus seeds, dried",nuts,dried,veg,332,15.41,64.47,1.97,,,5,3.53,163,0,0,14.16,usda_sr_legacy_2018-04
+usda:169407,Melon seeds (magaz),"magaz|char magaz|melon seeds|watermelon seeds (magaz), dried",nuts,dried,veg,557,28.33,15.31,47.37,,,99,7.28,54,0,0,5.05,usda_sr_legacy_2018-04
+usda:172470,Peanut butter,"peanut butter, smooth",nuts,prepared,veg,598,22.21,22.31,51.36,5,10.49,17,1.74,49,0,0,1.23,usda_sr_legacy_2018-04
 usda:172469,"Peanut butter, chunk style",,nuts,prepared,veg,589,24.06,21.57,49.94,8,8.41,17,1.9,45,0,0,1.14,usda_sr_legacy_2018-04
 usda:2262072,"Peanut butter, creamy",,nuts,prepared,veg,589,24,22.7,49.4,6.32,,221,1.85,49.8,,,1.1,usda_foundation_2026-10
-usda:172470,"Peanut butter, smooth",peanut butter,nuts,prepared,veg,598,22.21,22.31,51.36,5,10.49,17,1.74,49,0,0,1.23,usda_sr_legacy_2018-04
+usda:172430,Peanuts (moongfali),"peanuts|moongfali|singdana|groundnuts|peanuts, raw",nuts,raw,veg,567,25.8,16.13,49.24,8.5,4.72,18,4.58,92,0,0,6.5,usda_sr_legacy_2018-04
 usda:173806,"Peanuts, all types, dry-roasted",,nuts,cooked,veg,587,24.35,21.26,49.66,8.4,4.9,6,1.58,58,0,0,1.81,usda_sr_legacy_2018-04
-usda:172430,"Peanuts, raw",peanuts|moongfali|singdana|groundnuts,nuts,raw,veg,567,25.8,16.13,49.24,8.5,4.72,18,4.58,92,0,0,6.5,usda_sr_legacy_2018-04
 usda:174263,"Peanuts, spanish, raw",,nuts,raw,veg,570,26.15,15.83,49.6,9.5,,22,3.91,106,0,0,6.39,usda_sr_legacy_2018-04
 usda:172432,"Peanuts, valencia, raw",,nuts,raw,veg,570,25.09,20.91,47.58,8.7,,1,2.09,62,0,0,4.26,usda_sr_legacy_2018-04
 usda:172434,"Peanuts, virginia, raw",,nuts,raw,veg,563,25.19,16.54,48.75,8.5,3.95,10,2.55,89,0,0,6.91,usda_sr_legacy_2018-04
@@ -926,66 +927,65 @@ usda:170591,"Pine nuts, dried",,nuts,dried,veg,673,13.69,13.08,68.37,3.7,3.59,2,
 usda:170592,"Pine nuts, pinyon, dried",,nuts,dried,veg,629,11.57,19.3,60.98,10.7,,72,3.06,8,0,0,5.9,usda_sr_legacy_2018-04
 usda:2346392,"Pine nuts, raw",,nuts,raw,veg,643,15.7,18.6,61.3,3.94,,0,5.36,8.7,,,1.92,usda_foundation_2026-10
 usda:170185,"Pistachio nuts, dry roasted",,nuts,cooked,veg,572,21.05,28.28,45.82,10.3,7.74,6,4.03,107,0,0,1.85,usda_sr_legacy_2018-04
-usda:170184,"Pistachios, raw",pistachios|pista,nuts,raw,veg,560,20.16,27.17,45.32,10.6,7.66,1,3.92,105,0,0,4.37,usda_sr_legacy_2018-04
-usda:171330,Poppy seeds,khus khus|posto,nuts,dry,veg,525,17.99,28.13,41.56,19.5,2.99,26,9.76,1438,0,0,5.95,usda_sr_legacy_2018-04
+usda:170184,Pistachios (pista),"pistachios|pista|pistachios, raw",nuts,raw,veg,560,20.16,27.17,45.32,10.6,7.66,1,3.92,105,0,0,4.37,usda_sr_legacy_2018-04
+usda:171330,Poppy seeds (khus khus),khus khus|posto|poppy seeds,nuts,dry,veg,525,17.99,28.13,41.56,19.5,2.99,26,9.76,1438,0,0,5.95,usda_sr_legacy_2018-04
+usda:170556,Pumpkin seeds,"kaddu beej|pepitas|pumpkin seeds, dried",nuts,dried,veg,559,30.23,10.71,49.05,6,1.4,7,8.82,46,0,0,5.23,usda_sr_legacy_2018-04
 usda:2515380,"Pumpkin seeds (pepitas), raw",,nuts,raw,veg,515,29.9,18.7,40,5.08,,0,8.36,37.4,,,6.62,usda_foundation_2026-10
-usda:170556,"Pumpkin seeds, dried",pumpkin seeds|kaddu beej|pepitas,nuts,dried,veg,559,30.23,10.71,49.05,6,1.4,7,8.82,46,0,0,5.23,usda_sr_legacy_2018-04
 usda:2262073,"Sesame butter, creamy",,nuts,prepared,veg,648,19.7,14.2,62.4,8.37,,63.6,7,116,,,0.61,usda_foundation_2026-10
 usda:170191,"Sesame butter, paste",,nuts,prepared,veg,586,18.08,24.05,50.87,5.5,,12,19.2,960,0,0,1.6,usda_sr_legacy_2018-04
-usda:170150,"Sesame seeds, whole, dried",sesame seeds|til|safed til,nuts,dried,veg,573,17.73,23.45,49.67,11.8,0.3,11,14.55,975,0,0,4.69,usda_sr_legacy_2018-04
+usda:170150,Sesame seeds (til),"sesame seeds|til|safed til|sesame seeds, whole, dried",nuts,dried,veg,573,17.73,23.45,49.67,11.8,0.3,11,14.55,975,0,0,4.69,usda_sr_legacy_2018-04
 usda:170155,Sunflower seed butter,,nuts,prepared,veg,617,17.28,23.32,55.2,5.7,10.54,3,4.12,64,0,0,0.62,usda_sr_legacy_2018-04
 usda:170563,"Sunflower seed kernels, dry roasted",,nuts,cooked,veg,582,19.33,24.07,49.8,11.1,2.73,3,3.8,70,0,0,1.2,usda_sr_legacy_2018-04
 usda:170564,"Sunflower seed kernels, oil roasted",,nuts,prepared,veg,592,20.06,22.89,51.3,10.6,3.11,3,4.28,87,0,0,1.54,usda_sr_legacy_2018-04
-usda:170562,"Sunflower seeds, dried",sunflower seeds|surajmukhi beej,nuts,dried,veg,584,20.78,20,51.46,8.6,2.62,9,5.25,78,0,0,4.73,usda_sr_legacy_2018-04
+usda:170562,Sunflower seeds,"surajmukhi beej|sunflower seeds, dried",nuts,dried,veg,584,20.78,20,51.46,8.6,2.62,9,5.25,78,0,0,4.73,usda_sr_legacy_2018-04
+usda:170187,Walnuts (akhrot),"walnuts|akhrot|walnuts, raw",nuts,dry,veg,654,15.23,13.71,65.21,6.7,2.61,2,2.91,98,0,0,4.07,usda_sr_legacy_2018-04
 usda:170186,"Walnuts, black, dried",,nuts,dried,veg,619,24.06,9.58,59.33,6.8,1.1,2,3.12,61,0,0,4.56,usda_sr_legacy_2018-04
 usda:2346394,"Walnuts, English, halves, raw",,nuts,raw,veg,679,14.6,10.9,69.7,5.21,,0,2.24,88.3,,,3.14,usda_foundation_2026-10
 usda:170593,"Walnuts, glazed",,nuts,dry,veg,500,8.28,47.59,35.71,3.6,32.14,446,1.29,71,,,6.28,usda_sr_legacy_2018-04
-usda:170187,"Walnuts, raw",walnuts|akhrot,nuts,dry,veg,654,15.23,13.71,65.21,6.7,2.61,2,2.91,98,0,0,4.07,usda_sr_legacy_2018-04
-usda:169407,"Watermelon seeds (magaz), dried",magaz|char magaz|melon seeds,nuts,dried,veg,557,28.33,15.31,47.37,,,99,7.28,54,0,0,5.05,usda_sr_legacy_2018-04
 usda:172345,"Animal fat, bacon grease",,oils,prepared,non-veg,897,0,0,99.5,0,0,150,0,0,0,2.5,0,usda_sr_legacy_2018-04
+usda:173573,Avocado oil,"oil, avocado",oils,prepared,veg,884,0,0,100,0,,0,0,0,0,,0,usda_sr_legacy_2018-04
 usda:173412,"Butter oil, anhydrous",,oils,prepared,veg,876,0.28,0,99.48,0,0,2,0,4,0.01,0,0.24,usda_sr_legacy_2018-04
-usda:173410,"Butter, salted",butter|makkhan|amul butter|salted butter,oils,prepared,veg,717,0.85,0.06,81.11,0,0.06,643,0.02,24,0.17,0,16.17,usda_sr_legacy_2018-04
-usda:173430,"Butter, unsalted",white butter|safed makkhan|unsalted butter,oils,prepared,veg,717,0.85,0.06,81.11,0,0.06,11,0.02,24,0.17,0,16.17,usda_sr_legacy_2018-04
+usda:172336,Canola oil,"oil, canola",oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,0,0,usda_sr_legacy_2018-04
+usda:171412,Coconut oil,"nariyal tel|oil, coconut",oils,prepared,veg,892,0,0,99.06,0,0,0,0.05,1,0,0,0.03,usda_sr_legacy_2018-04
 usda:171400,"Fat, beef tallow",,oils,prepared,non-veg,902,0,0,100,0,0,0,0,0,0,0.7,0,usda_sr_legacy_2018-04
 usda:173564,"Fat, chicken",,oils,prepared,non-veg,900,0,0,99.8,0,0,0,0,0,0,4.8,0.2,usda_sr_legacy_2018-04
 usda:173571,"Fat, turkey",,oils,prepared,non-veg,900,0,0,99.8,0,0,0,0,0,0,4.8,0.2,usda_sr_legacy_2018-04
 usda:173578,"Fish oil, sardine",,oils,prepared,non-veg,902,0,0,100,0,,0,0,0,0,8.3,0,usda_sr_legacy_2018-04
-usda:171314,Ghee (clarified butter),ghee|desi ghee|clarified butter,oils,prepared,veg,900,0,0,100,0,0,0,0,0,,,0.5,usda_sr_legacy_2018-04
+usda:171314,Ghee,desi ghee|clarified butter|ghee (clarified butter),oils,prepared,veg,900,0,0,100,0,0,0,0,0,,,0.5,usda_sr_legacy_2018-04
 usda:171401,Lard,,oils,prepared,non-veg,902,0,0,100,0,0,0,0,0,0,2.5,0,usda_sr_legacy_2018-04
 usda:167695,"Mayonnaise, made with tofu",,oils,prepared,veg,322,5.95,3.06,31.79,1.1,0.85,773,0.27,53,0,0,56.33,usda_sr_legacy_2018-04
+usda:172337,Mustard oil,"sarson ka tel|kachi ghani|oil, mustard",oils,prepared,veg,884,0,0,100,0,,0,0,0,0,,0,usda_sr_legacy_2018-04
 usda:171031,"Oil, almond",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,0,0,usda_sr_legacy_2018-04
-usda:173573,"Oil, avocado",,oils,prepared,veg,884,0,0,100,0,,0,0,0,0,,0,usda_sr_legacy_2018-04
 usda:171428,"Oil, babassu",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,,0,usda_sr_legacy_2018-04
-usda:172336,"Oil, canola",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,0,0,usda_sr_legacy_2018-04
 usda:171421,"Oil, cocoa butter",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,,0,usda_sr_legacy_2018-04
-usda:171412,"Oil, coconut",coconut oil|nariyal tel,oils,prepared,veg,892,0,0,99.06,0,0,0,0.05,1,0,0,0.03,usda_sr_legacy_2018-04
 usda:169867,"Oil, corn and canola",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,0,0,usda_sr_legacy_2018-04
 usda:171028,"Oil, grapeseed",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,,0,usda_sr_legacy_2018-04
 usda:171427,"Oil, hazelnut",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,,0,usda_sr_legacy_2018-04
-usda:172337,"Oil, mustard",mustard oil|sarson ka tel|kachi ghani,oils,prepared,veg,884,0,0,100,0,,0,0,0,0,,0,usda_sr_legacy_2018-04
 usda:173576,"Oil, oat",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,,0,usda_sr_legacy_2018-04
-usda:171413,"Oil, olive",olive oil|jaitoon tel,oils,prepared,veg,884,0,0,100,0,0,2,0.56,1,0,0,0,usda_sr_legacy_2018-04
 usda:171015,"Oil, palm",,oils,prepared,veg,884,0,0,100,0,0,0,0.01,0,0,,0,usda_sr_legacy_2018-04
-usda:171410,"Oil, peanut (groundnut)",peanut oil|groundnut oil|moongfali tel,oils,prepared,veg,884,0,0,100,0,0,0,0.03,0,0,0,0,usda_sr_legacy_2018-04
 usda:171423,"Oil, poppyseed",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,,0,usda_sr_legacy_2018-04
-usda:171013,"Oil, rice bran",rice bran oil,oils,prepared,veg,884,0,0,100,0,0,0,0.07,0,0,,0,usda_sr_legacy_2018-04
-usda:171016,"Oil, sesame",sesame oil|til ka tel|gingelly oil,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,0,0,usda_sr_legacy_2018-04
 usda:171429,"Oil, sheanut",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,,0,usda_sr_legacy_2018-04
-usda:172370,"Oil, soybean (vegetable)",soybean oil|vegetable oil,oils,prepared,veg,884,0,0,100,0,0,0,0.02,0,0,,0,usda_sr_legacy_2018-04
-usda:171025,"Oil, sunflower",sunflower oil|cooking oil|refined oil,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,0,0,usda_sr_legacy_2018-04
 usda:171425,"Oil, teaseed",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,,0,usda_sr_legacy_2018-04
 usda:171424,"Oil, tomatoseed",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,,0,usda_sr_legacy_2018-04
 usda:171030,"Oil, walnut",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,0,0,usda_sr_legacy_2018-04
 usda:171014,"Oil, wheat germ",,oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,0,0,usda_sr_legacy_2018-04
+usda:171413,Olive oil,"jaitoon tel|oil, olive",oils,prepared,veg,884,0,0,100,0,0,2,0.56,1,0,0,0,usda_sr_legacy_2018-04
+usda:171410,Peanut oil,"groundnut oil|moongfali tel|oil, peanut (groundnut)",oils,prepared,veg,884,0,0,100,0,0,0,0.03,0,0,0,0,usda_sr_legacy_2018-04
+usda:171013,Rice bran oil,"oil, rice bran",oils,prepared,veg,884,0,0,100,0,0,0,0.07,0,0,,0,usda_sr_legacy_2018-04
+usda:173410,Salted butter,"butter|makkhan|amul butter|butter, salted",oils,prepared,veg,717,0.85,0.06,81.11,0,0.06,643,0.02,24,0.17,0,16.17,usda_sr_legacy_2018-04
+usda:171016,Sesame oil,"til ka tel|gingelly oil|oil, sesame",oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,0,0,usda_sr_legacy_2018-04
+usda:172370,Soybean oil,"vegetable oil|oil, soybean (vegetable)",oils,prepared,veg,884,0,0,100,0,0,0,0.02,0,0,,0,usda_sr_legacy_2018-04
+usda:171025,Sunflower oil,"cooking oil|refined oil|oil, sunflower",oils,prepared,veg,884,0,0,100,0,0,0,0,0,0,0,0,usda_sr_legacy_2018-04
+usda:173430,Unsalted butter,"white butter|safed makkhan|butter, unsalted",oils,prepared,veg,717,0.85,0.06,81.11,0,0.06,11,0.02,24,0.17,0,16.17,usda_sr_legacy_2018-04
 usda:171515,"Chicken breast tenders, breaded, uncooked",,poultry,dry,non-veg,263,14.73,15.01,15.75,1.1,0.37,536,1.11,19,0.27,0.2,52.74,usda_sr_legacy_2018-04
-usda:331960,"Chicken breast, skinless, braised",,poultry,cooked,non-veg,166,32.1,0,3.24,,,47,0.49,6,0.2,,65.3,usda_foundation_2026-10
-usda:171077,"Chicken breast, skinless, raw",raw chicken breast|boneless chicken raw,poultry,raw,non-veg,120,22.5,0,2.62,0,0,45,0.37,5,0.21,0,73.9,usda_sr_legacy_2018-04
-usda:171477,"Chicken breast, skinless, roasted",chicken breast|grilled chicken|roasted chicken breast|boiled chicken breast,poultry,cooked,non-veg,165,31.02,0,3.57,0,0,74,1.04,15,0.34,0.1,65.26,usda_sr_legacy_2018-04
-usda:173614,"Chicken drumstick, skinless, raw",,poultry,raw,non-veg,116,19.41,0,3.71,0,0,114,0.76,9,0.51,0,76.78,usda_sr_legacy_2018-04
-usda:172376,"Chicken drumstick, skinless, roasted",,poultry,cooked,non-veg,155,24.24,0,5.7,0,0,128,1.14,11,0.38,0,69.93,usda_sr_legacy_2018-04
+usda:331960,"Chicken breast, braised","chicken breast, skinless, braised",poultry,cooked,non-veg,166,32.1,0,3.24,,,47,0.49,6,0.2,,65.3,usda_foundation_2026-10
+usda:171077,"Chicken breast, raw","raw chicken breast|boneless chicken raw|chicken breast, skinless, raw",poultry,raw,non-veg,120,22.5,0,2.62,0,0,45,0.37,5,0.21,0,73.9,usda_sr_legacy_2018-04
+usda:171477,"Chicken breast, roasted","chicken breast|grilled chicken|roasted chicken breast|boiled chicken breast|chicken breast, skinless, roasted",poultry,cooked,non-veg,165,31.02,0,3.57,0,0,74,1.04,15,0.34,0.1,65.26,usda_sr_legacy_2018-04
+usda:173614,"Chicken drumstick, raw","chicken drumstick, skinless, raw",poultry,raw,non-veg,116,19.41,0,3.71,0,0,114,0.76,9,0.51,0,76.78,usda_sr_legacy_2018-04
+usda:172376,"Chicken drumstick, roasted","chicken drumstick, skinless, roasted",poultry,cooked,non-veg,155,24.24,0,5.7,0,0,128,1.14,11,0.38,0,69.93,usda_sr_legacy_2018-04
 usda:171512,"Chicken patty, frozen, uncooked",,poultry,frozen,non-veg,292,14.33,13.61,20.04,1.2,0,518,0.93,20,0.23,,50.04,usda_sr_legacy_2018-04
-usda:172853,"Chicken thigh, skinless, braised",,poultry,cooked,non-veg,176,24.55,0,8.63,0,0,77,1.27,12,0.42,0.3,66.87,usda_sr_legacy_2018-04
-usda:173627,"Chicken thigh, skinless, raw",raw chicken thigh,poultry,raw,non-veg,121,19.66,0,4.12,0,0,95,0.81,7,0.61,0,76.22,usda_sr_legacy_2018-04
+usda:172853,"Chicken thigh, cooked","chicken thigh, skinless, braised",poultry,cooked,non-veg,176,24.55,0,8.63,0,0,77,1.27,12,0.42,0.3,66.87,usda_sr_legacy_2018-04
+usda:173627,"Chicken thigh, raw","raw chicken thigh|chicken thigh, skinless, raw",poultry,raw,non-veg,121,19.66,0,4.12,0,0,95,0.81,7,0.61,0,76.22,usda_sr_legacy_2018-04
 usda:171524,"Chicken, broiler, rotisserie, BBQ, skin",,poultry,prepared,non-veg,378,15.19,0.7,35.15,0,0.7,335,0.86,34,0.55,0,47.81,usda_sr_legacy_2018-04
 usda:171099,"Chicken, canned, meat only, with broth",,poultry,canned,non-veg,165,21.77,0,7.95,0,0,503,1.58,14,0.29,0.1,68.65,usda_sr_legacy_2018-04
 usda:171110,"Chicken, canned, no broth",,poultry,canned,non-veg,185,25.3,0.9,8.1,0,0,482,1.3,14,1,0.1,64.9,usda_sr_legacy_2018-04
@@ -995,8 +995,8 @@ usda:172381,"Chicken, leg, meat only, cooked, stewed",,poultry,cooked,non-veg,18
 usda:173619,"Chicken, leg, meat only, raw",,poultry,raw,non-veg,120,19.16,0,4.22,0,0,96,0.78,10,0.57,0,76.41,usda_sr_legacy_2018-04
 usda:171061,"Chicken, liver, all classes, cooked, simmered",,poultry,cooked,non-veg,167,24.46,0.87,6.51,0,0,76,11.63,11,16.85,0,66.81,usda_sr_legacy_2018-04
 usda:171060,"Chicken, liver, all classes, raw",,poultry,raw,non-veg,119,16.92,0.73,4.83,0,0,71,8.99,8,16.58,0,76.46,usda_sr_legacy_2018-04
-usda:171052,"Chicken, meat only, raw",raw chicken|murgi raw,poultry,raw,non-veg,119,21.39,0,3.08,0,0,77,0.89,12,0.37,0.1,75.46,usda_sr_legacy_2018-04
-usda:171054,"Chicken, meat only, roasted",roasted chicken|murgi roasted|chicken,poultry,cooked,non-veg,190,28.93,0,7.41,0,0,86,1.21,15,0.33,0.1,63.79,usda_sr_legacy_2018-04
+usda:171052,"Chicken, raw","raw chicken|murgi raw|chicken, meat only, raw",poultry,raw,non-veg,119,21.39,0,3.08,0,0,77,0.89,12,0.37,0.1,75.46,usda_sr_legacy_2018-04
+usda:171054,"Chicken, roasted","roasted chicken|murgi roasted|chicken|chicken, meat only, roasted",poultry,cooked,non-veg,190,28.93,0,7.41,0,0,86,1.21,15,0.33,0.1,63.79,usda_sr_legacy_2018-04
 usda:171468,"Chicken, separable fat, raw",,poultry,raw,non-veg,629,3.73,0,67.95,0,0,32,0.7,7,0.07,3.3,28.91,usda_sr_legacy_2018-04
 usda:172855,"Chicken, skin (drumsticks and thighs), raw",,poultry,raw,non-veg,440,9.58,0.79,44.23,0,0,51,0.37,6,0.65,0.2,44.91,usda_sr_legacy_2018-04
 usda:171055,"Chicken, skin only, cooked, roasted",,poultry,cooked,non-veg,454,20.36,0,40.68,0,0,65,1.51,14,0.2,0.2,40.29,usda_sr_legacy_2018-04
@@ -1059,79 +1059,80 @@ usda:173749,"Beans, small white, raw",,pulses,raw,veg,336,21.11,62.25,1.18,24.9,
 usda:175204,"Beans, white, canned",,pulses,canned,veg,114,7.26,21.2,0.29,4.8,0.29,340,2.99,73,0,0,70.1,usda_sr_legacy_2018-04
 usda:175203,"Beans, white, cooked, boiled",,pulses,cooked,veg,139,9.73,25.09,0.35,6.3,0.34,6,3.7,90,0,0,63.08,usda_sr_legacy_2018-04
 usda:175202,"Beans, white, raw",,pulses,raw,veg,333,23.36,60.27,0.85,15.2,2.11,16,10.44,240,0,0,11.32,usda_sr_legacy_2018-04
+usda:174288,Besan (gram flour),besan|gram flour|chickpea flour|chickpea flour (besan),pulses,dry,veg,387,22.39,57.82,6.69,10.8,10.85,64,4.86,45,0,0,10.28,usda_sr_legacy_2018-04
 usda:173735,"Black beans, cooked",,pulses,cooked,veg,132,8.86,23.71,0.54,8.7,0.32,1,2.1,27,0,0,65.74,usda_sr_legacy_2018-04
 usda:173734,"Black beans, dry",,pulses,raw,veg,341,21.6,62.36,1.42,15.5,2.12,5,5.02,123,0,0,11.02,usda_sr_legacy_2018-04
-usda:172427,"Black gram (urad dal), cooked",boiled urad dal,pulses,cooked,veg,105,7.54,18.34,0.55,6.4,2.01,7,1.75,53,0,0,72.51,usda_sr_legacy_2018-04
-usda:174259,"Black gram (urad dal), dry",urad dal dry|sabut urad|black gram,pulses,raw,veg,341,25.21,58.99,1.64,18.3,,38,7.57,138,0,0,10.8,usda_sr_legacy_2018-04
-usda:175209,"Black-eyed peas (lobia), cooked",boiled lobia,pulses,cooked,veg,117,8.13,20.32,0.71,3.6,,19,3.05,26,0,0,69.7,usda_sr_legacy_2018-04
-usda:173758,"Black-eyed peas (lobia), dry",lobia|chawli|rongi|black-eyed peas,pulses,raw,veg,336,23.52,60.03,1.26,10.6,6.9,16,8.27,110,0,0,11.95,usda_sr_legacy_2018-04
 usda:2644284,"Blackeye pea, dry",,pulses,dry,veg,346,21.2,61.8,2.42,,,3.5,5.93,71.4,,,11,usda_foundation_2026-10
 usda:175205,"Broadbeans (fava beans), raw",,pulses,raw,veg,341,26.12,58.29,1.53,25,5.7,13,6.7,103,0,0,10.98,usda_sr_legacy_2018-04
+usda:173757,"Chana (chickpeas), cooked","chana|chickpeas|kabuli chana|boiled chana|boiled chickpeas|boiled chole|chickpeas (chana), cooked",pulses,cooked,veg,164,8.86,27.42,2.59,7.6,4.8,7,2.89,49,0,0,60.21,usda_sr_legacy_2018-04
+usda:173756,"Chana (chickpeas), dry","dry chana|kabuli chana dry|dry chickpeas|garbanzo|bengal gram|chickpeas (chana), dry",pulses,raw,veg,378,20.47,62.95,6.04,12.2,10.7,24,4.31,57,0,0,7.68,usda_sr_legacy_2018-04
 usda:169886,"Chicken, meatless",,pulses,dry,veg,224,23.64,3.64,12.73,3.6,0,709,3.27,35,2.18,0,58.84,usda_sr_legacy_2018-04
 usda:167719,"Chicken, meatless, breaded, fried",,pulses,cooked,veg,234,21.28,8.51,12.77,4.3,0,400,3.83,42,5.11,0,56.44,usda_sr_legacy_2018-04
-usda:174288,Chickpea flour (besan),besan|gram flour|chickpea flour,pulses,dry,veg,387,22.39,57.82,6.69,10.8,10.85,64,4.86,45,0,0,10.28,usda_sr_legacy_2018-04
-usda:173757,"Chickpeas (chana), cooked",boiled chana|boiled chickpeas|boiled chole,pulses,cooked,veg,164,8.86,27.42,2.59,7.6,4.8,7,2.89,49,0,0,60.21,usda_sr_legacy_2018-04
-usda:173756,"Chickpeas (chana), dry",chana|kabuli chana|dry chickpeas|garbanzo|bengal gram,pulses,raw,veg,378,20.47,62.95,6.04,12.2,10.7,24,4.31,57,0,0,7.68,usda_sr_legacy_2018-04
 usda:173800,"Chickpeas, canned, drained",,pulses,canned,veg,139,7.05,22.53,2.77,6.4,4.01,246,1.07,45,0,0,66.72,usda_sr_legacy_2018-04
 usda:175207,"Chili with beans, canned",,pulses,canned,non-veg,103,6.12,13.24,3.76,3.3,1.65,423,3.43,47,0,0,75.51,usda_sr_legacy_2018-04
 usda:175208,"Cowpeas, catjang, raw",,pulses,raw,veg,343,23.85,59.64,2.07,10.7,,58,9.95,85,0,0,11.05,usda_sr_legacy_2018-04
 usda:1104705,"Flour, soy, defatted",,pulses,dry,veg,366,51.1,32.9,3.33,24.3,,2,7.34,338,,,6.24,usda_foundation_2026-10
 usda:1104766,"Flour, soy, full-fat",,pulses,dry,veg,452,38.6,27.9,20.7,,,2,9.51,258,,,7.85,usda_foundation_2026-10
 usda:169887,"Frankfurter, meatless",,pulses,dry,veg,233,19.61,7.7,13.73,3.9,0,471,1.41,33,2.35,0,58,usda_sr_legacy_2018-04
+usda:321358,Hummus,"hummus, plain",pulses,prepared,veg,229,7.35,14.9,17.1,5.4,0.34,438,2.41,41,,,58.7,usda_foundation_2026-10
 usda:172454,"Hummus, home prepared",,pulses,prepared,veg,177,4.86,20.12,8.59,4,0.27,242,1.56,49,0,0,64.87,usda_sr_legacy_2018-04
-usda:321358,"Hummus, plain",hummus,pulses,prepared,veg,229,7.35,14.9,17.1,5.4,0.34,438,2.41,41,,,58.7,usda_foundation_2026-10
 usda:175210,"Hyacinth beans, raw",,pulses,raw,veg,344,23.9,60.74,1.69,25.6,,21,5.1,130,0,0,9.38,usda_sr_legacy_2018-04
-usda:175194,"Kidney beans, red (rajma), cooked",boiled rajma|cooked kidney beans,pulses,cooked,veg,127,8.67,22.8,0.5,7.4,0.32,2,2.94,28,0,0,66.94,usda_sr_legacy_2018-04
-usda:173744,"Kidney beans, red (rajma), dry",dry rajma|raw rajma|red kidney beans,pulses,raw,veg,337,22.53,61.29,1.06,15.2,2.1,12,6.69,83,0,0,11.75,usda_sr_legacy_2018-04
-usda:172421,"Lentils (masoor), cooked",boiled masoor dal|boiled lentils,pulses,cooked,veg,116,9.02,20.13,0.38,7.9,1.8,2,3.33,19,0,0,69.64,usda_sr_legacy_2018-04
-usda:172420,"Lentils (masoor), dry",masoor dal dry|lal masoor|red lentil dry,pulses,raw,veg,352,24.63,63.35,1.06,10.7,2.03,6,6.51,35,0,0,8.26,usda_sr_legacy_2018-04
 usda:2644283,"Lentils, dry",,pulses,dry,veg,351,23.6,62.2,1.92,,,0,7.16,61.8,,,9.45,usda_foundation_2026-10
 usda:174284,"Lentils, pink or red, raw",,pulses,raw,veg,358,23.91,63.1,2.17,10.8,,7,7.39,48,0,0,7.82,usda_sr_legacy_2018-04
 usda:174254,"Lima beans, large, canned",,pulses,canned,veg,79,4.93,14.91,0.17,4.8,,336,1.81,21,0,0,77.08,usda_sr_legacy_2018-04
 usda:174253,"Lima beans, large, cooked, boiled",,pulses,cooked,veg,115,7.8,20.88,0.38,7,2.9,2,2.39,17,0,0,69.79,usda_sr_legacy_2018-04
 usda:174252,"Lima beans, large, raw",,pulses,raw,veg,338,21.46,63.38,0.69,19,8.5,18,7.51,81,0,0,10.17,usda_sr_legacy_2018-04
 usda:174255,"Lima beans, thin seeded (baby), raw",,pulses,raw,veg,335,20.62,62.83,0.93,20.6,8.32,13,6.19,81,0,0,12.07,usda_sr_legacy_2018-04
+usda:175209,"Lobia (black-eyed peas), cooked","lobia|chawli|rongi|black-eyed peas|boiled lobia|black-eyed peas (lobia), cooked",pulses,cooked,veg,117,8.13,20.32,0.71,3.6,,19,3.05,26,0,0,69.7,usda_sr_legacy_2018-04
+usda:173758,"Lobia (black-eyed peas), dry","dry lobia|black-eyed peas dry|black-eyed peas (lobia), dry",pulses,raw,veg,336,23.52,60.03,1.26,10.6,6.9,16,8.27,110,0,0,11.95,usda_sr_legacy_2018-04
 usda:169066,"Luncheon slices, meatless",,pulses,dry,veg,189,17.78,4.44,11.11,1.1,2.22,711,1.8,41,4,0,65.01,usda_sr_legacy_2018-04
 usda:172424,"Lupins, cooked, boiled",,pulses,cooked,veg,119,15.57,9.88,2.92,2.8,,4,1.2,51,0,0,71.08,usda_sr_legacy_2018-04
 usda:172423,"Lupins, raw",,pulses,raw,veg,371,36.17,40.37,9.74,18.9,,15,4.36,176,0,0,10.44,usda_sr_legacy_2018-04
+usda:172421,"Masoor dal, cooked","boiled masoor dal|boiled lentils|lentils (masoor), cooked",pulses,cooked,veg,116,9.02,20.13,0.38,7.9,1.8,2,3.33,19,0,0,69.64,usda_sr_legacy_2018-04
+usda:172420,"Masoor dal, dry","masoor dal dry|lal masoor|red lentil dry|lentils (masoor), dry",pulses,raw,veg,352,24.63,63.35,1.06,10.7,2.03,6,6.51,35,0,0,8.26,usda_sr_legacy_2018-04
+usda:172428,"Matar dal (split peas), dry","matar dal|split green peas|split green peas, dry",pulses,raw,veg,364,23.12,61.63,3.89,22.2,3.14,5,4.73,46,0,0,8.69,usda_sr_legacy_2018-04
+usda:172425,"Matki (moth beans), dry","moth|matki|moth beans|moth beans (matki), dry",pulses,raw,veg,343,22.94,61.52,1.61,,,30,10.85,150,0,0,9.68,usda_sr_legacy_2018-04
 usda:174268,Meat extender,,pulses,dry,veg,311,41.71,34.71,2.97,17.5,,10,11.99,204,6,0,7.48,usda_sr_legacy_2018-04
 usda:169067,"Meatballs, meatless",,pulses,dry,veg,197,21,8,9,4.6,1.25,550,2.16,25,1.5,0,58,usda_sr_legacy_2018-04
 usda:172442,Miso,,pulses,dry,veg,198,12.79,25.37,6.01,5.4,6.2,3728,2.49,57,0.08,0,43.02,usda_sr_legacy_2018-04
-usda:172425,"Moth beans (matki), dry",moth|matki|moth beans,pulses,raw,veg,343,22.94,61.52,1.61,,,30,10.85,150,0,0,9.68,usda_sr_legacy_2018-04
-usda:174257,"Mung beans (moong), cooked",boiled moong dal|boiled moong,pulses,cooked,veg,105,7.02,19.15,0.38,7.6,2,2,1.4,27,0,0,72.66,usda_sr_legacy_2018-04
-usda:174256,"Mung beans (moong), dry",moong dal dry|sabut moong|hari moong|green gram,pulses,raw,veg,347,23.86,62.62,1.15,16.3,6.6,15,6.74,132,0,0,9.05,usda_sr_legacy_2018-04
+usda:174257,"Moong dal, cooked","boiled moong dal|boiled moong|mung beans (moong), cooked",pulses,cooked,veg,105,7.02,19.15,0.38,7.6,2,2,1.4,27,0,0,72.66,usda_sr_legacy_2018-04
+usda:174256,"Moong dal, dry","moong dal dry|sabut moong|hari moong|green gram|mung beans (moong), dry",pulses,raw,veg,347,23.86,62.62,1.15,16.3,6.6,15,6.74,132,0,0,9.05,usda_sr_legacy_2018-04
 usda:172443,Natto,,pulses,dry,veg,211,19.4,12.68,11,5.4,4.89,7,8.6,217,0,0,55.02,usda_sr_legacy_2018-04
 usda:172452,Okara,,pulses,dry,veg,76,3.52,12.23,1.73,,,9,1.3,80,0,0,81.64,usda_sr_legacy_2018-04
 usda:168106,"Papad, dry",raw papad|dry papad,pulses,dry,veg,371,25.56,59.87,3.25,18.6,0,1745,7.8,143,0,0,3.49,usda_sr_legacy_2018-04
 usda:174267,"Peanut flour, defatted",,pulses,dry,veg,327,52.2,34.7,0.55,15.8,8.22,180,2.1,140,0,0,7.8,usda_sr_legacy_2018-04
-usda:172437,"Pigeon peas (toor dal), cooked",boiled toor dal|plain toor dal,pulses,cooked,veg,121,6.76,23.25,0.38,6.7,,5,1.11,43,0,0,68.55,usda_sr_legacy_2018-04
-usda:172436,"Pigeon peas (toor dal), dry",toor dal dry|arhar dal dry|tuvar dal|red gram,pulses,raw,veg,343,21.7,62.78,1.49,15,,17,5.23,130,0,0,10.59,usda_sr_legacy_2018-04
+usda:175194,"Rajma (kidney beans), cooked","boiled rajma|cooked kidney beans|kidney beans, red (rajma), cooked",pulses,cooked,veg,127,8.67,22.8,0.5,7.4,0.32,2,2.94,28,0,0,66.94,usda_sr_legacy_2018-04
+usda:173744,"Rajma (kidney beans), dry","dry rajma|raw rajma|red kidney beans|kidney beans, red (rajma), dry",pulses,raw,veg,337,22.53,61.29,1.06,15.2,2.1,12,6.69,83,0,0,11.75,usda_sr_legacy_2018-04
 usda:2758985,"Refried beans, canned, vegetarian",,pulses,canned,veg,90.3,4.5,15,1.34,4.2,,281,1.54,31,,0,77.5,usda_foundation_2026-10
 usda:174269,"Sausage, meatless",,pulses,dry,veg,255,20.28,8.09,18.16,2.8,0,888,3.72,63,0,0,50.4,usda_sr_legacy_2018-04
-usda:174275,"Soy flour, defatted (soya chunks base)",soya chunks|soya nuggets|nutrela|tvp|soya granules,pulses,dry,veg,327,51.46,33.92,1.22,17.5,16.42,20,9.24,241,0,0,7.25,usda_sr_legacy_2018-04
+usda:172449,Soft tofu,"tofu, soft",pulses,dry,veg,61,7.17,1.18,3.69,0.2,0.7,8,1.11,111,0,0,87.26,usda_sr_legacy_2018-04
 usda:174273,"Soy flour, full-fat, raw",,pulses,raw,veg,434,37.81,31.92,20.65,9.6,7.5,13,6.37,206,0,0,5.16,usda_sr_legacy_2018-04
 usda:174274,"Soy flour, full-fat, roasted",,pulses,cooked,veg,439,38.09,30.38,21.86,9.7,7.61,12,5.82,188,0,0,3.81,usda_sr_legacy_2018-04
 usda:174276,Soy protein isolate,,pulses,dry,veg,335,88.32,0,3.39,0,0,1005,14.5,178,0,0,4.98,usda_sr_legacy_2018-04
+usda:174275,Soya chunks (dry),"soya chunks|soya nuggets|nutrela|tvp|soya granules|soy flour, defatted (soya chunks base)",pulses,dry,veg,327,51.46,33.92,1.22,17.5,16.42,20,9.24,241,0,0,7.25,usda_sr_legacy_2018-04
 usda:169083,"Soybean, curd cheese",,pulses,dry,veg,151,12.5,6.9,8.1,0,1.6,20,5.6,188,0,0,70.9,usda_sr_legacy_2018-04
+usda:174271,"Soybeans, cooked","soybeans, mature, cooked",pulses,cooked,veg,172,18.21,8.36,8.97,6,3,1,5.14,102,0,0,62.55,usda_sr_legacy_2018-04
+usda:174270,"Soybeans, dry","soyabean|soya bean|soybeans, mature, dry",pulses,raw,veg,446,36.49,30.16,19.94,9.3,7.33,2,15.7,277,0,0,8.54,usda_sr_legacy_2018-04
 usda:172441,"Soybeans, dry roasted",,pulses,cooked,veg,449,43.32,28.98,21.62,8.1,,2,3.95,140,0,0,0.8,usda_sr_legacy_2018-04
-usda:174271,"Soybeans, mature, cooked",,pulses,cooked,veg,172,18.21,8.36,8.97,6,3,1,5.14,102,0,0,62.55,usda_sr_legacy_2018-04
-usda:174270,"Soybeans, mature, dry",soyabean|soya bean,pulses,raw,veg,446,36.49,30.16,19.94,9.3,7.33,2,15.7,277,0,0,8.54,usda_sr_legacy_2018-04
 usda:172440,"Soybeans, roasted, salted",,pulses,cooked,veg,469,38.55,30.22,25.4,17.7,4.2,163,3.9,138,0,0,1.95,usda_sr_legacy_2018-04
 usda:172429,"Split green peas, cooked",boiled split peas,pulses,cooked,veg,118,8.34,21.1,0.39,8.3,2.9,2,1.29,14,0,0,69.49,usda_sr_legacy_2018-04
-usda:172428,"Split green peas, dry",matar dal|split green peas,pulses,raw,veg,364,23.12,61.63,3.89,22.2,3.14,5,4.73,46,0,0,8.69,usda_sr_legacy_2018-04
 usda:174272,Tempeh,,pulses,dry,veg,192,20.29,7.64,10.8,,,9,2.7,111,0.08,0,59.65,usda_sr_legacy_2018-04
 usda:172467,"Tempeh, cooked",,pulses,cooked,veg,195,19.91,7.62,11.38,,,14,2.13,96,0.14,0,59.56,usda_sr_legacy_2018-04
+usda:172448,Tofu,"soya paneer|tofu, firm",pulses,dry,veg,78,9.04,2.85,4.17,0.9,0.6,12,1.61,201,0,0,82.93,usda_sr_legacy_2018-04
 usda:167722,Tofu yogurt,,pulses,dry,veg,94,3.5,15.96,1.8,0.2,1.24,35,1.06,118,0,0,77.5,usda_sr_legacy_2018-04
 usda:172450,"Tofu, dried-frozen (koyadofu)",,pulses,frozen,veg,477,52.47,10.03,30.34,7.2,,6,9.73,364,0,0,5.78,usda_sr_legacy_2018-04
-usda:172448,"Tofu, firm",tofu|soya paneer,pulses,dry,veg,78,9.04,2.85,4.17,0.9,0.6,12,1.61,201,0,0,82.93,usda_sr_legacy_2018-04
 usda:172451,"Tofu, fried",,pulses,cooked,veg,270,18.82,8.86,20.18,3.9,2.72,16,4.87,372,0,0,50.52,usda_sr_legacy_2018-04
-usda:172449,"Tofu, soft",,pulses,dry,veg,61,7.17,1.18,3.69,0.2,0.7,8,1.11,111,0,0,87.26,usda_sr_legacy_2018-04
+usda:172437,"Toor dal, cooked","boiled toor dal|plain toor dal|pigeon peas (toor dal), cooked",pulses,cooked,veg,121,6.76,23.25,0.38,6.7,,5,1.11,43,0,0,68.55,usda_sr_legacy_2018-04
+usda:172436,"Toor dal, dry","toor dal dry|arhar dal dry|tuvar dal|red gram|pigeon peas (toor dal), dry",pulses,raw,veg,343,21.7,62.78,1.49,15,,17,5.23,130,0,0,10.59,usda_sr_legacy_2018-04
+usda:172427,"Urad dal, cooked","boiled urad dal|black gram (urad dal), cooked",pulses,cooked,veg,105,7.54,18.34,0.55,6.4,2.01,7,1.75,53,0,0,72.51,usda_sr_legacy_2018-04
+usda:174259,"Urad dal, dry","urad dal dry|sabut urad|black gram|black gram (urad dal), dry",pulses,raw,veg,341,25.21,58.99,1.64,18.3,,38,7.57,138,0,0,10.8,usda_sr_legacy_2018-04
 usda:169068,Vegetarian fillets,,pulses,dry,veg,290,23,9,18,6.1,0.8,490,2,95,4.2,0,45,usda_sr_legacy_2018-04
 usda:169888,Vegetarian meatloaf or patties,,pulses,dry,veg,197,21,8,9,4.6,1.2,550,2.1,29,2.4,0,58,usda_sr_legacy_2018-04
 usda:169884,"Vermicelli, made from soy",,pulses,dry,veg,331,0.1,82.32,0.1,3.9,17.44,4,1.81,55,0,0,11.9,usda_sr_legacy_2018-04
 usda:174283,"Winged beans, raw",,pulses,raw,veg,409,29.65,41.71,16.32,25.9,,38,13.44,440,0,0,8.34,usda_sr_legacy_2018-04
 usda:174282,"Yardlong beans, cooked, boiled",,pulses,cooked,veg,118,8.29,21.09,0.45,3.8,,5,2.64,42,0,0,68.8,usda_sr_legacy_2018-04
 usda:174281,"Yardlong beans, raw",,pulses,raw,veg,347,24.33,61.91,1.31,11,,17,8.61,138,0,0,8.43,usda_sr_legacy_2018-04
+usda:167959,Air-popped popcorn,"popcorn|popcorn, air-popped",snacks,cooked,veg,387,12.94,77.78,4.54,14.5,0.87,8,3.19,7,0,0,3.32,usda_sr_legacy_2018-04
 usda:173150,"Bagel chips, plain",,snacks,prepared,veg,451,12.34,66.36,15.14,4.1,6.02,233,5.05,24,0,0,5.05,usda_sr_legacy_2018-04
 usda:168849,Banana chips,,snacks,prepared,veg,519,2.3,58.4,33.6,7.7,35.34,6,1.25,18,0,0,4.3,usda_sr_legacy_2018-04
 usda:167536,"Beef jerky, chopped and formed",,snacks,prepared,non-veg,410,33.2,11,25.6,1.8,9,1785,5.42,20,0.99,0.3,23.36,usda_sr_legacy_2018-04
@@ -1148,24 +1149,23 @@ usda:174650,Milk and cereal bar,,snacks,prepared,veg,413,6.47,72.05,10.98,0.4,45
 usda:173157,"Peas, roasted, wasabi-flavored",,snacks,cooked,veg,432,14.11,62.2,14.11,3.8,14.11,300,3.8,123,0,0,6.93,usda_sr_legacy_2018-04
 usda:173147,"Pita chips, salted",,snacks,prepared,veg,457,11.79,68.26,15.2,3.8,4.76,854,4.59,17,0,0,2,usda_sr_legacy_2018-04
 usda:173142,"Plantain chips, salted",,snacks,prepared,veg,531,2.28,63.84,29.59,3.5,0.92,202,0.97,9,0,0,2.09,usda_sr_legacy_2018-04
-usda:167959,"Popcorn, air-popped",popcorn,snacks,cooked,veg,387,12.94,77.78,4.54,14.5,0.87,8,3.19,7,0,0,3.32,usda_sr_legacy_2018-04
 usda:167550,"Popcorn, cakes",,snacks,prepared,veg,384,9.7,80.1,3.1,2.9,0.72,288,1.87,9,0,0,5,usda_sr_legacy_2018-04
 usda:167551,"Popcorn, caramel-coated, with peanuts",,snacks,prepared,veg,400,6.4,80.7,7.8,3.8,45.36,177,3.91,66,0,0,3.3,usda_sr_legacy_2018-04
 usda:167960,"Popcorn, cheese-flavor",,snacks,prepared,veg,526,9.3,51.6,33.2,9.9,0.79,889,2.24,113,0.53,0,2.5,usda_sr_legacy_2018-04
 usda:169861,"Popcorn, home-prepared, oil-popped, unsalted",,snacks,cooked,veg,500,9,58.1,28.1,10,0.54,3,2.78,10,0,0,2.8,usda_sr_legacy_2018-04
 usda:167549,"Popcorn, oil-popped, microwave, regular flavor, no trans fat",,snacks,cooked,veg,583,7.29,45.06,43.55,8.1,0.46,909,1.98,4,0,0,1.2,usda_sr_legacy_2018-04
 usda:167961,"Pork skins, plain",,snacks,prepared,non-veg,544,61.3,0,31.3,0,0,1818,0.88,30,0.64,0,1.8,usda_sr_legacy_2018-04
+usda:169677,Potato chips,"chips|salted chips|potato chips, plain, salted",snacks,prepared,veg,532,6.39,53.83,33.98,3.1,0.33,527,1.28,21,0,0,1.86,usda_sr_legacy_2018-04
 usda:169682,"Potato chips, cheese-flavor",,snacks,prepared,veg,496,8.5,57.7,27.2,5.2,,458,1.84,72,0,,1.8,usda_sr_legacy_2018-04
 usda:174805,"Potato chips, lightly salted",,snacks,prepared,veg,560,6.72,53.54,35.39,4.2,0.34,187,1.43,24,0,0,1.35,usda_sr_legacy_2018-04
 usda:174804,"Potato chips, made from dried potatoes (preformed), multigrain",,snacks,dried,veg,505,5.3,65.34,24.74,2.7,4.08,544,0.85,26,0,0,2.27,usda_sr_legacy_2018-04
-usda:169677,"Potato chips, plain, salted",potato chips|chips|salted chips,snacks,prepared,veg,532,6.39,53.83,33.98,3.1,0.33,527,1.28,21,0,0,1.86,usda_sr_legacy_2018-04
 usda:170649,"Potato chips, plain, unsalted",,snacks,prepared,veg,536,7,52.9,34.6,4.8,0.22,8,1.63,24,0,0,1.9,usda_sr_legacy_2018-04
 usda:169046,"Potato chips, white, restructured, baked",,snacks,cooked,veg,469,5,71.4,18.2,4.8,5.01,536,0.8,125,0,0,1.4,usda_sr_legacy_2018-04
 usda:168854,Potato sticks,,snacks,prepared,veg,522,6.7,53.3,34.4,3.4,0.22,633,2.27,18,0,0,2.2,usda_sr_legacy_2018-04
+usda:167555,Pretzels,"pretzels, hard, salted",snacks,prepared,veg,384,10.04,80.39,2.93,3.4,2.21,1240,4.58,27,0,0,3.13,usda_sr_legacy_2018-04
 usda:174806,"Pretzels, gluten- free made with cornstarch and potato flour",,snacks,dry,veg,389,3.52,78.62,6.67,3.3,4.22,1567,0.46,0,0,0,6.91,usda_sr_legacy_2018-04
 usda:167556,"Pretzels, hard, confectioner's coating, chocolate-flavor",,snacks,prepared,veg,457,7.5,70.9,16.7,2.4,38.8,569,2,74,0,0,2.5,usda_sr_legacy_2018-04
 usda:170249,"Pretzels, hard, plain, made with enriched flour, unsalted",,snacks,dry,veg,381,9.1,79.2,3.5,2.8,2.21,250,4.32,36,0,0,3.3,usda_sr_legacy_2018-04
-usda:167555,"Pretzels, hard, salted",pretzels,snacks,prepared,veg,384,10.04,80.39,2.93,3.4,2.21,1240,4.58,27,0,0,3.13,usda_sr_legacy_2018-04
 usda:169064,"Pretzels, soft",,snacks,prepared,veg,338,8.2,69.39,3.1,1.7,0.25,203,3.92,23,0,0,15,usda_sr_legacy_2018-04
 usda:174790,"Pretzels, soft, unsalted",,snacks,prepared,veg,345,8.2,71.04,3.1,1.7,0.25,252,3.92,23,0,0,15,usda_sr_legacy_2018-04
 usda:173006,Rice and Wheat cereal bar,,snacks,prepared,veg,409,9.09,72.73,9.09,1.8,31.8,428,2.56,31,0,0,7.5,usda_sr_legacy_2018-04
@@ -1181,35 +1181,35 @@ usda:173156,"Snack, Pretzel, hard chocolate coated",,snacks,prepared,veg,467,7.0
 usda:173140,"Soy chips or crisps, salted",,snacks,prepared,veg,385,26.5,53.15,7.35,3.5,1.8,842,5.2,171,0,0,8.5,usda_sr_legacy_2018-04
 usda:174783,"Sweet potato chips, unsalted",,snacks,prepared,veg,532,2.94,56.82,32.35,8.8,8.82,35,2.12,59,0,0,4.51,usda_sr_legacy_2018-04
 usda:168865,Taro chips,,snacks,prepared,veg,498,2.3,68.1,24.9,7.2,3.82,342,1.2,60,0,0,2,usda_sr_legacy_2018-04
-usda:167558,"Tortilla chips, plain, salted",tortilla chips|nachos,snacks,prepared,veg,472,7.1,67.78,20.68,5.4,0.78,328,1.52,106,0.36,0,2.64,usda_sr_legacy_2018-04
+usda:167558,Tortilla chips,"nachos|tortilla chips, plain, salted",snacks,prepared,veg,472,7.1,67.78,20.68,5.4,0.78,328,1.52,106,0.36,0,2.64,usda_sr_legacy_2018-04
 usda:167970,"Tortilla chips, taco-flavor",,snacks,prepared,veg,480,7.9,63.1,24.2,5.3,,787,2.02,155,0,,1.6,usda_sr_legacy_2018-04
 usda:168116,"Tortilla chips, unsalted, white corn",,snacks,prepared,veg,503,7.79,65.32,23.36,5.3,1,15,2.32,174,0.36,0,2.09,usda_sr_legacy_2018-04
 usda:167969,"Trail mix, regular, with chocolate chips, salted nuts and seeds",,snacks,dry,veg,484,14.2,44.9,31.9,5,23.88,121,3.39,109,0,0,6.6,usda_sr_legacy_2018-04
 usda:174796,"Vegetable chips, made from garden vegetables",,snacks,prepared,veg,473,5.32,60.43,23.3,4.7,4.04,412,1.55,52,0,0,6.31,usda_sr_legacy_2018-04
 usda:173152,"Yucca (cassava) chips, salted",,snacks,prepared,veg,515,1.34,69.23,25.91,3.7,3.36,296,0.72,52,,,2.8,usda_sr_legacy_2018-04
 usda:175040,Baking soda,,spices,dry,veg,0,0,0,0,0,0,27360,0,0,0,0,0.2,usda_sr_legacy_2018-04
-usda:170917,"Bay leaf, dried",bay leaf|tej patta,spices,dry,veg,313,7.61,74.97,8.36,26.3,,23,43,834,0,0,5.44,usda_sr_legacy_2018-04
-usda:170931,"Black pepper, ground",black pepper|kali mirch,spices,dry,veg,251,10.39,63.95,3.26,25.3,0.64,20,9.71,443,0,0,12.46,usda_sr_legacy_2018-04
-usda:170918,Caraway seed,caraway|shahi jeera|ajwain proxy,spices,dry,veg,333,19.77,49.9,14.59,38,0.64,17,16.23,689,0,0,9.87,usda_sr_legacy_2018-04
-usda:170919,"Cardamom, ground",cardamom|elaichi|hari elaichi,spices,dry,veg,311,10.76,68.47,6.7,28,,18,13.97,383,0,0,8.28,usda_sr_legacy_2018-04
-usda:171320,"Cinnamon, ground",cinnamon|dalchini,spices,dry,veg,247,3.99,80.59,1.24,53.1,2.17,10,8.32,1002,0,0,10.58,usda_sr_legacy_2018-04
-usda:171321,"Cloves, ground",cloves|laung,spices,dry,veg,274,5.97,65.53,13,33.9,2.38,277,11.83,632,0,0,9.87,usda_sr_legacy_2018-04
-usda:170921,"Coriander leaf, dried",kasuri methi|dried coriander leaf,spices,dried,veg,279,21.93,52.1,4.78,10.4,7.27,211,42.46,1246,0,0,7.3,usda_sr_legacy_2018-04
-usda:170922,Coriander seed,coriander powder|dhania powder|sukha dhania,spices,dry,veg,298,12.37,54.99,17.77,41.9,,35,16.32,709,0,0,8.86,usda_sr_legacy_2018-04
-usda:170923,Cumin seed,cumin|jeera|zeera,spices,dry,veg,375,17.81,44.24,22.27,10.5,2.25,168,66.36,931,0,0,8.06,usda_sr_legacy_2018-04
-usda:170924,Curry powder (masala blend),garam masala|curry powder|sabzi masala,spices,dry,veg,325,14.29,55.83,14.01,53.2,2.76,52,19.1,525,0,0,8.8,usda_sr_legacy_2018-04
-usda:171323,Fennel seed,fennel|saunf|fennel seeds,spices,dry,veg,345,15.8,52.29,14.87,39.8,,88,18.54,1196,0,0,8.81,usda_sr_legacy_2018-04
-usda:171324,Fenugreek seed,methi dana|fenugreek seeds,spices,dry,veg,323,23,58.35,6.41,24.6,,67,33.53,176,0,0,8.84,usda_sr_legacy_2018-04
+usda:170917,Bay leaf (tej patta),"bay leaf|tej patta|bay leaf, dried",spices,dry,veg,313,7.61,74.97,8.36,26.3,,23,43,834,0,0,5.44,usda_sr_legacy_2018-04
+usda:170931,Black pepper (kali mirch),"black pepper|kali mirch|black pepper, ground",spices,dry,veg,251,10.39,63.95,3.26,25.3,0.64,20,9.71,443,0,0,12.46,usda_sr_legacy_2018-04
+usda:170918,Caraway (shahi jeera),caraway|shahi jeera|ajwain proxy|caraway seed,spices,dry,veg,333,19.77,49.9,14.59,38,0.64,17,16.23,689,0,0,9.87,usda_sr_legacy_2018-04
+usda:170919,Cardamom (elaichi),"cardamom|elaichi|hari elaichi|cardamom, ground",spices,dry,veg,311,10.76,68.47,6.7,28,,18,13.97,383,0,0,8.28,usda_sr_legacy_2018-04
+usda:171320,Cinnamon (dalchini),"cinnamon|dalchini|cinnamon, ground",spices,dry,veg,247,3.99,80.59,1.24,53.1,2.17,10,8.32,1002,0,0,10.58,usda_sr_legacy_2018-04
+usda:171321,Cloves (laung),"cloves|laung|cloves, ground",spices,dry,veg,274,5.97,65.53,13,33.9,2.38,277,11.83,632,0,0,9.87,usda_sr_legacy_2018-04
+usda:170922,Coriander seeds (dhania),coriander powder|dhania powder|sukha dhania|coriander seed,spices,dry,veg,298,12.37,54.99,17.77,41.9,,35,16.32,709,0,0,8.86,usda_sr_legacy_2018-04
+usda:170923,Cumin seeds (jeera),cumin|jeera|zeera|cumin seed,spices,dry,veg,375,17.81,44.24,22.27,10.5,2.25,168,66.36,931,0,0,8.06,usda_sr_legacy_2018-04
+usda:175043,Dry yeast,"yeast, active dry",spices,dry,veg,325,40.44,41.22,7.61,26.9,0,51,2.17,30,0.07,0,5.08,usda_sr_legacy_2018-04
+usda:171323,Fennel seeds (saunf),fennel|saunf|fennel seeds|fennel seed,spices,dry,veg,345,15.8,52.29,14.87,39.8,,88,18.54,1196,0,0,8.81,usda_sr_legacy_2018-04
+usda:171324,Fenugreek seeds (methi dana),methi dana|fenugreek seeds|fenugreek seed,spices,dry,veg,323,23,58.35,6.41,24.6,,67,33.53,176,0,0,8.84,usda_sr_legacy_2018-04
+usda:170924,Garam masala (curry powder),garam masala|curry powder|sabzi masala|curry powder (masala blend),spices,dry,veg,325,14.29,55.83,14.01,53.2,2.76,52,19.1,525,0,0,8.8,usda_sr_legacy_2018-04
 usda:171325,Garlic powder,lahsun powder,spices,dry,veg,331,16.55,72.73,0.73,9,2.43,60,5.65,79,0,0,6.45,usda_sr_legacy_2018-04
-usda:170926,"Ginger, ground",dry ginger powder|sonth,spices,dry,veg,335,8.98,71.62,4.24,14.1,3.39,27,19.8,114,0,0,9.94,usda_sr_legacy_2018-04
-usda:173475,"Mint leaves (spearmint), raw",mint|pudina|mint leaves,spices,raw,veg,44,3.29,8.41,0.73,6.8,,30,11.87,199,0,0,85.55,usda_sr_legacy_2018-04
-usda:170929,"Mustard seed, ground",mustard seeds|rai|sarson dana,spices,dry,veg,508,26.08,28.09,36.24,12.2,6.79,13,9.21,266,0,0,5.27,usda_sr_legacy_2018-04
-usda:171326,"Nutmeg, ground",nutmeg|jaiphal,spices,dry,veg,525,5.84,49.29,36.31,20.8,2.99,16,3.04,184,0,0,6.23,usda_sr_legacy_2018-04
-usda:170932,"Red chili pepper (cayenne), ground",red chili powder|lal mirch powder|cayenne,spices,dry,veg,318,12.01,56.63,17.27,27.2,10.34,30,7.8,148,0,0,8.05,usda_sr_legacy_2018-04
-usda:170934,Saffron,kesar|zafran,spices,dry,veg,310,11.43,65.37,5.85,3.9,,148,11.1,111,0,0,11.9,usda_sr_legacy_2018-04
-usda:173468,"Salt, table",salt|namak|table salt,spices,dry,veg,0,0,0,0,0,0,38758,0.33,24,0,0,0.2,usda_sr_legacy_2018-04
-usda:172231,"Turmeric, ground",turmeric|haldi|turmeric powder,spices,dry,veg,312,9.68,67.14,3.25,22.7,3.21,27,55,168,0,0,12.85,usda_sr_legacy_2018-04
-usda:175043,"Yeast, active dry",,spices,dry,veg,325,40.44,41.22,7.61,26.9,0,51,2.17,30,0.07,0,5.08,usda_sr_legacy_2018-04
+usda:170926,Ginger powder (sonth),"dry ginger powder|sonth|ginger, ground",spices,dry,veg,335,8.98,71.62,4.24,14.1,3.39,27,19.8,114,0,0,9.94,usda_sr_legacy_2018-04
+usda:170921,Kasuri methi (dried leaf proxy),"kasuri methi|dried coriander leaf|coriander leaf, dried",spices,dried,veg,279,21.93,52.1,4.78,10.4,7.27,211,42.46,1246,0,0,7.3,usda_sr_legacy_2018-04
+usda:173475,Mint leaves (pudina),"mint|pudina|mint leaves|mint leaves (spearmint), raw",spices,raw,veg,44,3.29,8.41,0.73,6.8,,30,11.87,199,0,0,85.55,usda_sr_legacy_2018-04
+usda:170929,Mustard seeds (rai),"mustard seeds|rai|sarson dana|mustard seed, ground",spices,dry,veg,508,26.08,28.09,36.24,12.2,6.79,13,9.21,266,0,0,5.27,usda_sr_legacy_2018-04
+usda:171326,Nutmeg (jaiphal),"nutmeg|jaiphal|nutmeg, ground",spices,dry,veg,525,5.84,49.29,36.31,20.8,2.99,16,3.04,184,0,0,6.23,usda_sr_legacy_2018-04
+usda:170932,Red chili powder,"lal mirch powder|cayenne|red chili pepper (cayenne), ground",spices,dry,veg,318,12.01,56.63,17.27,27.2,10.34,30,7.8,148,0,0,8.05,usda_sr_legacy_2018-04
+usda:170934,Saffron (kesar),kesar|zafran|saffron,spices,dry,veg,310,11.43,65.37,5.85,3.9,,148,11.1,111,0,0,11.9,usda_sr_legacy_2018-04
+usda:173468,Table salt,"salt|namak|salt, table",spices,dry,veg,0,0,0,0,0,0,38758,0.33,24,0,0,0.2,usda_sr_legacy_2018-04
+usda:172231,Turmeric (haldi),"turmeric|haldi|turmeric powder|turmeric, ground",spices,dry,veg,312,9.68,67.14,3.25,22.7,3.21,27,55,168,0,0,12.85,usda_sr_legacy_2018-04
 usda:167999,"Baking chocolate, mexican, squares",,sweets,prepared,veg,426,3.64,77.41,15.59,4,69.4,3,2.18,34,0,0,1.59,usda_sr_legacy_2018-04
 usda:167568,"Baking chocolate, unsweetened, squares",,sweets,prepared,veg,642,14.32,28.42,52.31,16.6,0.91,24,17.4,101,0,0,1.34,usda_sr_legacy_2018-04
 usda:167972,"Candies, butterscotch",,sweets,prepared,veg,391,0.03,90.4,3.3,0,80.46,391,0.01,4,0,0,5.25,usda_sr_legacy_2018-04
@@ -1230,8 +1230,8 @@ usda:170656,"Candies, sugar-coated almonds",,sweets,prepared,veg,465,10,68.26,17
 usda:167977,"Candies, sweet chocolate",,sweets,prepared,veg,507,3.9,60.4,34.2,5.5,51.48,16,2.76,24,0,0,0.5,usda_sr_legacy_2018-04
 usda:170281,"Candies, Tamarind",,sweets,prepared,veg,331,0,91.96,0,2.5,78.57,1643,0,0,0,0,2.52,usda_sr_legacy_2018-04
 usda:167571,"Candies, white chocolate",,sweets,prepared,veg,539,5.87,59.24,32.09,0.2,59,90,0.24,199,0.56,0,1.3,usda_sr_legacy_2018-04
-usda:170273,"Chocolate, dark (70-85% cacao)",dark chocolate,sweets,prepared,veg,598,7.79,45.9,42.63,10.9,23.99,20,11.9,73,0.28,,1.37,usda_sr_legacy_2018-04
-usda:169593,"Cocoa powder, unsweetened",cocoa powder,sweets,dry,veg,228,19.6,57.9,13.7,37,1.75,21,13.86,128,0,0,3,usda_sr_legacy_2018-04
+usda:169593,Cocoa powder,"cocoa powder, unsweetened",sweets,dry,veg,228,19.6,57.9,13.7,37,1.75,21,13.86,128,0,0,3,usda_sr_legacy_2018-04
+usda:170273,Dark chocolate (70-85%),"dark chocolate|chocolate, dark (70-85% cacao)",sweets,prepared,veg,598,7.79,45.9,42.63,10.9,23.99,20,11.9,73,0.28,,1.37,usda_sr_legacy_2018-04
 usda:168104,"Frozen yogurts, chocolate",,sweets,frozen,veg,131,3,21.6,3.6,2.3,19.24,63,0.46,100,0.07,0.1,71.2,usda_sr_legacy_2018-04
 usda:168815,"Frozen yogurts, vanilla, soft-serve",,sweets,frozen,veg,159,4,24.2,5.6,0,24,87,0.3,143,0.29,0.1,65.3,usda_sr_legacy_2018-04
 usda:168816,"Fruit butters, apple",,sweets,prepared,veg,173,0.39,42.47,0.3,1.5,35.3,15,0.31,14,0,0,56.45,usda_sr_legacy_2018-04
@@ -1241,6 +1241,7 @@ usda:169640,Honey,shahad,sweets,prepared,veg,304,0.3,82.4,0,0.2,82.12,4,0.42,6,0
 usda:168809,"Ice creams, chocolate",,sweets,prepared,veg,216,3.8,28.2,11,1.2,25.36,76,0.93,109,0.29,0.2,55.7,usda_sr_legacy_2018-04
 usda:167981,"Ice creams, french vanilla, soft-serve",,sweets,prepared,egg,222,4.1,22.2,13,0.7,21.16,61,0.21,131,0.5,0.7,59.8,usda_sr_legacy_2018-04
 usda:167575,"Ice creams, vanilla",,sweets,prepared,veg,207,3.5,23.6,11,0.7,21.22,80,0.09,128,0.39,0.2,61,usda_sr_legacy_2018-04
+usda:168833,Jaggery (brown sugar),"brown sugar|jaggery|gur|gud|bhura|sugar, brown",sweets,prepared,veg,380,0.12,98.09,0,0,97.02,28,0.71,83,0,0,1.34,usda_sr_legacy_2018-04
 usda:169641,Jams and preserves,,sweets,prepared,veg,278,0.37,68.86,0.07,1.1,48.5,32,0.49,20,0,0,30.47,usda_sr_legacy_2018-04
 usda:169642,Jellies,,sweets,prepared,veg,266,0.15,69.95,0.02,1,51.22,30,0.19,7,0,0,29.77,usda_sr_legacy_2018-04
 usda:168819,"Marmalade, orange",,sweets,prepared,veg,246,0.3,66.3,0,0.7,60,56,0.15,38,0,0,33.2,usda_sr_legacy_2018-04
@@ -1250,8 +1251,6 @@ usda:168782,"Puddings, rice, ready-to-eat",,sweets,prepared,veg,108,3.23,18.39,2
 usda:169614,"Puddings, tapioca, ready-to-eat",,sweets,prepared,veg,130,1.95,21.69,3.88,0,14.91,145,0.11,71,0.21,0,71.84,usda_sr_legacy_2018-04
 usda:169608,"Puddings, vanilla, ready-to-eat",,sweets,prepared,veg,130,1.45,22.6,3.78,0,16.97,172,0.09,49,0.15,0,71.66,usda_sr_legacy_2018-04
 usda:167577,"Sherbet, orange",,sweets,prepared,veg,144,1.1,30.4,2,1.3,24.32,46,0.14,54,0.13,0,66.1,usda_sr_legacy_2018-04
-usda:168833,"Sugar, brown",brown sugar|jaggery|gur|gud|bhura,sweets,prepared,veg,380,0.12,98.09,0,0,97.02,28,0.71,83,0,0,1.34,usda_sr_legacy_2018-04
-usda:169655,"Sugar, white, granulated",sugar|cheeni|chini|shakkar|white sugar,sweets,dry,veg,387,0,99.98,0,0,99.8,1,0.05,1,0,0,0.02,usda_sr_legacy_2018-04
 usda:169658,"Sugars, maple",,sweets,prepared,veg,354,0.1,90.9,0.2,0,84.87,11,1.61,90,0,0,8,usda_sr_legacy_2018-04
 usda:170277,"Sweetener, syrup, agave",,sweets,prepared,veg,310,0.09,76.37,0.45,0.2,68.03,4,0.09,1,0,0,22.94,usda_sr_legacy_2018-04
 usda:167743,"Syrup, Cane",,sweets,prepared,veg,269,0,73.14,0,0,73.2,58,3.6,13,0,0,26,usda_sr_legacy_2018-04
@@ -1265,65 +1264,69 @@ usda:169660,"Syrups, malt",,sweets,prepared,veg,318,6.2,71.3,0,0,71.3,35,0.96,61
 usda:169661,"Syrups, maple",,sweets,prepared,veg,260,0.04,67.04,0.06,0,60.46,12,0.11,102,0,0,32.39,usda_sr_legacy_2018-04
 usda:169662,"Syrups, sorghum",,sweets,prepared,veg,290,0,74.9,0,0,74.9,8,3.8,150,0,0,22.7,usda_sr_legacy_2018-04
 usda:169578,"Syrups, table blends, pancake",,sweets,prepared,veg,234,0,61.47,0,0,21.47,82,0.03,3,0,0,37.98,usda_sr_legacy_2018-04
-usda:168385,"Amaranth leaves, raw",chaulai|amaranth leaves,vegetables,raw,veg,23,2.46,4.02,0.33,,,20,2.32,215,0,0,91.69,usda_sr_legacy_2018-04
+usda:169655,White sugar,"sugar|cheeni|chini|shakkar|sugar, white, granulated",sweets,dry,veg,387,0,99.98,0,0,99.8,1,0.05,1,0,0,0.02,usda_sr_legacy_2018-04
+usda:168385,Amaranth leaves (chaulai),"chaulai|amaranth leaves|amaranth leaves, raw",vegetables,raw,veg,23,2.46,4.02,0.33,,,20,2.32,215,0,0,91.69,usda_sr_legacy_2018-04
+usda:169308,"Arbi (taro), raw","arbi|arvi|taro|colocasia|taro (arbi), raw",vegetables,raw,veg,112,1.5,26.46,0.2,4.1,0.4,11,0.55,43,0,0,70.64,usda_sr_legacy_2018-04
 usda:169203,"Arrowhead, raw",,vegetables,raw,veg,99,5.33,20.23,0.29,,,22,2.57,10,0,0,72.48,usda_sr_legacy_2018-04
 usda:168490,"Arrowroot, raw",,vegetables,raw,veg,65,4.24,13.39,0.2,1.3,,26,2.22,6,0,0,80.75,usda_sr_legacy_2018-04
-usda:170069,"Ash gourd (waxgourd), raw",ash gourd|petha raw|safed kaddu,vegetables,raw,veg,13,0.4,3,0.2,2.9,,111,0.4,19,0,0,96.1,usda_sr_legacy_2018-04
+usda:170069,"Ash gourd (petha), raw","ash gourd|petha raw|safed kaddu|ash gourd (waxgourd), raw",vegetables,raw,veg,13,0.4,3,0.2,2.9,,111,0.4,19,0,0,96.1,usda_sr_legacy_2018-04
+usda:169228,"Baingan (eggplant), raw","eggplant|baingan|brinjal|aubergine|eggplant, raw",vegetables,raw,veg,25,0.98,5.88,0.18,3,3.53,2,0.23,9,0,0,92.3,usda_sr_legacy_2018-04
+usda:170033,Baked potato,"potato, baked",vegetables,cooked,veg,93,1.96,21.55,0.1,1.5,1.7,5,0.35,5,0,0,75.42,usda_sr_legacy_2018-04
 usda:2747653,"Beet greens, raw",,vegetables,raw,veg,26.4,1.61,4.66,0.14,2.58,0.89,280,3.16,72.8,,,91.9,usda_foundation_2026-10
-usda:169145,"Beetroot, raw",beetroot|chukandar|beet,vegetables,raw,veg,43,1.61,9.56,0.17,2.8,6.76,78,0.8,16,0,0,87.58,usda_sr_legacy_2018-04
+usda:169145,Beetroot (chukandar),"beetroot|chukandar|beet|beetroot, raw",vegetables,raw,veg,43,1.61,9.56,0.17,2.8,6.76,78,0.8,16,0,0,87.58,usda_sr_legacy_2018-04
 usda:169146,"Beets, cooked, boiled, drained",,vegetables,cooked,veg,44,1.68,9.96,0.18,2,7.96,77,0.79,16,0,0,87.06,usda_sr_legacy_2018-04
-usda:170427,"Bell pepper, green, raw",capsicum|shimla mirch|green bell pepper,vegetables,raw,veg,20,0.86,4.64,0.17,1.7,2.4,3,0.34,10,0,0,93.89,usda_sr_legacy_2018-04
-usda:168394,"Bitter gourd, cooked",,vegetables,cooked,veg,19,0.84,4.32,0.18,2,1.95,6,0.38,9,0,0,93.95,usda_sr_legacy_2018-04
-usda:168393,"Bitter gourd, raw",bitter gourd|raw karela|bitter melon,vegetables,raw,veg,17,1,3.7,0.17,2.8,,5,0.43,19,0,0,94.03,usda_sr_legacy_2018-04
-usda:169232,"Bottle gourd, raw",bottle gourd|raw lauki|doodhi,vegetables,raw,veg,14,0.62,3.39,0.02,0.5,,2,0.2,26,0,0,95.54,usda_sr_legacy_2018-04
-usda:170379,"Broccoli, raw",broccoli,vegetables,raw,veg,34,2.82,6.64,0.37,2.6,1.7,33,0.73,47,0,0,89.3,usda_sr_legacy_2018-04
+usda:169260,"Bhindi (okra), raw","raw bhindi|ladyfinger|okra|okra, raw",vegetables,raw,veg,33,1.93,7.45,0.19,3.2,1.48,7,0.62,82,0,0,89.58,usda_sr_legacy_2018-04
+usda:170438,Boiled potato,"ubla aloo|potato, boiled",vegetables,cooked,veg,87,1.87,20.13,0.1,1.8,0.91,4,0.31,5,0,0,76.98,usda_sr_legacy_2018-04
+usda:170379,Broccoli,"broccoli, raw",vegetables,raw,veg,34,2.82,6.64,0.37,2.6,1.7,33,0.73,47,0,0,89.3,usda_sr_legacy_2018-04
 usda:170387,"Butterbur, canned",,vegetables,canned,veg,3,0.11,0.38,0.13,,,4,0.63,34,0,0,97.92,usda_sr_legacy_2018-04
-usda:169976,"Cabbage, green, cooked",,vegetables,cooked,veg,23,1.27,5.51,0.06,1.9,2.79,8,0.17,48,0,0,92.57,usda_sr_legacy_2018-04
-usda:169975,"Cabbage, green, raw",cabbage|patta gobi|band gobi,vegetables,raw,veg,25,1.28,5.8,0.1,2.5,3.2,18,0.47,40,0,0,92.18,usda_sr_legacy_2018-04
+usda:169251,Button mushrooms,"mushroom|khumb|button mushroom|mushrooms, white, raw",vegetables,raw,veg,22,3.09,3.26,0.34,1,1.98,5,0.5,3,0.04,0.2,92.45,usda_sr_legacy_2018-04
+usda:169975,Cabbage,"patta gobi|band gobi|cabbage, green, raw",vegetables,raw,veg,25,1.28,5.8,0.1,2.5,3.2,18,0.47,40,0,0,92.18,usda_sr_legacy_2018-04
+usda:169976,"Cabbage, cooked","cabbage, green, cooked",vegetables,cooked,veg,23,1.27,5.51,0.06,1.9,2.79,8,0.17,48,0,0,92.57,usda_sr_legacy_2018-04
 usda:169891,"Cabbage, mustard, salted",,vegetables,prepared,veg,28,1.1,5.63,0.1,3.1,1.4,717,0.7,67,0,0,92.1,usda_sr_legacy_2018-04
+usda:170427,Capsicum (green bell pepper),"capsicum|shimla mirch|green bell pepper|bell pepper, green, raw",vegetables,raw,veg,20,0.86,4.64,0.17,1.7,2.4,3,0.34,10,0,0,93.89,usda_sr_legacy_2018-04
+usda:170393,Carrot (gajar),"carrot|gajar|carrot, raw",vegetables,raw,veg,41,0.93,9.58,0.24,2.8,4.74,69,0.3,33,0,0,88.29,usda_sr_legacy_2018-04
 usda:170491,"Carrot juice, canned",,vegetables,canned,veg,40,0.95,9.28,0.15,0.8,3.91,66,0.46,24,0,0,88.87,usda_sr_legacy_2018-04
 usda:170394,"Carrot, cooked",,vegetables,cooked,veg,35,0.76,8.22,0.18,3,3.45,58,0.34,30,0,0,90.17,usda_sr_legacy_2018-04
-usda:170393,"Carrot, raw",carrot|gajar,vegetables,raw,veg,41,0.93,9.58,0.24,2.8,4.74,69,0.3,33,0,0,88.29,usda_sr_legacy_2018-04
 usda:169985,"Cassava, raw",,vegetables,raw,veg,160,1.36,38.06,0.28,1.8,1.7,14,0.27,16,0,0,59.68,usda_sr_legacy_2018-04
+usda:169986,Cauliflower,"gobi|gobhi|phool gobi|cauliflower, raw",vegetables,raw,veg,25,1.92,4.97,0.28,2,1.91,30,0.42,22,0,0,92.07,usda_sr_legacy_2018-04
 usda:170397,"Cauliflower, cooked",,vegetables,cooked,veg,23,1.84,4.11,0.45,2.3,2.08,15,0.32,16,0,0,93,usda_sr_legacy_2018-04
-usda:169986,"Cauliflower, raw",cauliflower|gobi|gobhi|phool gobi,vegetables,raw,veg,25,1.92,4.97,0.28,2,1.91,30,0.42,22,0,0,92.07,usda_sr_legacy_2018-04
 usda:170400,"Celeriac, raw",,vegetables,raw,veg,42,1.5,9.2,0.3,1.8,1.6,100,0.7,43,0,0,88,usda_sr_legacy_2018-04
 usda:2346405,"Celery, raw",,vegetables,raw,veg,14.8,0.49,3.32,0.16,,,97.2,0,46.3,,,95.2,usda_foundation_2026-10
-usda:170497,"Chili pepper, green, raw",green chili|hari mirch|green chilli,vegetables,raw,veg,40,2,9.46,0.2,1.5,5.1,7,1.2,18,0,0,87.74,usda_sr_legacy_2018-04
-usda:170106,"Chili pepper, red, raw",red chili|fresh red chilli,vegetables,raw,veg,40,1.87,8.81,0.44,1.5,5.3,9,1.03,14,0,0,88.02,usda_sr_legacy_2018-04
-usda:169997,"Coriander leaves (cilantro), raw",coriander leaves|hara dhania|dhaniya|cilantro,vegetables,raw,veg,23,2.13,3.67,0.52,2.8,0.87,46,1.77,67,0,0,92.21,usda_sr_legacy_2018-04
+usda:169997,Coriander leaves (dhaniya),"coriander leaves|hara dhania|dhaniya|cilantro|coriander leaves (cilantro), raw",vegetables,raw,veg,23,2.13,3.67,0.52,2.8,0.87,46,1.77,67,0,0,92.21,usda_sr_legacy_2018-04
 usda:170492,"Corn pudding, home prepared",,vegetables,prepared,egg,131,4.42,16.97,5.04,1.2,6.59,282,0.53,39,0.31,0.5,72.33,usda_sr_legacy_2018-04
-usda:169225,"Cucumber, peeled, raw",cucumber|kheera|kakdi,vegetables,raw,veg,10,0.59,2.16,0.16,0.7,1.38,2,0.22,14,0,0,96.73,usda_sr_legacy_2018-04
-usda:170483,"Drumstick pods, raw",drumstick|sahjan|moringa,vegetables,raw,veg,37,2.1,8.53,0.2,3.2,,42,0.36,30,0,0,88.2,usda_sr_legacy_2018-04
+usda:169225,Cucumber (kheera),"cucumber|kheera|kakdi|cucumber, peeled, raw",vegetables,raw,veg,10,0.59,2.16,0.16,0.7,1.38,2,0.22,14,0,0,96.73,usda_sr_legacy_2018-04
+usda:170483,Drumstick (sahjan),"drumstick|sahjan|moringa|drumstick pods, raw",vegetables,raw,veg,37,2.1,8.53,0.2,3.2,,42,0.36,30,0,0,88.2,usda_sr_legacy_2018-04
 usda:168411,"Edamame, frozen, prepared",,vegetables,frozen,veg,121,11.91,8.91,5.2,5.2,2.18,6,2.27,63,0,0,72.77,usda_sr_legacy_2018-04
 usda:169229,"Eggplant, cooked",,vegetables,cooked,veg,35,0.83,8.73,0.23,2.5,3.2,1,0.25,6,0,0,89.67,usda_sr_legacy_2018-04
 usda:169892,"Eggplant, pickled",,vegetables,prepared,veg,49,0.9,9.77,0.7,2.5,4.8,1674,0.77,25,0,0,86.9,usda_sr_legacy_2018-04
-usda:169228,"Eggplant, raw",eggplant|baingan|brinjal|aubergine,vegetables,raw,veg,25,0.98,5.88,0.18,3,3.53,2,0.23,9,0,0,92.3,usda_sr_legacy_2018-04
 usda:170078,"Eppaw, raw",,vegetables,raw,veg,150,4.6,31.68,1.8,,,12,1.15,110,0,0,60,usda_sr_legacy_2018-04
 usda:2747655,"Fennel, bulb, raw",,vegetables,raw,veg,26.9,0.92,5.49,0.14,2.05,3.2,49,0,41.3,,,92.6,usda_foundation_2026-10
 usda:2512377,"Flour, cassava",,vegetables,dry,veg,359,0.92,87.3,0.49,4.83,,13.1,3.99,74.6,,,10.6,usda_foundation_2026-10
-usda:2261422,"Flour, potato",,vegetables,dry,veg,353,8.11,79.9,0.95,5.4,,47.7,12,44.1,,,8.28,usda_foundation_2026-10
-usda:169230,"Garlic, raw",garlic|lahsun|lehsun,vegetables,raw,veg,149,6.36,33.06,0.5,2.1,1,17,1.7,181,0,0,58.58,usda_sr_legacy_2018-04
-usda:169231,"Ginger root, raw",ginger|adrak,vegetables,raw,veg,80,1.82,17.77,0.75,2,1.7,13,0.6,16,0,0,78.89,usda_sr_legacy_2018-04
+usda:170106,Fresh red chili,"red chili|fresh red chilli|chili pepper, red, raw",vegetables,raw,veg,40,1.87,8.81,0.44,1.5,5.3,9,1.03,14,0,0,88.02,usda_sr_legacy_2018-04
+usda:169230,Garlic,"lahsun|lehsun|garlic, raw",vegetables,raw,veg,149,6.36,33.06,0.5,2.1,1,17,1.7,181,0,0,58.58,usda_sr_legacy_2018-04
+usda:169231,Ginger,"adrak|ginger root, raw",vegetables,raw,veg,80,1.82,17.77,0.75,2,1.7,13,0.6,16,0,0,78.89,usda_sr_legacy_2018-04
+usda:169961,Green beans,"french beans|frasbean|green beans, raw",vegetables,raw,veg,31,1.83,6.97,0.22,2.7,3.26,6,1.03,37,0,0,90.32,usda_sr_legacy_2018-04
 usda:169141,"Green beans, cooked",,vegetables,cooked,veg,35,1.89,7.88,0.28,3.2,3.63,1,0.65,44,0,0,89.22,usda_sr_legacy_2018-04
-usda:169961,"Green beans, raw",green beans|french beans|frasbean,vegetables,raw,veg,31,1.83,6.97,0.22,2.7,3.26,6,1.03,37,0,0,90.32,usda_sr_legacy_2018-04
+usda:170497,Green chili,"hari mirch|green chilli|chili pepper, green, raw",vegetables,raw,veg,40,2,9.46,0.2,1.5,5.1,7,1.2,18,0,0,87.74,usda_sr_legacy_2018-04
+usda:170419,Green peas (matar),"green peas|matar|hari matar|peas|green peas, raw",vegetables,raw,veg,81,5.42,14.45,0.4,5.7,5.67,5,1.47,25,0,0,78.86,usda_sr_legacy_2018-04
 usda:170420,"Green peas, cooked",,vegetables,cooked,veg,84,5.36,15.63,0.22,5.5,5.93,3,1.54,27,0,0,77.87,usda_sr_legacy_2018-04
-usda:170419,"Green peas, raw",green peas|matar|hari matar|peas,vegetables,raw,veg,81,5.42,14.45,0.4,5.7,5.67,5,1.47,25,0,0,78.86,usda_sr_legacy_2018-04
 usda:167714,"Hearts of palm, raw",,vegetables,raw,veg,115,2.7,25.61,0.2,1.5,17.16,14,1.69,18,0,0,69.5,usda_sr_legacy_2018-04
 usda:169234,"Hyacinth-beans, immature seeds, raw",,vegetables,raw,veg,46,2.1,9.19,0.2,3.3,4.08,2,0.74,50,0,0,87.87,usda_sr_legacy_2018-04
 usda:169236,"Jerusalem-artichokes, raw",,vegetables,raw,veg,73,2,17.44,0.01,1.6,9.6,4,3.4,14,0,0,78.01,usda_sr_legacy_2018-04
+usda:168393,"Karela (bitter gourd), raw","bitter gourd|raw karela|bitter melon|bitter gourd, raw",vegetables,raw,veg,17,1,3.7,0.17,2.8,,5,0.43,19,0,0,94.03,usda_sr_legacy_2018-04
+usda:168394,"Karela, cooked",,vegetables,cooked,veg,19,0.84,4.32,0.18,2,1.95,6,0.38,9,0,0,93.95,usda_sr_legacy_2018-04
+usda:169232,"Lauki (bottle gourd), raw","bottle gourd|raw lauki|doodhi|bottle gourd, raw",vegetables,raw,veg,14,0.62,3.39,0.02,0.5,,2,0.2,26,0,0,95.54,usda_sr_legacy_2018-04
 usda:168396,"Lima beans, immature seeds, raw",,vegetables,raw,veg,113,6.84,20.17,0.86,4.9,1.48,8,3.14,34,0,0,70.24,usda_sr_legacy_2018-04
 usda:168430,"Lotus root, cooked, boiled, drained",,vegetables,cooked,veg,66,1.58,16.02,0.07,3.1,0.5,45,0.9,26,0,0,81.42,usda_sr_legacy_2018-04
 usda:169250,"Lotus root, raw",,vegetables,raw,veg,74,2.6,17.23,0.1,4.9,,40,1.16,45,0,0,79.1,usda_sr_legacy_2018-04
+usda:169957,Moong sprouts,"sprouts|ankurit moong|mung beans, sprouted, raw",vegetables,raw,veg,30,3.04,5.94,0.18,1.8,4.13,6,0.91,13,0,0,90.4,usda_sr_legacy_2018-04
 usda:168432,"Mountain yam, hawaii, raw",,vegetables,raw,veg,67,1.34,16.3,0.1,2.5,0.31,13,0.44,26,0,0,81.44,usda_sr_legacy_2018-04
-usda:169957,"Mung beans, sprouted, raw",sprouts|moong sprouts|ankurit moong,vegetables,raw,veg,30,3.04,5.94,0.18,1.8,4.13,6,0.91,13,0,0,90.4,usda_sr_legacy_2018-04
-usda:169251,"Mushrooms, white, raw",mushroom|khumb|button mushroom,vegetables,raw,veg,22,3.09,3.26,0.34,1,1.98,5,0.5,3,0.04,0.2,92.45,usda_sr_legacy_2018-04
-usda:169256,"Mustard greens, raw",mustard greens|sarson,vegetables,raw,veg,27,2.86,4.67,0.42,3.2,1.32,20,1.64,115,0,0,90.7,usda_sr_legacy_2018-04
+usda:169256,Mustard greens (sarson),"mustard greens|sarson|mustard greens, raw",vegetables,raw,veg,27,2.86,4.67,0.42,3.2,1.32,20,1.64,115,0,0,90.7,usda_sr_legacy_2018-04
 usda:169261,"Okra, cooked",,vegetables,cooked,veg,22,1.87,4.51,0.21,2.5,2.4,6,0.28,77,0,0,92.57,usda_sr_legacy_2018-04
-usda:169260,"Okra, raw",raw bhindi|ladyfinger|okra,vegetables,raw,veg,33,1.93,7.45,0.19,3.2,1.48,7,0.62,82,0,0,89.58,usda_sr_legacy_2018-04
-usda:170000,"Onion, raw",onion|pyaz|pyaaz|kanda,vegetables,raw,veg,40,1.1,9.34,0.1,1.7,4.24,4,0.21,23,0,0,89.11,usda_sr_legacy_2018-04
+usda:170000,Onion,"pyaz|pyaaz|kanda|onion, raw",vegetables,raw,veg,40,1.1,9.34,0.1,1.7,4.24,4,0.21,23,0,0,89.11,usda_sr_legacy_2018-04
 usda:170001,"Onions, cooked, boiled, drained",,vegetables,cooked,veg,44,1.36,10.15,0.19,1.4,4.73,3,0.24,22,0,0,87.86,usda_sr_legacy_2018-04
 usda:170412,"Onions, frozen, whole, unprepared",,vegetables,frozen,veg,35,0.89,8.45,0.06,1.7,3.81,10,0.46,36,0,0,90.22,usda_sr_legacy_2018-04
+usda:170008,"Onions, sweet, raw",,vegetables,raw,veg,32,0.8,7.55,0.08,0.9,5.02,8,0.26,20,,0,91.24,usda_sr_legacy_2018-04
 usda:170007,"Onions, welsh, raw",,vegetables,raw,veg,34,1.9,6.5,0.4,2.4,2.18,17,1.22,18,0,0,90.5,usda_sr_legacy_2018-04
 usda:170009,"Parsnips, cooked, boiled, drained",,vegetables,cooked,veg,71,1.32,17.01,0.3,3.6,4.8,10,0.58,37,0,0,80.24,usda_sr_legacy_2018-04
 usda:2747659,"Parsnips, raw",,vegetables,raw,veg,87.1,1.27,19.3,0.54,5.35,10.5,0.5,0.51,44.2,,,77.8,usda_foundation_2026-10
@@ -1342,8 +1345,6 @@ usda:168446,Potato flour,,vegetables,dry,veg,357,6.9,83.1,0.34,5.9,3.52,55,1.38,
 usda:170092,Potato pancakes,,vegetables,prepared,egg,268,6.08,27.81,14.76,3.3,1.79,764,1.67,32,0.29,0.3,47.77,usda_sr_legacy_2018-04
 usda:170048,"Potato puffs, frozen, oven-heated",,vegetables,frozen,veg,192,2.13,27.29,9.05,2,0.27,463,0.58,14,0,0,59.65,usda_sr_legacy_2018-04
 usda:168443,"Potato wedges, frozen",,vegetables,frozen,veg,129,2.7,25.46,2.2,2,0.3,49,0.7,15,0,0,68.3,usda_sr_legacy_2018-04
-usda:170033,"Potato, baked",,vegetables,cooked,veg,93,1.96,21.55,0.1,1.5,1.7,5,0.35,5,0,0,75.42,usda_sr_legacy_2018-04
-usda:170438,"Potato, boiled",boiled potato|ubla aloo,vegetables,cooked,veg,87,1.87,20.13,0.1,1.8,0.91,4,0.31,5,0,0,76.98,usda_sr_legacy_2018-04
 usda:170026,"Potato, raw",potato|aloo|batata,vegetables,raw,veg,77,2.05,17.49,0.09,2.1,0.82,6,0.81,12,0,0,79.25,usda_sr_legacy_2018-04
 usda:170034,"Potatoes, baked, skin",,vegetables,cooked,veg,198,4.29,46.06,0.1,7.9,1.4,21,7.04,34,0,0,47.31,usda_sr_legacy_2018-04
 usda:2346403,"Potatoes, gold, without skin, raw",,vegetables,raw,veg,71.6,1.81,16,0.26,13.8,0.65,2.2,0.37,5.9,,,81.1,usda_foundation_2026-10
@@ -1351,37 +1352,36 @@ usda:170036,"Potatoes, hash brown, home-prepared",,vegetables,prepared,veg,265,3
 usda:169768,"Potatoes, mashed, ready-to-eat",,vegetables,prepared,veg,106,1.97,13.29,5.01,1.9,1.76,298,0.27,34,0.22,0.1,78.27,usda_sr_legacy_2018-04
 usda:2346402,"Potatoes, red, without skin, raw",,vegetables,raw,veg,73.4,2.06,16.3,0.25,13.8,0.66,2.9,0.39,5.1,,,80.5,usda_foundation_2026-10
 usda:2346401,"Potatoes, russet, without skin, raw",,vegetables,raw,veg,81,2.27,17.8,0.36,14.9,0.53,2.7,0.38,7.8,,,78.6,usda_foundation_2026-10
-usda:168448,"Pumpkin, raw",pumpkin|kaddu|sitaphal,vegetables,raw,veg,26,1,6.5,0.1,0.5,2.76,1,0.8,21,0,0,91.6,usda_sr_legacy_2018-04
+usda:168448,"Pumpkin (kaddu), raw","pumpkin|kaddu|sitaphal|pumpkin, raw",vegetables,raw,veg,26,1,6.5,0.1,0.5,2.76,1,0.8,21,0,0,91.6,usda_sr_legacy_2018-04
 usda:2747664,"Radicchio, raw",,vegetables,raw,veg,26.4,1.31,4.96,0.14,2.11,2.25,8.1,0.4,30.9,,,92.8,usda_foundation_2026-10
-usda:169276,"Radish, raw",radish|mooli|daikon,vegetables,raw,veg,16,0.68,3.4,0.1,1.6,1.86,39,0.34,25,0,0,95.27,usda_sr_legacy_2018-04
+usda:169276,Radish (mooli),"radish|mooli|daikon|radish, raw",vegetables,raw,veg,16,0.68,3.4,0.1,1.6,1.86,39,0.34,25,0,0,95.27,usda_sr_legacy_2018-04
 usda:169889,"Radishes, hawaiian style, pickled",,vegetables,prepared,veg,28,1.1,5.2,0.3,2.2,2,789,0.23,28,0,0,91.5,usda_sr_legacy_2018-04
 usda:168453,"Radishes, oriental, dried",,vegetables,dried,veg,271,7.9,63.37,0.72,23.9,37.32,278,6.73,629,0,0,19.68,usda_sr_legacy_2018-04
 usda:168451,"Radishes, oriental, raw",,vegetables,raw,veg,18,0.6,4.1,0.1,1.6,2.5,21,0.4,27,0,0,94.62,usda_sr_legacy_2018-04
-usda:168414,"Ridge gourd, raw",ridge gourd|turai|tori,vegetables,raw,veg,20,1.2,4.35,0.2,1.1,2.02,3,0.36,20,0,0,93.85,usda_sr_legacy_2018-04
 usda:168455,"Rutabagas, cooked, boiled, drained",,vegetables,cooked,veg,30,0.93,6.84,0.18,1.8,3.95,5,0.18,18,0,0,91.54,usda_sr_legacy_2018-04
 usda:168454,"Rutabagas, raw",,vegetables,raw,veg,37,1.08,8.62,0.16,2.3,4.46,12,0.44,43,0,0,89.43,usda_sr_legacy_2018-04
 usda:170499,"Shallots, raw",,vegetables,raw,veg,72,2.5,16.8,0.1,3.2,7.87,12,1.2,37,0,0,79.8,usda_sr_legacy_2018-04
+usda:168462,Spinach (palak),"spinach|palak|spinach, raw",vegetables,raw,veg,23,2.86,3.63,0.39,2.2,0.42,79,2.71,99,0,0,91.4,usda_sr_legacy_2018-04
 usda:170494,Spinach souffle,,vegetables,prepared,egg,172,7.89,5.9,12.95,0.7,1.85,566,1.19,165,0.4,0.8,70.73,usda_sr_legacy_2018-04
-usda:168462,"Spinach, raw",spinach|palak,vegetables,raw,veg,23,2.86,3.63,0.39,2.2,0.42,79,2.71,99,0,0,91.4,usda_sr_legacy_2018-04
-usda:170005,"Spring onion (scallion), raw",spring onion|hara pyaz|scallion,vegetables,raw,veg,32,1.83,7.34,0.19,2.6,2.33,16,1.48,72,0,0,89.83,usda_sr_legacy_2018-04
+usda:170005,Spring onion,"hara pyaz|scallion|spring onion (scallion), raw",vegetables,raw,veg,32,1.83,7.34,0.19,2.6,2.33,16,1.48,72,0,0,89.83,usda_sr_legacy_2018-04
 usda:169295,"Squash, winter, butternut, raw",,vegetables,raw,veg,45,1,11.69,0.1,2,2.2,4,0.7,48,0,0,86.41,usda_sr_legacy_2018-04
 usda:169298,"Squash, winter, spaghetti, raw",,vegetables,raw,veg,31,0.64,6.91,0.57,1.5,2.76,17,0.31,23,0,0,91.6,usda_sr_legacy_2018-04
-usda:169998,"Sweet corn, yellow, raw",sweet corn|bhutta|makka|corn,vegetables,raw,veg,86,3.27,18.7,1.35,2,6.26,15,0.52,2,0,0,76.05,usda_sr_legacy_2018-04
+usda:169998,Sweet corn,"bhutta|makka|corn|sweet corn, yellow, raw",vegetables,raw,veg,86,3.27,18.7,1.35,2,6.26,15,0.52,2,0,0,76.05,usda_sr_legacy_2018-04
 usda:169305,"Sweet potato, canned, mashed",,vegetables,canned,veg,101,1.98,23.19,0.2,1.7,5.45,75,1.33,30,0,0,73.88,usda_sr_legacy_2018-04
 usda:168482,"Sweet potato, raw",sweet potato|shakarkandi,vegetables,raw,veg,86,1.57,20.12,0.05,3,4.18,55,0.61,30,0,0,77.28,usda_sr_legacy_2018-04
 usda:2346404,"Sweet potatoes, orange flesh, without skin, raw",,vegetables,raw,veg,77.4,1.58,17.3,0.38,4.44,6.06,0,0.4,22.3,,,79.5,usda_foundation_2026-10
-usda:169308,"Taro (arbi), raw",arbi|arvi|taro|colocasia,vegetables,raw,veg,112,1.5,26.46,0.2,4.1,0.4,11,0.55,43,0,0,70.64,usda_sr_legacy_2018-04
 usda:168486,"Taro, cooked",,vegetables,cooked,veg,142,0.52,34.6,0.11,5.1,0.49,15,0.72,18,0,0,63.8,usda_sr_legacy_2018-04
 usda:168566,"Tomatillos, raw",,vegetables,raw,veg,32,0.96,5.84,1.02,1.9,3.93,1,0.62,7,0,0,91.63,usda_sr_legacy_2018-04
-usda:170459,"Tomato paste, unsalted",tomato paste,vegetables,canned,veg,82,4.32,18.91,0.47,4.1,12.18,59,2.98,36,0,0,73.5,usda_sr_legacy_2018-04
-usda:170460,"Tomato puree, unsalted",tomato puree|tamatar puree,vegetables,canned,veg,38,1.65,8.98,0.21,1.9,4.83,28,1.78,18,0,0,87.88,usda_sr_legacy_2018-04
-usda:170050,"Tomato, red, cooked",,vegetables,cooked,veg,18,0.95,4.01,0.11,0.7,2.49,11,0.68,11,0,0,94.34,usda_sr_legacy_2018-04
-usda:170457,"Tomato, red, raw",tomato|tamatar,vegetables,raw,veg,18,0.88,3.89,0.2,1.2,2.63,5,0.27,10,0,0,94.52,usda_sr_legacy_2018-04
+usda:170457,Tomato,"tamatar|tomato, red, raw",vegetables,raw,veg,18,0.88,3.89,0.2,1.2,2.63,5,0.27,10,0,0,94.52,usda_sr_legacy_2018-04
+usda:170459,Tomato paste,"tomato paste, unsalted",vegetables,canned,veg,82,4.32,18.91,0.47,4.1,12.18,59,2.98,36,0,0,73.5,usda_sr_legacy_2018-04
+usda:170460,Tomato puree,"tamatar puree|tomato puree, unsalted",vegetables,canned,veg,38,1.65,8.98,0.21,1.9,4.83,28,1.78,18,0,0,87.88,usda_sr_legacy_2018-04
+usda:170050,"Tomato, cooked","tomato, red, cooked",vegetables,cooked,veg,18,0.95,4.01,0.11,0.7,2.49,11,0.68,11,0,0,94.34,usda_sr_legacy_2018-04
 usda:321360,"Tomatoes, grape, raw",,vegetables,raw,veg,27,0.83,5.51,0.63,2.1,,6,0.33,11,,,92.5,usda_foundation_2026-10
 usda:170464,"Tree fern, cooked",,vegetables,cooked,veg,40,0.29,10.98,0.07,3.7,,5,0.16,8,0,0,88.6,usda_sr_legacy_2018-04
-usda:170465,"Turnip, raw",turnip|shalgam,vegetables,raw,veg,28,0.9,6.43,0.1,1.8,3.8,67,0.3,30,0,0,91.87,usda_sr_legacy_2018-04
+usda:168414,"Turai (ridge gourd), raw","ridge gourd|turai|tori|ridge gourd, raw",vegetables,raw,veg,20,1.2,4.35,0.2,1.1,2.02,3,0.36,20,0,0,93.85,usda_sr_legacy_2018-04
+usda:170465,Turnip (shalgam),"turnip|shalgam|turnip, raw",vegetables,raw,veg,28,0.9,6.43,0.1,1.8,3.8,67,0.3,30,0,0,91.87,usda_sr_legacy_2018-04
 usda:170058,"Turnips, cooked, boiled, drained",,vegetables,cooked,veg,22,0.71,5.06,0.08,2,2.99,16,0.18,33,0,0,93.6,usda_sr_legacy_2018-04
 usda:170063,"Vegetable juice cocktail, canned",,vegetables,canned,veg,22,0.93,3.87,0.31,0.5,2.84,169,0.28,14,0,0,94.09,usda_sr_legacy_2018-04
 usda:168583,"Wasabi, root, raw",,vegetables,raw,veg,109,4.8,23.54,0.63,7.8,,17,1.03,128,0,0,69.11,usda_sr_legacy_2018-04
-usda:170071,"Yam, raw",yam|jimikand|suran,vegetables,raw,veg,118,1.53,27.88,0.17,4.1,0.5,9,0.54,17,0,0,69.6,usda_sr_legacy_2018-04
+usda:170071,"Yam (suran), raw","yam|jimikand|suran|yam, raw",vegetables,raw,veg,118,1.53,27.88,0.17,4.1,0.5,9,0.54,17,0,0,69.6,usda_sr_legacy_2018-04
 usda:170073,"Yambean (jicama), raw",,vegetables,raw,veg,38,0.72,8.82,0.09,4.9,1.8,4,0.6,12,0,0,90.07,usda_sr_legacy_2018-04
