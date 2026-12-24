@@ -1,0 +1,201 @@
+typed,expected_id
+chapati,dish:roti
+dahi,usda:171284
+curd,usda:171284
+bhindi,dish:bhindi-masala
+anda,usda:173424
+chawal,usda:169757
+plain rice,usda:169757
+chicken biryani,dish:chicken-biryani
+cold coffee,dish:cold-coffee
+maggi,dish:maggi
+bread butter,dish:bread-butter
+protein shake,dish:protein-shake
+roti,dish:roti
+phulka,dish:roti
+ghee roti,dish:ghee-roti
+tandoori roti,dish:tandoori-roti
+paratha,dish:plain-paratha
+parantha,dish:plain-paratha
+aloo paratha,dish:aloo-paratha
+gobi paratha,dish:gobi-paratha
+paneer paratha,dish:paneer-paratha
+mooli paratha,dish:mooli-paratha
+methi paratha,dish:methi-paratha
+thepla,dish:methi-paratha
+laccha paratha,dish:laccha-paratha
+naan,dish:plain-naan
+butter naan,dish:butter-naan
+garlic naan,dish:garlic-naan
+kulcha,dish:aloo-kulcha
+missi roti,dish:missi-roti
+makki ki roti,dish:makki-ki-roti
+bajra roti,dish:bajra-roti
+poori,dish:poori
+puri,dish:poori
+bhatura,dish:bhatura
+white bread,usda:2758993
+brown bread,usda:2758994
+multigrain bread,usda:2758995
+peanut butter toast,dish:peanut-butter-toast
+pav,usda:172793
+dal,dish:dal-tadka
+dal tadka,dish:dal-tadka
+yellow dal,dish:dal-tadka
+arhar dal,dish:dal-tadka
+dal fry,dish:dal-fry
+dal makhani,dish:dal-makhani
+moong dal,dish:moong-dal-tadka
+masoor dal,dish:masoor-dal
+chana dal,dish:chana-dal-fry
+kali dal,dish:kali-dal-home
+sambar,dish:sambar
+rajma,dish:rajma-masala
+chole,dish:chole-masala
+chana masala,dish:chole-masala
+pindi chole,dish:pindi-chole
+kadhi,dish:kadhi-pakora
+kadhi pakora,dish:kadhi-pakora
+dal palak,dish:palak-dal
+chana,usda:173756
+soya chunks,usda:174275
+tofu,usda:172448
+rice,usda:169757
+steamed rice,usda:169757
+brown rice,usda:169704
+jeera rice,dish:jeera-rice
+pulao,dish:veg-pulao
+matar pulao,dish:matar-pulao
+veg biryani,dish:veg-biryani
+paneer biryani,dish:paneer-biryani
+mutton biryani,dish:mutton-biryani
+egg biryani,dish:egg-biryani
+khichdi,dish:moong-dal-khichdi
+masala khichdi,dish:masala-khichdi
+curd rice,dish:curd-rice
+lemon rice,dish:lemon-rice
+rajma chawal,dish:rajma-chawal
+dal chawal,dish:dal-chawal
+chole chawal,dish:chole-chawal
+kadhi chawal,dish:kadhi-chawal
+veg fried rice,dish:veg-fried-rice
+chicken fried rice,dish:chicken-fried-rice
+aloo gobi,dish:aloo-gobi
+jeera aloo,dish:aloo-jeera
+aloo methi,dish:aloo-methi
+baingan bharta,dish:baingan-bharta
+karela,dish:karela-pyaz
+mix veg,dish:mix-veg-dry
+sarson ka saag,dish:sarson-ka-saag
+aloo matar,dish:aloo-matar-gravy
+dum aloo,dish:dum-aloo
+malai kofta,dish:malai-kofta
+matar mushroom,dish:matar-mushroom
+lauki,dish:lauki-sabzi
+ghiya,dish:lauki-sabzi
+paneer,own:paneer
+paneer butter masala,dish:paneer-butter-masala
+shahi paneer,dish:shahi-paneer
+kadai paneer,dish:kadai-paneer
+palak paneer,dish:palak-paneer
+matar paneer,dish:matar-paneer
+paneer bhurji,dish:paneer-bhurji
+chilli paneer,dish:chilli-paneer
+paneer tikka,dish:paneer-tikka
+butter chicken,dish:butter-chicken
+chicken curry,dish:chicken-curry
+kadai chicken,dish:kadai-chicken
+chicken tikka masala,dish:chicken-tikka-masala
+chicken korma,dish:chicken-korma
+mutton curry,dish:mutton-curry
+rogan josh,dish:mutton-rogan-josh
+keema matar,dish:keema-matar
+fish curry,dish:fish-curry
+tandoori chicken,dish:tandoori-chicken
+chicken tikka,dish:chicken-tikka
+chicken breast,usda:171477
+egg,usda:173424
+boiled egg,usda:173424
+omelette,dish:masala-omelette
+egg bhurji,dish:egg-bhurji
+egg curry,dish:egg-curry
+bread omelette,dish:bread-omelette
+egg white,usda:172183
+poha,dish:kanda-poha
+upma,dish:suji-upma
+idli,dish:idli
+dosa,dish:plain-dosa
+masala dosa,dish:masala-dosa
+uttapam,dish:uttapam
+medu vada,dish:medu-vada
+besan chilla,dish:besan-chilla
+moong dal chilla,dish:moong-dal-chilla
+masala oats,dish:masala-oats
+oats,usda:173904
+oats with milk,dish:oats-milk
+sabudana khichdi,dish:sabudana-khichdi
+pav bhaji,dish:pav-bhaji
+chole bhature,dish:chole-bhature
+veg chowmein,dish:veg-chowmein
+paneer sandwich,dish:paneer-sandwich
+samosa,dish:punjabi-samosa
+pakora,dish:aloo-pakora
+paneer pakora,dish:paneer-pakora
+bread pakora,dish:bread-pakora
+kachori,dish:dal-kachori
+aloo tikki,dish:aloo-tikki
+vada pav,dish:vada-pav
+momos,dish:veg-momos
+chicken momos,dish:chicken-momos
+dahi bhalla,dish:dahi-bhalla
+papdi chaat,dish:papdi-chaat
+bhel puri,dish:bhel-puri
+pani puri,dish:pani-puri
+golgappa,dish:pani-puri
+dhokla,dish:khaman-dhokla
+makhana,dish:roasted-makhana
+papad,dish:roasted-papad
+raita,dish:boondi-raita
+green chutney,dish:mint-chutney
+coconut chutney,dish:coconut-chutney
+kachumber,dish:kachumber-salad
+chai,dish:masala-chai
+masala chai,dish:masala-chai
+tea,dish:masala-chai
+green tea,usda:171917
+coffee,dish:milk-coffee
+black coffee,usda:171890
+filter coffee,dish:filter-coffee
+lassi,dish:sweet-lassi
+mango lassi,dish:mango-lassi
+chaas,dish:masala-chaas
+nimbu pani,dish:nimbu-pani-sweet
+haldi doodh,dish:haldi-doodh
+milk,usda:746782
+doodh,usda:746782
+toned milk,usda:171267
+ghee,usda:171314
+butter,usda:173410
+whey protein,own:whey-protein
+atta,usda:168893
+besan,usda:174288
+banana,usda:173944
+kela,usda:173944
+apple,usda:171688
+mango,usda:169910
+guava,usda:173044
+papaya,usda:169926
+pomegranate,usda:169134
+almonds,usda:170567
+badam,usda:170567
+peanuts,usda:172430
+peanut butter,usda:172470
+kheer,dish:rice-kheer
+gajar ka halwa,dish:gajar-ka-halwa
+gulab jamun,dish:gulab-jamun
+rasgulla,dish:rasgulla
+rasmalai,dish:rasmalai
+ladoo,dish:besan-ladoo
+kaju katli,dish:kaju-katli
+barfi,dish:milk-barfi
+jalebi,dish:jalebi

@@ -1,0 +1,12 @@
+id,name,aliases,group,state,diet,kcal,protein_g,carbs_g,fat_g,fibre_g,sugar_g,sodium_mg,iron_mg,calcium_mg,b12_ug,vitd_ug,water_g,source
+usda:901,Base for roti,,test,cooked,veg,300,10,60,3,8,2,300,3,40,0,,30,test
+usda:902,Base for tadka,,test,cooked,veg,110,6,14,3.6,4,2,320,,30,0,,76,test
+usda:903,Base for chole,,test,cooked,veg,130,7,20,2.5,6,2,200,2,45,0,0,65,test
+usda:1,Paneer,,dairy,raw,,300,18,4,24,0,3,20,0.2,480,0.8,,53,test
+usda:2,"Egg, boiled",egg,eggs,cooked,,155,12.6,1.1,10.6,0,1.1,124,1.2,50,1.1,2.2,75,test
+usda:3,Milk,,dairy,raw,,62,3.2,4.8,3.3,0,4.8,43,0,113,0.45,,88,test
+usda:4,Banana,kela,fruit,raw,,89,1.1,22.8,0.3,2.6,12.2,1,0.3,5,0,0,75,test
+usda:5,"Lentils, dry",masoor,pulses,raw,,350,24,60,1,10,2,5,,35,0,,10,test
+usda:6,Ghee,desi ghee,fat,raw,,900,0,0,100,0,0,0,0,0,0,,0,test
+usda:7,"Chicken breast, grilled",chicken breast,poultry,cooked,,165,31,0,3.6,0,0,74,1,15,0.3,0.1,65,test
+"usda:8","Lentils, cooked",,pulses,cooked,veg,116,9,20,0.4,7.9,1.8,2,3.3,19,0,0,70,test

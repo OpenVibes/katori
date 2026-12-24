@@ -1,0 +1,1070 @@
+id,unit,grams,basis
+*,tsp,5,Level teaspoon (5 ml water equivalent)
+*,tbsp,15,Level tablespoon (15 ml water equivalent)
+*,slice,30,Standard bread or cheese slice
+*,katori,150,Standard Indian steel katori (~150 ml)
+*,cup,240,Standard measuring cup (~240 ml)
+*,glass,250,Standard drinking glass (~250 ml)
+*,bowl,250,Medium dining bowl (~250 ml)
+*,plate,300,Standard single-dish plate portion
+dish:roti,piece,35,Medium ~6-inch home whole-wheat phulka
+dish:ghee-roti,piece,38,Medium home roti brushed with ~2 g ghee
+dish:tandoori-roti,piece,55,Standard restaurant tandoori roti
+dish:plain-paratha,piece,65,Medium home layered tawa paratha
+dish:aloo-paratha,piece,115,Medium home stuffed aloo paratha
+dish:gobi-paratha,piece,110,Medium home stuffed gobi paratha
+dish:paneer-paratha,piece,115,Medium home stuffed paneer paratha
+dish:mooli-paratha,piece,105,Medium home stuffed mooli paratha
+dish:methi-paratha,piece,55,Medium thin methi paratha / thepla
+dish:laccha-paratha,piece,90,Standard restaurant flaky laccha paratha
+dish:plain-naan,piece,90,Standard restaurant plain naan
+dish:butter-naan,piece,95,Standard restaurant butter naan
+dish:garlic-naan,piece,100,Standard restaurant garlic butter naan
+dish:aloo-kulcha,piece,115,Standard stuffed Amritsari kulcha
+dish:missi-roti,piece,60,Standard home/dhaba missi roti
+dish:makki-ki-roti,piece,75,Standard thick Punjabi makki ki roti
+dish:bajra-roti,piece,65,Standard hand-patted bajra roti
+dish:poori,piece,28,One standard puffy home poori
+dish:bhatura,piece,80,One standard restaurant bhatura
+dish:dal-tadka,katori,150,One standard steel katori of dal/curry
+dish:dal-tadka,bowl,250,One medium dining bowl
+dish:dal-fry,katori,150,One standard steel katori of dal/curry
+dish:dal-fry,bowl,250,One medium dining bowl
+dish:dal-makhani,katori,150,One standard steel katori of dal/curry
+dish:dal-makhani,bowl,250,One medium dining bowl
+dish:moong-dal-tadka,katori,150,One standard steel katori of dal/curry
+dish:moong-dal-tadka,bowl,250,One medium dining bowl
+dish:masoor-dal,katori,150,One standard steel katori of dal/curry
+dish:masoor-dal,bowl,250,One medium dining bowl
+dish:chana-dal-fry,katori,150,One standard steel katori of dal/curry
+dish:chana-dal-fry,bowl,250,One medium dining bowl
+dish:kali-dal-home,katori,150,One standard steel katori of dal/curry
+dish:kali-dal-home,bowl,250,One medium dining bowl
+dish:sambar,katori,150,One standard steel katori of dal/curry
+dish:sambar,bowl,250,One medium dining bowl
+dish:rajma-masala,katori,150,One standard steel katori of dal/curry
+dish:rajma-masala,bowl,250,One medium dining bowl
+dish:chole-masala,katori,150,One standard steel katori of dal/curry
+dish:chole-masala,bowl,250,One medium dining bowl
+dish:pindi-chole,katori,150,One standard steel katori of dal/curry
+dish:pindi-chole,bowl,250,One medium dining bowl
+dish:lobia-masala,katori,150,One standard steel katori of dal/curry
+dish:lobia-masala,bowl,250,One medium dining bowl
+dish:kadhi-pakora,katori,150,One standard steel katori of dal/curry
+dish:kadhi-pakora,bowl,250,One medium dining bowl
+dish:palak-dal,katori,150,One standard steel katori of dal/curry
+dish:palak-dal,bowl,250,One medium dining bowl
+dish:jeera-rice,katori,150,One standard katori cooked rice dish
+dish:jeera-rice,plate,280,One single-serving plate
+dish:veg-pulao,katori,150,One standard katori cooked rice dish
+dish:veg-pulao,plate,280,One single-serving plate
+dish:matar-pulao,katori,150,One standard katori cooked rice dish
+dish:matar-pulao,plate,280,One single-serving plate
+dish:veg-biryani,katori,150,One standard katori cooked rice dish
+dish:veg-biryani,plate,280,One single-serving plate
+dish:paneer-biryani,katori,150,One standard katori cooked rice dish
+dish:paneer-biryani,plate,280,One single-serving plate
+dish:chicken-biryani,katori,150,One standard katori cooked rice dish
+dish:chicken-biryani,plate,280,One single-serving plate
+dish:mutton-biryani,katori,150,One standard katori cooked rice dish
+dish:mutton-biryani,plate,280,One single-serving plate
+dish:egg-biryani,katori,150,One standard katori cooked rice dish
+dish:egg-biryani,plate,280,One single-serving plate
+dish:moong-dal-khichdi,katori,150,One standard katori cooked rice dish
+dish:moong-dal-khichdi,plate,280,One single-serving plate
+dish:masala-khichdi,katori,150,One standard katori cooked rice dish
+dish:masala-khichdi,plate,280,One single-serving plate
+dish:curd-rice,katori,150,One standard katori cooked rice dish
+dish:curd-rice,plate,280,One single-serving plate
+dish:lemon-rice,katori,150,One standard katori cooked rice dish
+dish:lemon-rice,plate,280,One single-serving plate
+dish:rajma-chawal,katori,150,One standard katori cooked rice dish
+dish:rajma-chawal,plate,280,One single-serving plate
+dish:dal-chawal,katori,150,One standard katori cooked rice dish
+dish:dal-chawal,plate,280,One single-serving plate
+dish:chole-chawal,katori,150,One standard katori cooked rice dish
+dish:chole-chawal,plate,280,One single-serving plate
+dish:kadhi-chawal,katori,150,One standard katori cooked rice dish
+dish:kadhi-chawal,plate,280,One single-serving plate
+dish:veg-fried-rice,katori,150,One standard katori cooked rice dish
+dish:veg-fried-rice,plate,280,One single-serving plate
+dish:chicken-fried-rice,katori,150,One standard katori cooked rice dish
+dish:chicken-fried-rice,plate,280,One single-serving plate
+dish:aloo-gobi,katori,120,One standard katori dry vegetable sabzi
+dish:aloo-jeera,katori,120,One standard katori dry vegetable sabzi
+dish:aloo-methi,katori,120,One standard katori dry vegetable sabzi
+dish:bhindi-masala,katori,120,One standard katori dry vegetable sabzi
+dish:baingan-bharta,katori,120,One standard katori dry vegetable sabzi
+dish:aloo-baingan,katori,120,One standard katori dry vegetable sabzi
+dish:karela-pyaz,katori,120,One standard katori dry vegetable sabzi
+dish:aloo-shimla-mirch,katori,120,One standard katori dry vegetable sabzi
+dish:gajar-matar,katori,120,One standard katori dry vegetable sabzi
+dish:patta-gobi-matar,katori,120,One standard katori dry vegetable sabzi
+dish:mix-veg-dry,katori,120,One standard katori dry vegetable sabzi
+dish:aloo-beans,katori,120,One standard katori dry vegetable sabzi
+dish:arbi-masala,katori,120,One standard katori dry vegetable sabzi
+dish:sarson-ka-saag,katori,120,One standard katori dry vegetable sabzi
+dish:soya-bhurji,katori,120,One standard katori dry vegetable sabzi
+dish:aloo-matar-gravy,katori,150,One standard katori gravy vegetable curry
+dish:dum-aloo,katori,150,One standard katori gravy vegetable curry
+dish:malai-kofta,katori,150,One standard katori gravy vegetable curry
+dish:lauki-kofta,katori,150,One standard katori gravy vegetable curry
+dish:matar-mushroom,katori,150,One standard katori gravy vegetable curry
+dish:soya-chunks-curry,katori,150,One standard katori gravy vegetable curry
+dish:aloo-tamatar,katori,150,One standard katori gravy vegetable curry
+dish:lauki-sabzi,katori,150,One standard katori gravy vegetable curry
+dish:kaddu-sabzi,katori,150,One standard katori gravy vegetable curry
+dish:kathal-curry,katori,150,One standard katori gravy vegetable curry
+dish:paneer-butter-masala,katori,150,One standard katori paneer curry
+dish:paneer-butter-masala,plate,220,Restaurant half portion
+dish:shahi-paneer,katori,150,One standard katori paneer curry
+dish:shahi-paneer,plate,220,Restaurant half portion
+dish:kadai-paneer,katori,150,One standard katori paneer curry
+dish:kadai-paneer,plate,220,Restaurant half portion
+dish:palak-paneer,katori,150,One standard katori paneer curry
+dish:palak-paneer,plate,220,Restaurant half portion
+dish:matar-paneer,katori,150,One standard katori paneer curry
+dish:matar-paneer,plate,220,Restaurant half portion
+dish:paneer-bhurji,katori,150,One standard katori paneer curry
+dish:paneer-bhurji,plate,220,Restaurant half portion
+dish:paneer-do-pyaza,katori,150,One standard katori paneer curry
+dish:paneer-do-pyaza,plate,220,Restaurant half portion
+dish:paneer-lababdar,katori,150,One standard katori paneer curry
+dish:paneer-lababdar,plate,220,Restaurant half portion
+dish:paneer-tikka-masala,katori,150,One standard katori paneer curry
+dish:paneer-tikka-masala,plate,220,Restaurant half portion
+dish:chilli-paneer,katori,150,One standard katori paneer curry
+dish:chilli-paneer,plate,220,Restaurant half portion
+dish:butter-chicken,katori,160,One standard katori curry with meat
+dish:butter-chicken,plate,240,Restaurant portion
+dish:chicken-curry,katori,160,One standard katori curry with meat
+dish:chicken-curry,plate,240,Restaurant portion
+dish:kadai-chicken,katori,160,One standard katori curry with meat
+dish:kadai-chicken,plate,240,Restaurant portion
+dish:chicken-tikka-masala,katori,160,One standard katori curry with meat
+dish:chicken-tikka-masala,plate,240,Restaurant portion
+dish:chicken-korma,katori,160,One standard katori curry with meat
+dish:chicken-korma,plate,240,Restaurant portion
+dish:palak-chicken,katori,160,One standard katori curry with meat
+dish:palak-chicken,plate,240,Restaurant portion
+dish:mutton-rogan-josh,katori,160,One standard katori curry with meat
+dish:mutton-rogan-josh,plate,240,Restaurant portion
+dish:mutton-curry,katori,160,One standard katori curry with meat
+dish:mutton-curry,plate,240,Restaurant portion
+dish:keema-matar,katori,160,One standard katori curry with meat
+dish:keema-matar,plate,240,Restaurant portion
+dish:fish-curry,katori,160,One standard katori curry with meat
+dish:fish-curry,plate,240,Restaurant portion
+dish:prawn-masala,katori,160,One standard katori curry with meat
+dish:prawn-masala,plate,240,Restaurant portion
+dish:tandoori-chicken,piece,120,One boneless-equivalent leg/quarter serving
+dish:tandoori-chicken,plate,240,Half tandoori chicken edible meat
+dish:chicken-tikka,piece,40,One boneless tikka chunk
+dish:chicken-tikka,plate,240,Restaurant 6-piece chicken tikka plate
+dish:malai-chicken-tikka,piece,42,One boneless malai tikka chunk
+dish:malai-chicken-tikka,plate,250,Restaurant 6-piece malai tikka plate
+dish:chicken-seekh-kebab,piece,75,One restaurant chicken seekh kebab
+dish:mutton-seekh-kebab,piece,75,One restaurant mutton seekh kebab
+dish:paneer-tikka,piece,45,One roasted paneer cube with pepper/onion
+dish:paneer-tikka,plate,260,Restaurant 6-piece paneer tikka plate
+dish:hara-bhara-kebab,piece,45,One medium hara bhara kebab patty
+dish:fish-tikka,piece,45,One boneless fish tikka chunk
+dish:egg-bhurji,katori,140,One katori egg bhurji (~1.5 eggs)
+dish:egg-bhurji,piece,92,One-egg equivalent bhurji portion
+dish:masala-omelette,piece,160,Standard 2-egg Indian masala omelette
+dish:egg-curry,katori,150,One katori egg curry (~1.2 eggs + gravy)
+dish:egg-curry,piece,130,One egg with gravy serving
+dish:egg-paratha,piece,105,One single-egg home/street paratha
+dish:bread-omelette,piece,225,Standard 2-egg 2-slice street bread omelette
+dish:egg-fried-rice,plate,280,One plate egg fried rice
+dish:egg-fried-rice,katori,150,One katori egg fried rice
+dish:egg-fried-rice,piece,205,Half-batch 1-egg equivalent serving
+dish:kanda-poha,plate,200,Standard home breakfast plate
+dish:kanda-poha,katori,150,Standard katori portion
+dish:suji-upma,plate,200,Standard home breakfast plate
+dish:suji-upma,katori,150,Standard katori portion
+dish:idli,piece,45,One medium steamed idli
+dish:idli,plate,180,Standard 4-idli plate
+dish:plain-dosa,piece,90,One medium home plain dosa
+dish:masala-dosa,piece,180,One restaurant masala dosa with potato filling
+dish:uttapam,piece,130,One medium onion-tomato uttapam
+dish:medu-vada,piece,55,One medium crisp medu vada
+dish:besan-chilla,piece,75,One medium tawa besan chilla
+dish:moong-dal-chilla,piece,75,One medium tawa moong dal chilla
+dish:masala-oats,plate,200,Standard home breakfast plate
+dish:masala-oats,katori,150,Standard katori portion
+dish:oats-milk,bowl,250,One breakfast bowl of oats with milk
+dish:oats-milk,katori,175,One large katori of milk oats
+dish:namkeen-dalia,plate,200,Standard home breakfast plate
+dish:namkeen-dalia,katori,150,Standard katori portion
+dish:sweet-dalia,plate,200,Standard home breakfast plate
+dish:sweet-dalia,katori,150,Standard katori portion
+dish:sabudana-khichdi,plate,200,Standard home breakfast plate
+dish:sabudana-khichdi,katori,150,Standard katori portion
+dish:aloo-grilled-sandwich,piece,115,One two-slice grilled aloo sandwich
+dish:paneer-sandwich,piece,160,One two-slice grilled paneer sandwich
+dish:bread-butter,piece,68,Two buttered white toast slices
+dish:bread-butter,slice,34,One buttered toast slice
+dish:peanut-butter-toast,piece,80,Two slices whole-wheat peanut butter toast
+dish:peanut-butter-toast,slice,40,One slice peanut butter toast
+dish:maggi,bowl,240,One cooked 70 g Maggi packet bowl
+dish:maggi,plate,240,One standard Maggi serving plate
+dish:veg-chowmein,plate,250,One standard street plate of veg chowmein
+dish:veg-chowmein,bowl,200,One medium bowl of veg chowmein
+dish:chole-bhature,plate,380,Standard Delhi plate (2 bhaturas + chole)
+dish:pav-bhaji,plate,435,Standard street plate (bhaji + 2 buttered pavs)
+dish:punjabi-samosa,piece,80,One medium halwai Punjabi samosa
+dish:aloo-pakora,piece,25,One medium aloo pakora
+dish:aloo-pakora,plate,150,Small snack plate (~6 pieces)
+dish:pyaz-pakora,piece,25,One medium onion pakora
+dish:pyaz-pakora,plate,150,Small snack plate (~6 pieces)
+dish:paneer-pakora,piece,40,One standard paneer pakora slice
+dish:bread-pakora,piece,105,One stuffed triangle bread pakora
+dish:dal-kachori,piece,65,One medium khasta dal kachori
+dish:aloo-tikki,piece,70,One street-size crisp aloo tikki
+dish:veg-cutlet,piece,65,One medium vegetable cutlet
+dish:aloo-bonda,piece,55,One medium batata vada / aloo bonda
+dish:vada-pav,piece,125,One standard street vada pav
+dish:veg-momos,piece,32,One steamed veg momo
+dish:veg-momos,plate,195,Standard 6-piece momos plate
+dish:chicken-momos,piece,34,One steamed chicken momo
+dish:chicken-momos,plate,205,Standard 6-piece chicken momos plate
+dish:dahi-bhalla,plate,230,Standard 2-bhalla chaat plate
+dish:dahi-bhalla,piece,115,One dahi bhalla with curd & chutney
+dish:papdi-chaat,plate,190,Standard street papdi chaat plate
+dish:papdi-chaat,piece,32,One topped papdi chaat bite
+dish:bhel-puri,plate,180,Standard street bhel puri plate
+dish:bhel-puri,bowl,150,One medium bowl bhel puri
+dish:pani-puri,plate,255,Standard 6-piece street pani puri plate
+dish:pani-puri,piece,42,One filled pani puri with spiced water
+dish:aloo-chaat,plate,160,Standard Delhi aloo chaat plate
+dish:aloo-chaat,katori,130,One katori aloo chaat
+dish:chana-chaat,bowl,180,One bowl chana chaat
+dish:chana-chaat,katori,140,One katori chana chaat
+dish:khaman-dhokla,piece,35,One medium square piece of khaman dhokla
+dish:khaman-dhokla,plate,140,4-piece dhokla snack plate
+dish:sprouts-chaat,bowl,180,One bowl moong sprouts chaat
+dish:sprouts-chaat,katori,130,One katori sprouts chaat
+dish:roasted-makhana,katori,25,One katori light roasted makhana
+dish:roasted-makhana,piece,0.7,One popped roasted makhana
+dish:masala-peanuts,katori,45,One small katori masala peanuts
+dish:masala-peanuts,piece,1.0,One coated masala peanut
+dish:roasted-papad,piece,12,One medium roasted urad papad
+dish:boondi-raita,katori,120,One standard katori of raita
+dish:cucumber-raita,katori,120,One standard katori of raita
+dish:onion-tomato-raita,katori,120,One standard katori of raita
+dish:lauki-raita,katori,120,One standard katori of raita
+dish:mint-chutney,tbsp,15,One tablespoon green mint chutney
+dish:mint-chutney,tsp,5,One teaspoon green mint chutney
+dish:mint-chutney,katori,60,Small chutney katori
+dish:tamarind-chutney,tbsp,18,One tablespoon sweet tamarind chutney
+dish:tamarind-chutney,katori,60,Small chutney katori
+dish:coconut-chutney,katori,60,Small restaurant coconut chutney katori
+dish:coconut-chutney,tbsp,18,One tablespoon coconut chutney
+dish:kachumber-salad,katori,100,One katori chopped kachumber salad
+dish:kachumber-salad,bowl,150,One side bowl of salad
+dish:masala-chai,cup,150,Standard Indian teacup of masala chai
+dish:masala-chai,glass,180,Medium kulhad / glass of chai
+dish:chai-unsweetened,cup,150,Standard Indian teacup of unsweetened chai
+dish:cutting-chai,cup,90,Small Mumbai cutting chai glass (~90 ml)
+dish:cutting-chai,glass,90,Small cutting chai glass
+dish:sweet-lassi,glass,250,Standard tall glass of sweet lassi
+dish:salted-lassi,glass,250,Standard glass of salted lassi
+dish:mango-lassi,glass,250,Standard glass of mango lassi
+dish:masala-chaas,glass,250,Standard glass of spiced buttermilk
+dish:nimbu-pani-sweet,glass,250,Standard glass of sweet shikanji
+dish:nimbu-pani-salted,glass,250,Standard glass of salted nimbu pani
+dish:milk-coffee,cup,180,Standard home mug/cup of hot milk coffee
+dish:cold-coffee,glass,250,Standard cafe glass of cold coffee
+dish:filter-coffee,cup,150,Standard steel dabarah-tumbler filter coffee
+dish:haldi-doodh,cup,220,Standard bedtime mug of haldi doodh
+dish:haldi-doodh,glass,250,Standard glass of haldi doodh
+dish:badam-milk,glass,220,Standard glass of kesar badam milk
+dish:protein-shake,glass,282,One shaker / glass (1 scoop whey + 250 ml water)
+dish:protein-shake-milk,glass,282,One shaker / glass (1 scoop whey + 250 ml milk)
+dish:rice-kheer,katori,120,One standard dessert katori
+dish:rice-kheer,bowl,180,Medium dessert bowl
+dish:seviyan-kheer,katori,120,One standard dessert katori
+dish:seviyan-kheer,bowl,180,Medium dessert bowl
+dish:gajar-ka-halwa,katori,120,One standard dessert katori
+dish:gajar-ka-halwa,bowl,180,Medium dessert bowl
+dish:suji-halwa,katori,120,One standard dessert katori
+dish:suji-halwa,bowl,180,Medium dessert bowl
+dish:moong-dal-halwa,katori,120,One standard dessert katori
+dish:moong-dal-halwa,bowl,180,Medium dessert bowl
+dish:atta-halwa,katori,120,One standard dessert katori
+dish:atta-halwa,bowl,180,Medium dessert bowl
+dish:rabri,katori,120,One standard dessert katori
+dish:rabri,bowl,180,Medium dessert bowl
+dish:gulab-jamun,piece,50,One medium gulab jamun with light syrup
+dish:rasgulla,piece,55,One medium rasgulla lightly squeezed
+dish:rasmalai,piece,90,One rasmalai patty with sweetened saffron milk
+dish:besan-ladoo,piece,40,One medium home/halwai besan ladoo
+dish:atta-ladoo,piece,45,One medium winter atta dry-fruit ladoo
+dish:kaju-katli,piece,18,One standard diamond-cut kaju katli
+dish:milk-barfi,piece,35,One standard square milk/khoya barfi
+dish:jalebi,piece,35,One medium spiral jalebi
+dish:milk-peda,piece,25,One medium Mathura/milk peda
+dish:kalakand,piece,40,One standard square piece of kalakand
+own:paneer,serving,100,Standard 100 g paneer serving
+own:paneer,katori,100,One katori cubed paneer
+own:paneer,piece,20,One ~2 cm cube of fresh paneer
+own:instant-noodles-dry,serving,70,One standard 70 g single Maggi packet
+own:instant-noodles-dry,piece,70,One dry instant noodle cake with tastemaker
+own:whey-protein,serving,32,One standard whey protein scoop (~32 g)
+own:whey-protein,tbsp,10,One level tablespoon whey powder
+usda:746782,glass,250,Standard 250 ml glass of whole milk
+usda:746782,cup,244,One cup whole milk (USDA)
+usda:171267,glass,250,Standard 250 ml glass of toned/2% milk
+usda:171267,cup,244,One cup 2% milk (USDA)
+usda:171269,glass,250,Standard 250 ml glass of skim milk
+usda:171269,cup,245,One cup skim milk (USDA)
+usda:171280,glass,250,Standard 250 ml glass of buffalo milk
+usda:171280,cup,244,One cup buffalo milk (USDA)
+usda:171284,katori,150,One standard katori of plain whole-milk curd
+usda:171284,tbsp,15,One tablespoon plain curd
+usda:170886,katori,150,One katori low-fat plain curd
+usda:170887,katori,150,One katori skim plain curd
+usda:171304,katori,150,One katori Greek yogurt / hung curd
+usda:170903,katori,150,One katori low-fat Greek yogurt
+usda:170894,katori,150,One katori nonfat Greek yogurt
+usda:172225,glass,250,One glass plain buttermilk
+usda:172225,cup,245,One cup buttermilk (USDA)
+usda:171314,tsp,5,One level teaspoon melted ghee
+usda:171314,tbsp,14,One level tablespoon melted ghee
+usda:173410,tsp,5,One teaspoon / pat of salted butter
+usda:173410,tbsp,14,One tablespoon salted butter
+usda:173430,tsp,5,One teaspoon unsalted butter
+usda:173430,tbsp,14,One tablespoon unsalted butter
+usda:171025,tsp,4.5,One teaspoon sunflower oil (5 ml)
+usda:171025,tbsp,13.5,One tablespoon sunflower oil (15 ml)
+usda:172337,tbsp,14,One tablespoon mustard oil
+usda:172337,tsp,4.5,One teaspoon mustard oil
+usda:171413,tbsp,13.5,One tablespoon olive oil
+usda:171413,tsp,4.5,One teaspoon olive oil
+usda:171412,tbsp,13.5,One tablespoon coconut oil
+usda:171410,tbsp,13.5,One tablespoon peanut oil
+usda:170859,tbsp,15,One tablespoon heavy cream / malai
+usda:173414,slice,20,One standard slice cheddar cheese
+usda:173414,piece,20,One cheese cube/slice
+usda:1999630,glass,250,One 250 ml glass unsweetened soy milk
+usda:1999630,cup,240,One cup soy milk
+usda:1999631,glass,250,One 250 ml glass unsweetened almond milk
+usda:1999631,cup,240,One cup almond milk
+usda:2257046,glass,250,One 250 ml glass unsweetened oat milk
+usda:2257046,cup,240,One cup oat milk
+usda:748967,piece,50,One large whole raw egg without shell (USDA)
+usda:173424,piece,50,"One large hard-boiled egg, peeled (USDA)"
+usda:173423,piece,46,One large fried egg (USDA)
+usda:172185,piece,61,One-egg plain omelet (USDA)
+usda:172186,piece,50,One large poached egg (USDA)
+usda:172187,piece,61,One-egg scrambled portion (USDA)
+usda:172183,piece,33,White from one large egg (USDA)
+usda:172184,piece,17,Yolk from one large egg (USDA)
+usda:169757,katori,150,One standard steel katori cooked white rice
+usda:169757,cup,158,One cup cooked white rice (USDA)
+usda:169757,plate,250,One plate plain steamed rice
+usda:169704,katori,150,One standard katori cooked brown rice
+usda:169704,cup,195,One cup cooked brown rice (USDA)
+usda:169759,katori,150,One katori cooked parboiled rice
+usda:168882,katori,150,One katori cooked short-grain rice
+usda:168877,katori,120,One katori dry raw white rice
+usda:168893,katori,100,One katori whole wheat atta
+usda:168893,tbsp,8,One tablespoon atta
+usda:173904,katori,50,One small katori dry rolled oats
+usda:173904,cup,80,One cup dry rolled oats (USDA)
+usda:173905,bowl,240,One bowl cooked oatmeal
+usda:173905,katori,150,One katori cooked oats
+usda:2758993,slice,28,One standard sandwich slice white bread
+usda:2758993,piece,28,One slice white bread
+usda:2758994,slice,30,One standard sandwich slice whole-wheat bread
+usda:2758994,piece,30,One slice whole-wheat bread
+usda:2758995,slice,32,One standard slice multigrain bread
+usda:2758995,piece,32,One slice multigrain bread
+usda:172793,piece,45,One soft Indian ladi pav / dinner roll
+usda:172796,piece,45,One plain burger bun (USDA)
+usda:171867,piece,6,One Marie tea biscuit
+usda:174075,piece,40,One packaged commercial whole-wheat roti
+usda:171844,piece,40,One packaged commercial plain roti
+usda:174076,piece,80,One packaged commercial whole-wheat paratha
+usda:171845,piece,90,One packaged commercial plain naan
+usda:174077,piece,90,One packaged commercial whole-wheat naan
+usda:172437,katori,150,One katori boiled toor dal
+usda:174257,katori,150,One katori boiled moong dal
+usda:172427,katori,150,One katori boiled urad dal
+usda:172421,katori,150,One katori boiled masoor lentils
+usda:173757,katori,150,One katori boiled chickpeas
+usda:175194,katori,150,One katori boiled red kidney beans
+usda:175209,katori,150,One katori boiled black-eyed peas
+usda:172429,katori,150,One katori boiled split peas
+usda:173735,katori,150,One katori boiled black beans
+usda:174271,katori,150,One katori boiled soybeans
+usda:174275,katori,40,One katori dry soya chunks (~40 g)
+usda:172448,serving,100,Standard 100 g tofu serving
+usda:172448,piece,25,One cube firm tofu
+usda:171077,piece,170,One medium raw boneless skinless chicken breast half
+usda:171477,piece,130,One medium roasted skinless chicken breast
+usda:171477,serving,100,100 g roasted chicken breast
+usda:171054,serving,120,Standard roasted chicken serving
+usda:173944,piece,118,One medium peeled banana (USDA)
+usda:171688,piece,182,One medium apple with skin (USDA)
+usda:169910,piece,200,Edible pulp of one medium Indian mango
+usda:169097,piece,131,One medium peeled orange (USDA)
+usda:173044,piece,90,One medium guava
+usda:169926,bowl,150,One bowl diced papaya
+usda:169926,piece,304,One small whole papaya edible flesh (USDA)
+usda:169134,katori,100,One katori pomegranate arils
+usda:169134,piece,154,Edible arils from one medium pomegranate
+usda:167765,bowl,150,One bowl diced watermelon
+usda:167765,piece,286,One medium watermelon wedge (USDA)
+usda:169092,bowl,160,One bowl diced muskmelon
+usda:169092,piece,138,One quarter medium muskmelon wedge (USDA)
+usda:174683,katori,90,One katori seedless grapes (~18 grapes)
+usda:174683,piece,5,One seedless grape (USDA)
+usda:169124,slice,84,One thick fresh pineapple ring (USDA)
+usda:169124,piece,84,One pineapple ring
+usda:167759,piece,75,One medium peeled sapodilla (chikoo)
+usda:169086,piece,10,One peeled pitted lychee (USDA)
+usda:168191,piece,24,One pitted Medjool date (USDA)
+usda:171726,piece,8,One pitted Deglet Noor date (USDA)
+usda:168165,tbsp,10,One tablespoon raisins
+usda:168165,piece,0.5,One seedless raisin
+usda:174665,piece,15,One dried fig / anjeer
+usda:170026,piece,150,One medium raw potato
+usda:170438,piece,135,One medium boiled peeled potato
+usda:170000,piece,110,One medium raw onion (USDA)
+usda:170457,piece,123,One medium raw red tomato (USDA)
+usda:170393,piece,61,One medium raw carrot (USDA)
+usda:169225,piece,150,One medium peeled Indian cucumber
+usda:170567,piece,1.2,One whole almond (USDA)
+usda:170567,serving,28,One handful (~23 almonds)
+usda:170162,piece,1.6,One whole cashew (USDA)
+usda:170162,serving,28,One handful (~18 cashews)
+usda:170187,piece,4,One whole walnut / two halves (USDA)
+usda:170187,serving,28,One handful walnuts
+usda:172430,serving,30,One handful shelled peanuts
+usda:172430,piece,0.9,One peanut kernel
+usda:172470,tbsp,16,One level tablespoon smooth peanut butter (USDA)
+usda:172470,tsp,5.3,One teaspoon peanut butter
+usda:169655,tsp,4.2,One level teaspoon granulated sugar (USDA)
+usda:169655,tbsp,12.5,One tablespoon sugar
+usda:168833,tsp,4.5,One level teaspoon brown sugar / grated gur
+usda:168833,tbsp,14,One tablespoon brown sugar
+usda:169640,tsp,7,One teaspoon honey (USDA)
+usda:169640,tbsp,21,One tablespoon honey (USDA)
+usda:170273,piece,10,One square dark chocolate
+usda:173468,tsp,6,One level teaspoon table salt (USDA)
+usda:168556,tbsp,17,One tablespoon tomato ketchup (USDA)
+usda:174277,tbsp,16,One tablespoon soy sauce (USDA)
+usda:173647,glass,250,One 250 ml glass of water
+usda:174831,glass,250,One glass / one tender coconut water
+usda:173227,cup,150,One Indian cup brewed black tea
+usda:171917,cup,240,One mug brewed green tea
+usda:171890,cup,240,One mug brewed black coffee
+usda:171893,tsp,2,One teaspoon instant coffee powder
+usda:169098,glass,250,One glass fresh orange juice
+usda:169098,cup,248,One cup orange juice (USDA)
+usda:173933,glass,250,One glass unsweetened apple juice
+usda:173933,cup,248,One cup apple juice (USDA)
+usda:174852,glass,250,One glass cola
+usda:174852,serving,330,One standard 330 ml soda can
+usda:168746,glass,330,One 330 ml pint/bottle regular beer
+usda:168749,glass,330,One 330 ml pint/bottle light beer
+usda:173190,glass,150,One standard 150 ml pour red wine
+usda:174837,glass,150,One standard 150 ml pour white wine
+usda:174815,serving,30,One Indian small peg (30 ml) spirits
+usda:174815,glass,60,One Indian large peg (60 ml) spirits
+usda:169677,serving,30,One small snack pack of potato chips
+usda:169677,piece,1.8,One medium potato chip (USDA)
+usda:167558,serving,30,One snack serving tortilla chips
+usda:167558,piece,2.5,One tortilla chip
+usda:167959,bowl,25,One large bowl (~3 cups) air-popped popcorn
+usda:167959,piece,0.4,One popped kernel
+usda:167555,serving,30,One snack serving hard pretzels
+usda:167555,piece,6,One pretzel twist (USDA)
+usda:1105073,piece,110.0,USDA portion (Peeled)
+usda:1105314,piece,115.0,USDA portion (Peeled)
+usda:167533,piece,35.0,Typical single baked piece
+usda:167536,piece,20.0,"USDA portion (piece, large)"
+usda:167537,serving,30.0,Standard 30 g snack serving
+usda:167537,piece,15.0,Typical single snack piece/bar
+usda:167542,piece,25.0,USDA portion (bar)
+usda:167549,serving,30.0,Standard 30 g snack serving
+usda:167549,piece,15.0,Typical single snack piece/bar
+usda:167550,serving,30.0,Standard 30 g snack serving
+usda:167550,piece,10.0,USDA portion (cake)
+usda:167551,serving,30.0,Standard 30 g snack serving
+usda:167551,piece,15.0,Typical single snack piece/bar
+usda:167556,serving,30.0,Standard 30 g snack serving
+usda:167556,piece,11.0,USDA portion (pretzel)
+usda:167557,piece,9.0,USDA portion (cake)
+usda:167568,piece,15.0,Typical single candy/chocolate piece
+usda:167571,piece,15.0,Typical single candy/chocolate piece
+usda:167575,bowl,120.0,One standard dessert scoop/bowl
+usda:167577,bowl,120.0,One standard dessert scoop/bowl
+usda:167580,piece,15.0,Typical single candy/chocolate piece
+usda:167587,piece,7.0,"USDA portion (bar, miniature)"
+usda:167743,tbsp,18.0,One tablespoon sweetener/spread
+usda:167746,piece,58.0,"USDA portion (fruit (2-1/8"" dia))"
+usda:167747,glass,244.0,USDA measure (cup)
+usda:167750,piece,103.0,USDA portion (fruit without refuse)
+usda:167751,piece,10.0,Typical single dried fruit piece
+usda:167753,glass,256.0,USDA measure (cup)
+usda:167754,piece,609.0,USDA portion (fruit without refuse)
+usda:167755,bowl,150.0,One standard fruit bowl
+usda:167755,piece,1.9,USDA portion (raspberries)
+usda:167757,bowl,150.0,One standard fruit bowl
+usda:167757,piece,5.0,Typical single small fruit/berry
+usda:167758,piece,51.0,USDA portion (stalk)
+usda:167760,piece,558.0,USDA portion (fruit without refuse)
+usda:167761,piece,625.0,"USDA portion (fruit (7"" x 5-1/4"" dia))"
+usda:167762,bowl,150.0,One standard fruit bowl
+usda:167762,piece,12.0,"USDA portion (medium (1-1/4"" dia))"
+usda:167763,piece,2.0,"USDA portion (fruit (3"" x 1""))"
+usda:167767,bowl,150.0,One standard fruit bowl
+usda:167767,piece,26.0,USDA portion (spear)
+usda:167777,piece,157.0,USDA portion (medium)
+usda:167778,piece,179.0,USDA portion (medium)
+usda:167780,piece,120.0,Typical single medium fruit edible portion
+usda:167781,piece,120.0,Typical single medium fruit edible portion
+usda:167782,piece,120.0,Typical single medium fruit edible portion
+usda:167783,piece,120.0,Typical single medium fruit edible portion
+usda:167785,bowl,150.0,One standard fruit bowl
+usda:167785,piece,120.0,Typical single medium fruit edible portion
+usda:167786,bowl,150.0,One standard fruit bowl
+usda:167786,piece,120.0,Typical single medium fruit edible portion
+usda:167787,glass,249.0,USDA measure (cup)
+usda:167789,bowl,150.0,One standard fruit bowl
+usda:167789,piece,3.3,"USDA portion (fruit without pits, thawed)"
+usda:167792,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:167807,glass,269.0,USDA measure (cup)
+usda:167808,bowl,150.0,One standard fruit bowl
+usda:167808,piece,5.0,Typical single small fruit/berry
+usda:167935,slice,63.0,USDA portion (slice (average weight of 1 slice))
+usda:167935,piece,63.0,USDA portion (slice (average weight of 1 slice))
+usda:167939,piece,43.0,USDA portion (slice presliced)
+usda:167943,slice,32.0,USDA portion (slice)
+usda:167943,piece,32.0,USDA portion (slice)
+usda:167944,slice,48.0,USDA portion (slice)
+usda:167944,piece,48.0,USDA portion (slice)
+usda:167945,piece,57.0,USDA portion (piece)
+usda:167953,tbsp,18.0,One tablespoon sweetener/spread
+usda:167957,tbsp,18.0,One tablespoon sweetener/spread
+usda:167960,serving,30.0,Standard 30 g snack serving
+usda:167960,piece,15.0,Typical single snack piece/bar
+usda:167961,piece,15.0,Typical single snack piece/bar
+usda:167966,serving,30.0,Standard 30 g snack serving
+usda:167966,piece,9.0,USDA portion (cake)
+usda:167969,serving,30.0,Standard 30 g snack serving
+usda:167969,piece,15.0,Typical single snack piece/bar
+usda:167970,serving,30.0,Standard 30 g snack serving
+usda:167970,piece,15.0,Typical single snack piece/bar
+usda:167972,tbsp,18.0,One tablespoon sweetener/spread
+usda:167973,piece,15.0,Typical single candy/chocolate piece
+usda:167974,piece,10.1,USDA portion (piece)
+usda:167976,piece,15.0,Typical single candy/chocolate piece
+usda:167977,piece,15.0,Typical single candy/chocolate piece
+usda:167981,bowl,120.0,One standard dessert scoop/bowl
+usda:167986,piece,15.0,Typical single candy/chocolate piece
+usda:167990,piece,6.0,USDA portion (piece)
+usda:167991,tbsp,18.0,One tablespoon sweetener/spread
+usda:167995,piece,7.2,USDA portion (regular)
+usda:167999,piece,20.0,USDA portion (tablet)
+usda:168088,tbsp,18.0,One tablespoon sweetener/spread
+usda:168095,piece,15.0,Typical single snack piece/bar
+usda:168104,bowl,120.0,One standard dessert scoop/bowl
+usda:168116,serving,30.0,Standard 30 g snack serving
+usda:168116,piece,1.8,USDA portion (chips)
+usda:168117,glass,253.0,USDA measure (cup)
+usda:168126,piece,36.0,"USDA portion (medium (2-1/2"" dia))"
+usda:168151,piece,120.0,Typical single medium fruit edible portion
+usda:168154,piece,19.0,USDA portion (fruit without refuse)
+usda:168155,piece,67.0,"USDA portion (fruit (2"" dia))"
+usda:168156,glass,242.0,USDA measure (cup)
+usda:168157,glass,246.0,USDA measure (cup)
+usda:168158,bowl,150.0,One standard fruit bowl
+usda:168158,piece,10.0,Typical single dried fruit piece
+usda:168162,piece,9.5,"USDA portion (prune, pitted)"
+usda:168163,piece,92.0,USDA portion (fruit without refuse)
+usda:168164,bowl,150.0,One standard fruit bowl
+usda:168164,piece,10.0,Typical single dried fruit piece
+usda:168166,bowl,150.0,One standard fruit bowl
+usda:168166,piece,10.0,Typical single dried fruit piece
+usda:168168,bowl,150.0,One standard fruit bowl
+usda:168168,piece,120.0,Typical single medium fruit edible portion
+usda:168170,piece,120.0,Typical single medium fruit edible portion
+usda:168171,piece,120.0,Typical single medium fruit edible portion
+usda:168173,bowl,150.0,One standard fruit bowl
+usda:168173,piece,10.6,USDA portion (berry)
+usda:168174,bowl,150.0,One standard fruit bowl
+usda:168174,piece,5.0,Typical single small fruit/berry
+usda:168176,piece,42.0,USDA portion (fruit without peel)
+usda:168177,piece,122.0,"USDA portion (fruit 2-1/4"" high x 2-1/2"" dia)"
+usda:168185,bowl,150.0,One standard fruit bowl
+usda:168185,piece,120.0,Typical single medium fruit edible portion
+usda:168186,bowl,150.0,One standard fruit bowl
+usda:168186,piece,120.0,Typical single medium fruit edible portion
+usda:168192,bowl,150.0,One standard fruit bowl
+usda:168192,piece,602.0,USDA portion (fruit)
+usda:168194,piece,166.0,"USDA portion (slice (4-2/3"" dia x 3/4"" thick))"
+usda:168195,piece,74.0,USDA portion (fruit)
+usda:168196,bowl,150.0,One standard fruit bowl
+usda:168196,piece,120.0,Typical single medium fruit edible portion
+usda:168199,piece,5.3,"USDA portion (slices (1/4"" thick))"
+usda:168209,bowl,150.0,One standard fruit bowl
+usda:168209,piece,5.0,Typical single small fruit/berry
+usda:168210,bowl,150.0,One standard fruit bowl
+usda:168210,piece,120.0,Typical single medium fruit edible portion
+usda:168216,piece,120.0,Typical single medium fruit edible portion
+usda:168751,glass,240.0,USDA measure (cup)
+usda:168778,bowl,120.0,One standard dessert scoop/bowl
+usda:168782,bowl,120.0,One standard dessert scoop/bowl
+usda:168809,bowl,120.0,One standard dessert scoop/bowl
+usda:168815,bowl,120.0,One standard dessert scoop/bowl
+usda:168816,tbsp,18.0,One tablespoon sweetener/spread
+usda:168819,tbsp,18.0,One tablespoon sweetener/spread
+usda:168820,tbsp,18.0,One tablespoon sweetener/spread
+usda:168835,tbsp,18.0,One tablespoon sweetener/spread
+usda:168836,tbsp,18.0,One tablespoon sweetener/spread
+usda:168849,serving,30.0,Standard 30 g snack serving
+usda:168849,piece,15.0,Typical single snack piece/bar
+usda:168853,serving,30.0,Standard 30 g snack serving
+usda:168853,piece,1.6,USDA portion (chips)
+usda:168854,serving,30.0,Standard 30 g snack serving
+usda:168854,piece,15.0,Typical single snack piece/bar
+usda:168856,serving,30.0,Standard 30 g snack serving
+usda:168856,piece,15.0,Typical single snack piece/bar
+usda:168857,piece,9.0,USDA portion (cake)
+usda:168865,serving,30.0,Standard 30 g snack serving
+usda:168865,piece,2.3,USDA portion (chips)
+usda:168871,katori,150.0,One standard katori cooked grain
+usda:168875,katori,150.0,One standard katori cooked grain
+usda:168897,katori,150.0,One standard katori cooked grain
+usda:168914,katori,150.0,One standard katori cooked grain
+usda:168917,katori,150.0,One standard katori cooked grain
+usda:169044,glass,249.0,USDA measure (cup)
+usda:169046,serving,30.0,Standard 30 g snack serving
+usda:169046,piece,1.2,USDA portion (chips)
+usda:169060,piece,14.0,USDA portion (piece)
+usda:169064,serving,30.0,Standard 30 g snack serving
+usda:169064,piece,115.0,USDA portion (medium)
+usda:169087,piece,2.5,USDA portion (fruit)
+usda:169088,bowl,150.0,One standard fruit bowl
+usda:169088,piece,5.0,Typical single small fruit/berry
+usda:169089,piece,3.2,USDA portion (fruit without refuse)
+usda:169090,bowl,150.0,One standard fruit bowl
+usda:169090,piece,120.0,Typical single medium fruit edible portion
+usda:169091,piece,10.0,Typical single dried fruit piece
+usda:169093,bowl,150.0,One standard fruit bowl
+usda:169093,piece,1640.0,USDA portion (fruit)
+usda:169094,bowl,150.0,One standard fruit bowl
+usda:169094,piece,4.4,USDA portion (large)
+usda:169096,bowl,150.0,One standard fruit bowl
+usda:169096,piece,2.7,USDA portion (olive)
+usda:169099,glass,249.0,USDA measure (cup)
+usda:169105,piece,88.0,"USDA portion (medium (2-1/2"" dia))"
+usda:169106,bowl,150.0,One standard fruit bowl
+usda:169106,piece,120.0,Typical single medium fruit edible portion
+usda:169107,bowl,150.0,One standard fruit bowl
+usda:169107,piece,120.0,Typical single medium fruit edible portion
+usda:169108,piece,18.0,USDA portion (fruit without refuse)
+usda:169109,glass,247.0,USDA measure (cup)
+usda:169116,bowl,150.0,One standard fruit bowl
+usda:169116,piece,15.5,USDA portion (slices)
+usda:169118,piece,178.0,USDA portion (medium)
+usda:169121,piece,18.0,USDA portion (half)
+usda:169122,piece,10.0,Typical single dried fruit piece
+usda:169130,piece,270.0,USDA portion (plantain)
+usda:169131,piece,10.5,USDA portion (slice)
+usda:169578,tbsp,18.0,One tablespoon sweetener/spread
+usda:169585,piece,15.0,Typical single candy/chocolate piece
+usda:169588,piece,1.8,USDA portion (piece)
+usda:169593,tbsp,7.0,One tablespoon dry powder
+usda:169599,tbsp,7.0,One tablespoon dry powder
+usda:169608,bowl,120.0,One standard dessert scoop/bowl
+usda:169614,bowl,120.0,One standard dessert scoop/bowl
+usda:169641,tbsp,18.0,One tablespoon sweetener/spread
+usda:169642,tbsp,18.0,One tablespoon sweetener/spread
+usda:169658,tbsp,18.0,One tablespoon sweetener/spread
+usda:169659,tbsp,18.0,One tablespoon sweetener/spread
+usda:169660,tbsp,18.0,One tablespoon sweetener/spread
+usda:169661,tbsp,18.0,One tablespoon sweetener/spread
+usda:169662,tbsp,18.0,One tablespoon sweetener/spread
+usda:169673,serving,30.0,Standard 30 g snack serving
+usda:169673,piece,15.0,Typical single snack piece/bar
+usda:169674,serving,30.0,Standard 30 g snack serving
+usda:169674,piece,15.0,Typical single snack piece/bar
+usda:169682,serving,30.0,Standard 30 g snack serving
+usda:169682,piece,15.0,Typical single snack piece/bar
+usda:169700,katori,150.0,One standard katori cooked grain
+usda:169711,katori,150.0,One standard katori cooked grain
+usda:169861,serving,30.0,Standard 30 g snack serving
+usda:169861,piece,15.0,Typical single snack piece/bar
+usda:169863,piece,15.0,Typical single snack piece/bar
+usda:169904,piece,50.0,Standard single egg portion
+usda:169907,piece,1.7,USDA portion (fruit)
+usda:169908,piece,16.0,USDA portion (medium)
+usda:169909,piece,846.0,USDA portion (fruit without refuse)
+usda:169911,bowl,150.0,One standard fruit bowl
+usda:169911,piece,125.0,"USDA portion (wedge (1/8 of 5-1/4"" dia melon))"
+usda:169912,bowl,150.0,One standard fruit bowl
+usda:169912,piece,120.0,Typical single medium fruit edible portion
+usda:169913,bowl,150.0,One standard fruit bowl
+usda:169913,piece,1.5,USDA portion (fruit)
+usda:169915,bowl,150.0,One standard fruit bowl
+usda:169915,piece,1.1,USDA portion (fruit)
+usda:169916,piece,121.0,"USDA portion (fruit (2-5/8"" dia))"
+usda:169918,piece,141.0,"USDA portion (fruit (2-5/8"" dia))"
+usda:169919,piece,159.0,USDA portion (fruit without seeds)
+usda:169925,glass,247.0,USDA measure (cup)
+usda:169934,piece,13.0,USDA portion (half)
+usda:169935,piece,10.0,Typical single dried fruit piece
+usda:169941,piece,168.0,"USDA portion (fruit (2-1/2"" dia))"
+usda:169942,piece,34.0,USDA portion (fruit without refuse)
+usda:169946,bowl,150.0,One standard fruit bowl
+usda:169946,piece,120.0,Typical single medium fruit edible portion
+usda:169949,piece,66.0,"USDA portion (fruit (2-1/8"" dia))"
+usda:170249,serving,30.0,Standard 30 g snack serving
+usda:170249,piece,6.0,USDA portion (twists)
+usda:170250,piece,9.0,USDA portion (cake)
+usda:170276,tbsp,18.0,One tablespoon sweetener/spread
+usda:170277,tbsp,18.0,One tablespoon sweetener/spread
+usda:170281,piece,15.0,Typical single candy/chocolate piece
+usda:170285,katori,150.0,One standard katori cooked grain
+usda:170287,katori,150.0,One standard katori cooked grain
+usda:170649,serving,30.0,Standard 30 g snack serving
+usda:170649,piece,15.0,Typical single snack piece/bar
+usda:170656,tbsp,18.0,One tablespoon sweetener/spread
+usda:170658,piece,14.0,USDA portion (pieces)
+usda:170683,katori,150.0,One standard katori cooked grain
+usda:170685,katori,150.0,One standard katori cooked grain
+usda:170845,glass,245.0,Standard glass of fluid milk
+usda:170851,glass,248.0,USDA measure (cup)
+usda:170862,glass,244.0,USDA measure (cup)
+usda:170874,glass,245.0,USDA measure (cup)
+usda:170882,glass,245.0,USDA measure (cup)
+usda:170884,glass,245.0,Standard glass of fluid milk
+usda:170895,piece,50.0,Standard single egg portion
+usda:170905,katori,150.0,One standard katori of yogurt/curd
+usda:170906,katori,150.0,One standard katori of yogurt/curd
+usda:170907,katori,150.0,One standard katori of yogurt/curd
+usda:170908,katori,150.0,One standard katori of yogurt/curd
+usda:171248,glass,248.0,USDA measure (cup)
+usda:171258,glass,254.0,USDA measure (cup)
+usda:171266,glass,244.0,USDA measure (cup)
+usda:171274,glass,245.0,Standard glass of fluid milk
+usda:171277,glass,250.0,USDA measure (cup)
+usda:171278,glass,244.0,USDA measure (cup)
+usda:171287,piece,50.0,USDA portion (large)
+usda:171300,katori,150.0,One standard katori of yogurt/curd
+usda:171687,glass,242.0,USDA measure (cup)
+usda:171689,piece,161.0,"USDA portion (medium (3"" dia))"
+usda:171691,piece,6.4,USDA portion (ring)
+usda:171692,piece,10.0,Typical single dried fruit piece
+usda:171696,bowl,150.0,One standard fruit bowl
+usda:171696,piece,120.0,Typical single medium fruit edible portion
+usda:171697,piece,35.0,USDA portion (apricot)
+usda:171703,bowl,150.0,One standard fruit bowl
+usda:171703,piece,120.0,Typical single medium fruit edible portion
+usda:171704,bowl,150.0,One standard fruit bowl
+usda:171704,piece,120.0,Typical single medium fruit edible portion
+usda:171705,piece,201.0,"USDA portion (avocado, NS as to Florida or California)"
+usda:171706,piece,136.0,"USDA portion (fruit, without skin and seed)"
+usda:171707,piece,304.0,USDA portion (fruit without skin and seeds)
+usda:171708,piece,10.0,Typical single dried fruit piece
+usda:171710,bowl,150.0,One standard fruit bowl
+usda:171710,piece,5.0,Typical single small fruit/berry
+usda:171711,bowl,150.0,One standard fruit bowl
+usda:171711,piece,1.4,USDA portion (berries)
+usda:171713,bowl,150.0,One standard fruit bowl
+usda:171713,piece,5.0,Typical single small fruit/berry
+usda:171714,piece,384.0,"USDA portion (fruit, small)"
+usda:171715,piece,91.0,"USDA portion (medium (3-5/8"" long))"
+usda:171718,bowl,150.0,One standard fruit bowl
+usda:171718,piece,5.0,Typical single small fruit/berry
+usda:171719,piece,8.2,USDA portion (cherry)
+usda:171721,piece,120.0,Typical single medium fruit edible portion
+usda:171722,bowl,150.0,One standard fruit bowl
+usda:171722,piece,5.0,Typical single small fruit/berry
+usda:171723,bowl,150.0,One standard fruit bowl
+usda:171723,piece,10.0,Typical single dried fruit piece
+usda:171724,bowl,150.0,One standard fruit bowl
+usda:171724,piece,10.0,Typical single dried fruit piece
+usda:171727,bowl,150.0,One standard fruit bowl
+usda:171727,piece,5.0,Typical single small fruit/berry
+usda:171838,piece,3.5,USDA portion (crackers)
+usda:171847,piece,35.0,Typical single baked piece
+usda:171849,slice,35.0,Typical single baked piece
+usda:171849,piece,35.0,Typical single baked piece
+usda:171850,slice,35.0,Typical single baked piece
+usda:171850,piece,35.0,Typical single baked piece
+usda:171851,slice,35.0,Typical single baked piece
+usda:171851,piece,35.0,Typical single baked piece
+usda:171852,piece,35.0,Typical single baked piece
+usda:171856,piece,35.0,Typical single baked piece
+usda:171869,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:171871,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:171875,glass,253.0,USDA measure (cup)
+usda:171881,cup,248.0,USDA measure (cup)
+usda:171882,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:171885,cup,269.0,USDA measure (cup)
+usda:171903,glass,253.0,USDA measure (cup (8 fl oz))
+usda:171915,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:171916,glass,250.0,USDA measure (cup (8 fl oz))
+usda:171942,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:171946,cup,240.0,Standard beverage glass/cup (~240 ml)
+usda:172188,piece,50.0,Standard single egg portion
+usda:172189,piece,70.0,USDA portion (egg)
+usda:172190,piece,144.0,USDA portion (egg)
+usda:172191,piece,9.0,USDA portion (egg)
+usda:172202,piece,50.0,Standard single egg portion
+usda:172203,piece,50.0,Standard single egg portion
+usda:172204,piece,50.0,Standard single egg portion
+usda:172424,katori,150.0,One standard katori cooked pulses
+usda:172440,katori,150.0,One standard katori cooked pulses
+usda:172441,katori,150.0,One standard katori cooked pulses
+usda:172446,glass,243.0,USDA measure (cup)
+usda:172664,piece,35.0,Typical single baked piece
+usda:172665,piece,35.0,Typical single baked piece
+usda:172673,slice,40.0,"USDA portion (slice (5"" x 3"" x 1/2""))"
+usda:172673,piece,40.0,"USDA portion (slice (5"" x 3"" x 1/2""))"
+usda:172674,slice,37.0,"USDA portion (slice (5"" x 3"" x 1/2""))"
+usda:172674,piece,37.0,"USDA portion (slice (5"" x 3"" x 1/2""))"
+usda:172678,slice,27.0,USDA portion (slice)
+usda:172678,piece,27.0,USDA portion (slice)
+usda:172679,slice,25.0,USDA portion (slice)
+usda:172679,piece,25.0,USDA portion (slice)
+usda:172680,slice,32.0,"USDA portion (slice, large)"
+usda:172680,piece,32.0,"USDA portion (slice, large)"
+usda:172681,slice,29.0,"USDA portion (slice, large)"
+usda:172681,piece,29.0,"USDA portion (slice, large)"
+usda:172684,slice,32.0,"USDA portion (slice, regular)"
+usda:172684,piece,32.0,"USDA portion (slice, regular)"
+usda:172685,slice,24.0,"USDA portion (slice, regular)"
+usda:172685,piece,24.0,"USDA portion (slice, regular)"
+usda:172686,slice,29.0,USDA portion (slice)
+usda:172686,piece,29.0,USDA portion (slice)
+usda:172687,slice,24.0,USDA portion (slice)
+usda:172687,piece,24.0,USDA portion (slice)
+usda:172706,piece,35.0,Typical single baked piece
+usda:172711,piece,35.0,Typical single baked piece
+usda:172713,piece,56.0,"USDA portion (square, large (2-3/4"" sq x 7/8""))"
+usda:172714,piece,6.0,USDA portion (wafer)
+usda:172721,piece,43.0,USDA portion (Figaroo (2 square halves))
+usda:172722,piece,8.0,USDA portion (cookie)
+usda:172724,piece,15.0,USDA portion (medium)
+usda:172739,piece,25.0,"USDA portion (wafer, Rye Krisp (triple cracker))"
+usda:172740,piece,28.0,USDA portion (matzo)
+usda:172744,piece,25.0,"USDA portion (cracker, triple)"
+usda:172749,piece,4.7,"USDA portion (crackers, Triscuits, regular size)"
+usda:172750,piece,35.0,Typical single baked piece
+usda:172751,piece,35.0,Typical single baked piece
+usda:172752,piece,35.0,Typical single baked piece
+usda:172753,piece,53.0,USDA portion (Toaster Strudel)
+usda:172754,piece,71.0,USDA portion (pastry)
+usda:172756,piece,41.0,"USDA portion (cruller (3"" dia))"
+usda:172761,piece,57.0,USDA portion (muffin)
+usda:172762,piece,66.0,USDA portion (muffin)
+usda:172767,piece,33.0,"USDA portion (muffin, toaster)"
+usda:172777,piece,144.0,"USDA portion (piece (1/8 of 9"" dia))"
+usda:172778,piece,117.0,"USDA portion (piece (1/6 of 8"" pie))"
+usda:172780,piece,117.0,"USDA portion (piece (1/6 of 8"" pie))"
+usda:172783,piece,105.0,"USDA portion (piece (1/6 of 8"" pie))"
+usda:172784,piece,128.0,"USDA portion (pie (5"" x 3-3/4""))"
+usda:172787,piece,133.0,USDA portion (slice)
+usda:172789,piece,126.0,"USDA portion (piece (1/8 of 9"" dia))"
+usda:172791,piece,19.0,USDA portion (sheet dough)
+usda:172794,piece,94.0,"USDA portion (roll medium submarine, hoagie)"
+usda:172795,piece,38.0,USDA portion (roll)
+usda:172800,piece,13.3,"USDA portion (medium (approx 5"" dia))"
+usda:173006,piece,22.0,USDA portion (bar)
+usda:173021,piece,50.0,"USDA portion (medium (2-1/4"" dia))"
+usda:173030,piece,5.0,Typical single small fruit/berry
+usda:173032,bowl,150.0,One standard fruit bowl
+usda:173032,piece,10.0,Typical single dried fruit piece
+usda:173039,glass,247.0,USDA measure (cup)
+usda:173045,piece,6.0,USDA portion (fruit without refuse)
+usda:173140,serving,30.0,Standard 30 g snack serving
+usda:173140,piece,15.0,Typical single snack piece/bar
+usda:173142,serving,30.0,Standard 30 g snack serving
+usda:173142,piece,15.0,Typical single snack piece/bar
+usda:173146,piece,15.0,Typical single snack piece/bar
+usda:173147,serving,30.0,Standard 30 g snack serving
+usda:173147,piece,15.0,Typical single snack piece/bar
+usda:173150,serving,30.0,Standard 30 g snack serving
+usda:173150,piece,4.7,USDA portion (piece chips)
+usda:173152,serving,30.0,Standard 30 g snack serving
+usda:173152,piece,1.7,USDA portion (chips)
+usda:173155,serving,30.0,Standard 30 g snack serving
+usda:173155,piece,9.0,USDA portion (cake)
+usda:173156,serving,30.0,Standard 30 g snack serving
+usda:173156,piece,15.0,Typical single snack piece/bar
+usda:173157,serving,30.0,Standard 30 g snack serving
+usda:173157,piece,15.0,Typical single snack piece/bar
+usda:173160,serving,30.0,Standard 30 g snack serving
+usda:173160,piece,15.0,Typical single snack piece/bar
+usda:173161,serving,30.0,Standard 30 g snack serving
+usda:173161,piece,15.0,Typical single snack piece/bar
+usda:173175,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:173181,tbsp,10.0,One tablespoon drink powder/concentrate
+usda:173199,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:173205,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:173213,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:173223,glass,250.0,USDA measure (cup (8 fl oz))
+usda:173225,glass,250.0,USDA measure (cup (8 fl oz))
+usda:173231,cup,238.0,USDA measure (serving 8 fl oz)
+usda:173232,cup,237.0,USDA measure (cup (8 fl oz))
+usda:173421,piece,50.0,Standard single egg portion
+usda:173428,piece,50.0,Standard single egg portion
+usda:173666,tbsp,10.0,One tablespoon drink powder/concentrate
+usda:173728,katori,150.0,One standard katori cooked pulses
+usda:173731,katori,150.0,One standard katori cooked pulses
+usda:173739,katori,150.0,One standard katori cooked pulses
+usda:173746,katori,150.0,One standard katori cooked pulses
+usda:173928,piece,120.0,Typical single medium fruit edible portion
+usda:173930,bowl,150.0,One standard fruit bowl
+usda:173930,piece,120.0,Typical single medium fruit edible portion
+usda:173932,bowl,150.0,One standard fruit bowl
+usda:173932,piece,120.0,Typical single medium fruit edible portion
+usda:173941,piece,3.5,USDA portion (half)
+usda:173946,bowl,150.0,One standard fruit bowl
+usda:173946,piece,5.0,Typical single small fruit/berry
+usda:173947,glass,250.0,USDA measure (cup)
+usda:173949,bowl,150.0,One standard fruit bowl
+usda:173949,piece,5.0,Typical single small fruit/berry
+usda:173950,bowl,150.0,One standard fruit bowl
+usda:173950,piece,5.0,Typical single small fruit/berry
+usda:173951,bowl,150.0,One standard fruit bowl
+usda:173951,piece,5.0,Typical single small fruit/berry
+usda:173953,piece,235.0,USDA portion (fruit without skin and seeds)
+usda:173954,piece,5.0,Typical single small fruit/berry
+usda:173961,bowl,150.0,One standard fruit bowl
+usda:173961,piece,5.0,Typical single small fruit/berry
+usda:173964,bowl,150.0,One standard fruit bowl
+usda:173964,piece,10.0,Typical single dried fruit piece
+usda:174078,piece,98.0,USDA portion (piece)
+usda:174084,piece,35.0,Typical single baked piece
+usda:174088,piece,9.7,USDA portion (cookie)
+usda:174091,slice,35.0,Typical single baked piece
+usda:174091,piece,35.0,Typical single baked piece
+usda:174092,piece,35.0,Typical single baked piece
+usda:174093,piece,35.0,Typical single baked piece
+usda:174096,piece,62.0,USDA portion (cookie)
+usda:174107,piece,39.0,USDA portion (slice)
+usda:174108,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:174111,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:174117,glass,300.0,USDA measure (cup)
+usda:174140,glass,245.0,USDA measure (cup (8 fl oz))
+usda:174144,cup,240.0,Standard beverage glass/cup (~240 ml)
+usda:174157,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:174158,glass,237.0,USDA measure (cup)
+usda:174253,katori,150.0,One standard katori cooked pulses
+usda:174282,katori,150.0,One standard katori cooked pulses
+usda:174293,glass,243.0,USDA measure (cup)
+usda:174295,glass,243.0,USDA measure (cup)
+usda:174650,piece,25.0,USDA portion (bar)
+usda:174666,piece,10.0,Typical single dried fruit piece
+usda:174673,bowl,150.0,One standard fruit bowl
+usda:174673,piece,246.0,"USDA portion (fruit (3-3/4"" dia))"
+usda:174676,bowl,150.0,One standard fruit bowl
+usda:174676,piece,236.0,"USDA portion (fruit (3-3/4"" dia))"
+usda:174679,glass,250.0,USDA measure (cup)
+usda:174682,bowl,150.0,One standard fruit bowl
+usda:174682,piece,2.4,USDA portion (grape)
+usda:174686,piece,120.0,Typical single medium fruit edible portion
+usda:174687,piece,120.0,Typical single medium fruit edible portion
+usda:174783,serving,30.0,Standard 30 g snack serving
+usda:174783,piece,15.0,Typical single snack piece/bar
+usda:174790,serving,30.0,Standard 30 g snack serving
+usda:174790,piece,115.0,USDA portion (medium)
+usda:174796,serving,30.0,Standard 30 g snack serving
+usda:174796,piece,15.0,Typical single snack piece/bar
+usda:174803,piece,38.0,USDA portion (bar)
+usda:174804,serving,30.0,Standard 30 g snack serving
+usda:174804,piece,1.7,USDA portion (pieces average)
+usda:174805,serving,30.0,Standard 30 g snack serving
+usda:174805,piece,1.2,USDA portion (pieces)
+usda:174806,serving,30.0,Standard 30 g snack serving
+usda:174806,piece,15.0,Typical single snack piece/bar
+usda:174820,glass,240.0,USDA measure (cup)
+usda:174842,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:174846,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:174851,glass,240.0,Standard beverage glass/cup (~240 ml)
+usda:174863,glass,237.0,USDA measure (cup)
+usda:174868,glass,248.0,USDA measure (cup (8 fl oz))
+usda:174901,piece,35.0,Typical single baked piece
+usda:174913,slice,29.0,USDA portion (slice)
+usda:174913,piece,29.0,USDA portion (slice)
+usda:174915,piece,60.0,"USDA portion (pita, large (6-1/2"" dia))"
+usda:174916,piece,64.0,"USDA portion (pita, large (6-1/2"" dia))"
+usda:174917,slice,19.0,USDA portion (slice)
+usda:174917,piece,19.0,USDA portion (slice)
+usda:174918,slice,26.0,"USDA portion (slice, regular)"
+usda:174918,piece,26.0,"USDA portion (slice, regular)"
+usda:174928,piece,35.0,Typical single baked piece
+usda:174929,piece,10.0,"USDA portion (stick (7-5/8"" x 5/8""))"
+usda:174939,piece,43.0,USDA portion (piece)
+usda:174943,piece,42.0,USDA portion (cake)
+usda:174956,piece,7.0,USDA portion (cookie)
+usda:174965,piece,14.0,USDA portion (cookie)
+usda:174966,piece,15.0,USDA portion (cookie)
+usda:174973,piece,4.0,USDA portion (medium)
+usda:174975,piece,1.0,"USDA portion (cracker (1"" square))"
+usda:174977,piece,5.0,"USDA portion (piece (3-3/4"" x 1-3/4"" x 1/8""))"
+usda:174980,piece,11.0,USDA portion (cracker)
+usda:174982,piece,4.0,"USDA portion (cracker, rectangular)"
+usda:174985,piece,35.0,Typical single baked piece
+usda:174986,piece,48.0,"USDA portion (eclair (5"" x 2"" x 1-3/4""))"
+usda:174987,piece,57.0,"USDA portion (croissant, medium)"
+usda:174988,piece,57.0,"USDA portion (croissant, medium)"
+usda:174989,piece,57.0,"USDA portion (croissant, medium)"
+usda:174999,piece,22.0,USDA portion (hush puppy)
+usda:175000,piece,29.0,USDA portion (large waffle cone)
+usda:175002,piece,113.0,USDA portion (medium)
+usda:175016,piece,48.0,"USDA portion (piece (1/8 of 7"" pie))"
+usda:175019,piece,165.0,"USDA portion (piece (1/8 of 9"" dia))"
+usda:175020,piece,117.0,"USDA portion (piece (1/6 of 8"" pie))"
+usda:175021,piece,133.0,USDA portion (slice)
+usda:175027,piece,35.0,"USDA portion (roll (2-1/2"" dia))"
+usda:175029,piece,36.0,USDA portion (medium)
+usda:175030,piece,35.0,Typical single baked piece
+usda:175031,piece,57.0,"USDA portion (roll (3-1/2"" dia))"
+usda:175032,piece,71.0,USDA portion (piece)
+usda:1750339,piece,120.0,Typical single medium fruit edible portion
+usda:1750340,piece,120.0,Typical single medium fruit edible portion
+usda:1750341,piece,120.0,Typical single medium fruit edible portion
+usda:1750342,piece,120.0,Typical single medium fruit edible portion
+usda:1750343,piece,120.0,Typical single medium fruit edible portion
+usda:175059,piece,2.0,USDA portion (cracker)
+usda:175089,tbsp,10.0,One tablespoon drink powder/concentrate
+usda:175103,glass,237.0,USDA measure (bottle 8 fl oz)
+usda:175187,katori,150.0,One standard katori cooked pulses
+usda:175198,katori,150.0,One standard katori cooked pulses
+usda:175200,katori,150.0,One standard katori cooked pulses
+usda:175203,katori,150.0,One standard katori cooked pulses
+usda:2257044,glass,245.0,Standard glass of fluid milk
+usda:2346399,piece,5.0,Typical single small fruit/berry
+usda:2346412,bowl,150.0,One standard fruit bowl
+usda:2346412,piece,5.0,Typical single small fruit/berry
+usda:2346414,piece,120.0,Typical single medium fruit edible portion
+usda:2710815,piece,120.0,Typical single medium fruit edible portion
+usda:2710817,piece,120.0,Typical single medium fruit edible portion
+usda:2710818,piece,120.0,Typical single medium fruit edible portion
+usda:2710824,piece,120.0,Typical single medium fruit edible portion
+usda:2710831,piece,120.0,Typical single medium fruit edible portion
+usda:2710832,piece,120.0,Typical single medium fruit edible portion
+usda:2710834,piece,120.0,Typical single medium fruit edible portion
+usda:2710836,piece,120.0,Typical single medium fruit edible portion
+usda:2710837,piece,120.0,Typical single medium fruit edible portion
+usda:2710843,piece,120.0,Typical single medium fruit edible portion
+usda:2747676,bowl,150.0,One standard fruit bowl
+usda:2747676,piece,120.0,Typical single medium fruit edible portion
+usda:2758996,piece,35.0,Typical single baked piece
+usda:2758997,piece,35.0,Typical single baked piece
+usda:325430,piece,161.0,"USDA portion (medium (2-2/3"" dia))"
+usda:327046,piece,120.0,Typical single medium fruit edible portion
+usda:327357,piece,143.0,USDA portion (slices)
+usda:332791,piece,3.2,USDA portion (olive)
+usda:333008,piece,27.0,USDA portion (cookie)
+usda:746771,piece,140.0,"USDA portion (2-7/8"" dia)"
+usda:746773,piece,178.0,USDA portion (medium)

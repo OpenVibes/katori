@@ -1,0 +1,6 @@
+dish_id,food_id,grams
+dish:roti,usda:901,100
+dish:dal-tadka,usda:902,100
+dish:chana,usda:903,100
+dish:thin-dal,usda:5,200
+dish:thin-dal,usda:6,20

@@ -1,0 +1,5 @@
+id,name,aliases,group,diet,cooked_weight_g,basis
+dish:roti,Roti,chapati|phulka,bread,vegan,100,Test
+dish:dal-tadka,Dal tadka,dal|tadka dal,dal,veg,100,Test
+dish:chana,Chana,chole|chana masala,pulses,vegan,100,Test
+dish:thin-dal,Thin dal,,dal,veg,1000,Two ingredients

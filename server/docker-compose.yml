@@ -1,0 +1,20 @@
+# Katori server. Settings go in server/.env (copy .env.example); the file is optional.
+name: katori
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: server/Dockerfile
+    image: katori-api
+    restart: unless-stopped
+    # Host networking lets Katori reach Ollama on 127.0.0.1:11434.
+    # It listens on KATORI_BIND:KATORI_PORT (0.0.0.0:8670 by default) over plain HTTP. Keep it on a private
+    # network such as Tailscale or WireGuard, and firewall port 8670 from the internet and the LAN.
+    network_mode: host
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - data:/data            # the database and the photos
+volumes:
+  data:

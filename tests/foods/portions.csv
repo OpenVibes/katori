@@ -1,0 +1,14 @@
+id,unit,grams,basis
+dish:roti,piece,45,Test
+dish:dal-tadka,katori,150,Test
+dish:chana,katori,200,Test
+usda:1,serving,100,Test
+usda:2,piece,50,Test
+usda:3,glass,250,Test
+usda:4,piece,100,Test
+*,katori,150,Test
+*,bowl,250,Test
+*,glass,250,Test
+*,cup,200,Test
+*,tbsp,15,Test
+*,tsp,5,Test

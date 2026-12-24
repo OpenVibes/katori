@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katori — Snap the plate, see what's left.</title>
+<meta name="description" content="Take a photo of your food; the day shows what you ate and what is left to eat.">
+<meta name="theme-color" content="#131718" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#EEF1F0" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="/">
+        <img src="/icon.svg" alt="" width="28" height="28">
+        <span>Katori</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary">
+        <a class="nav-link" href="/api/docs">API</a>
+        <a class="btn primary" href="/app/">Open Katori</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">Self-hosted food diary</p>
+        <h1>Snap the plate, see what's left.</h1>
+        <p class="lead">Take a photo of your food; the day shows what you ate and what is left to eat. Every nutrient comes from food tables on your server, never from a model's guess.</p>
+        <div class="actions">
+          <a class="btn primary lg" href="/app/">Open Katori</a>
+          <a class="btn ghost lg" href="/api/docs">API docs</a>
+        </div>
+      </div>
+
+      <aside class="preview" aria-label="Sample day summary">
+        <div class="preview-head">
+          <span class="preview-day">Today</span>
+          <span class="tag-est">1 estimate</span>
+        </div>
+        <div class="preview-hero">
+          <div class="preview-num">66 g protein left</div>
+          <div class="preview-sub">2121 kcal left</div>
+        </div>
+        <div class="preview-rings">
+          <div class="ring-cell">
+            <svg viewBox="0 0 88 88" width="68" height="68" aria-hidden="true">
+              <circle cx="44" cy="44" r="36" fill="none" stroke="var(--line)" stroke-width="8"/>
+              <circle cx="44" cy="44" r="36" fill="none" stroke="var(--text)" stroke-width="8" stroke-linecap="round"
+                stroke-dasharray="226.2" stroke-dashoffset="186" transform="rotate(-90 44 44)"/>
+            </svg>
+            <span class="ring-lbl">Calories</span>
+            <span class="ring-val">435 / 2556</span>
+          </div>
+          <div class="ring-cell">
+            <svg viewBox="0 0 88 88" width="68" height="68" aria-hidden="true">
+              <circle cx="44" cy="44" r="36" fill="none" stroke="var(--line)" stroke-width="8"/>
+              <circle cx="44" cy="44" r="36" fill="none" stroke="var(--beet)" stroke-width="8" stroke-linecap="round"
+                stroke-dasharray="226.2" stroke-dashoffset="178" transform="rotate(-90 44 44)"/>
+            </svg>
+            <span class="ring-lbl">Protein</span>
+            <span class="ring-val">18 / 84 g</span>
+          </div>
+          <div class="ring-cell">
+            <svg viewBox="0 0 88 88" width="68" height="68" aria-hidden="true">
+              <circle cx="44" cy="44" r="36" fill="none" stroke="var(--line)" stroke-width="8"/>
+              <circle cx="44" cy="44" r="36" fill="none" stroke="var(--text)" stroke-width="8" stroke-linecap="round"
+                stroke-dasharray="226.2" stroke-dashoffset="175" transform="rotate(-90 44 44)"/>
+            </svg>
+            <span class="ring-lbl">Carbs</span>
+            <span class="ring-val">75 / 333 g</span>
+          </div>
+          <div class="ring-cell">
+            <svg viewBox="0 0 88 88" width="68" height="68" aria-hidden="true">
+              <circle cx="44" cy="44" r="36" fill="none" stroke="var(--line)" stroke-width="8"/>
+              <circle cx="44" cy="44" r="36" fill="none" stroke="var(--text)" stroke-width="8" stroke-linecap="round"
+                stroke-dasharray="226.2" stroke-dashoffset="208" transform="rotate(-90 44 44)"/>
+            </svg>
+            <span class="ring-lbl">Fat</span>
+            <span class="ring-val">8.1 / 99 g</span>
+          </div>
+        </div>
+        <div class="preview-meal">
+          <div class="preview-meal-top">
+            <span>Lunch · 13:05</span>
+            <span class="preview-meal-cal">435 kcal · 18 g protein</span>
+          </div>
+          <div class="preview-meal-items">2 roti, 1 katori dal tadka</div>
+          <div class="preview-meal-note">Iron: at least 2.7 mg · 1 food unknown</div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="promises" aria-label="How Katori works">
+      <div class="card">
+        <h2>Table numbers only</h2>
+        <p>Models name the foods and amounts on the plate. Katori computes all 12 nutrients from local food tables, recipes and your own labels.</p>
+      </div>
+      <div class="card">
+        <h2>Unknown is never zero</h2>
+        <p>When a food is missing a micronutrient, Katori marks the total as "at least" and leaves the gap honest rather than guessing.</p>
+      </div>
+      <div class="card">
+        <h2>Learns your kitchen</h2>
+        <p>Fix a weight once and Katori remembers your portion next time. Fix a miscount in two taps and the day's numbers move at once.</p>
+      </div>
+      <div class="card">
+        <h2>Photos stay yours</h2>
+        <p>Use an agent over MCP, fall back to a local vision model, or switch to Only my server so no photo leaves this box.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span>Katori · Runs on your own server</span>
+      <div class="foot-links">
+        <a href="/app/">Web app</a>
+        <a href="/api/docs">API docs</a>
+        <a href="/api/v1/health">Health</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
