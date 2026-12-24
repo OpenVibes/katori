@@ -730,7 +730,7 @@ usda:169742,"Rice noodles, dry",rice vermicelli|sevai dry,grains,dry,veg,364,5.9
 usda:2710825,"Rice, black, raw",,grains,raw,veg,361,7.57,77.2,3.44,4.18,,0,1.12,14.4,,,10.5,usda_foundation_2026-10
 usda:168875,"Rice, brown, medium-grain, cooked",,grains,cooked,veg,112,2.32,23.51,0.83,1.8,,1,0.53,10,0,0,72.96,usda_sr_legacy_2018-04
 usda:169706,"Rice, brown, medium-grain, raw",,grains,raw,veg,362,7.5,76.17,2.68,3.4,,4,1.8,33,0,0,12.37,usda_sr_legacy_2018-04
-usda:169757,"Rice, cooked","plain rice|steamed rice|boiled rice|white rice|chawal|bhaat|rice|rice, white, cooked",grains,cooked,veg,130,2.69,28.17,0.28,0.4,0.05,1,0.2,10,0,0,68.44,usda_sr_legacy_2018-04
+usda:169757,"Rice, cooked","plain rice|steamed rice|boiled rice|white rice|chawal|bhaat|rice|rice, white, cooked|cooked white rice|cooked rice|white rice, cooked",grains,cooked,veg,130,2.69,28.17,0.28,0.4,0.05,1,0.2,10,0,0,68.44,usda_sr_legacy_2018-04
 usda:168877,"Rice, raw","raw white rice|kacha chawal|basmati rice raw|raw rice|rice, white, long-grain, raw",grains,raw,veg,365,7.13,79.95,0.66,1.3,0.12,5,4.31,28,0,0,11.62,usda_sr_legacy_2018-04
 usda:169711,"Rice, white, glutinous, cooked",,grains,cooked,veg,97,2.02,21.09,0.19,1,0.05,5,0.14,2,0,0,76.63,usda_sr_legacy_2018-04
 usda:168883,"Rice, white, glutinous, uncooked",,grains,dry,veg,370,6.81,81.68,0.55,2.8,,7,1.6,11,0,0,10.46,usda_sr_legacy_2018-04
