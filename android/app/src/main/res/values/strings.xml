@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Katori</string>
+    <string name="widget_name">What\'s left</string>
+    <string name="widget_about">Protein and calories left today, and the camera</string>
+    <string name="tile_name">Snap the plate</string>
+    <string name="shortcut_camera">Take a photo</string>
+    <string name="shortcut_type">Type a meal</string>
+    <string name="shortcut_scan">Scan a packet</string>
+</resources>

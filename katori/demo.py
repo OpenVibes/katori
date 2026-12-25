@@ -135,12 +135,12 @@ class Filler:
         self.shot("breakfast", "poha-chai", "", self.foods([("poha", 1, "plate"), ("chai", 1, "cup")]), confirm=True)
         self.at(on, "11:00")
         core.journal.add_water(self.me(), {"ml": 250})
+        self.at(on, "11:20")
+        self.shot("snack", "seaweed", "", [], confirm=False)     # a photo without food, under the lunch
         self.at(on, "13:05")
         lunch = self.foods([("roti", 2, "piece"), ("sambar", 1, "katori")]) + [
             {"name": "mixed vegetable sabzi", "count": 1, "unit": "katori", "confidence": "low"}] + self.foods([("dahi", 1, "katori")])
         self.shot("lunch", "thali", "left the rice", lunch, confirm=False, note="Couldn't tell the two curries on the left apart")
-        self.at(on, "13:40")
-        self.shot("snack", "seaweed", "", [], confirm=False)
         self.at(on, "14:00")
         foods = [f for f in (core.foods.find("palak paneer"),) if f]
         core.journal.suggest(self.claude(), "No green vegetables yet today.", [{"food": f["id"], "grams": 120.0} for f in foods], None)

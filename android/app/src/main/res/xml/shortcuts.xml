@@ -1,0 +1,17 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="camera" android:enabled="true" android:icon="@drawable/ic_short_camera" android:shortcutShortLabel="@string/shortcut_camera">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.openvibes.katori" android:targetClass="com.openvibes.katori.MainActivity" android:data="katori:open/camera">
+            <extra android:name="open" android:value="camera" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="type" android:enabled="true" android:icon="@drawable/ic_short_type" android:shortcutShortLabel="@string/shortcut_type">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.openvibes.katori" android:targetClass="com.openvibes.katori.MainActivity" android:data="katori:open/type">
+            <extra android:name="open" android:value="type" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="scan" android:enabled="true" android:icon="@drawable/ic_short_scan" android:shortcutShortLabel="@string/shortcut_scan">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.openvibes.katori" android:targetClass="com.openvibes.katori.MainActivity" android:data="katori:open/scan">
+            <extra android:name="open" android:value="scan" />
+        </intent>
+    </shortcut>
+</shortcuts>
