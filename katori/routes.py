@@ -172,11 +172,12 @@ async def stream(request: Request, _: Reader, core: C) -> StreamingResponse:
             while True:
                 try:
                     e = await asyncio.wait_for(q.get(), BEAT_S)
-                    yield f"data: {json.dumps(e)}\n\n"
+                    text = f"data: {json.dumps(e)}\n\n"
                 except asyncio.TimeoutError:
-                    yield ": still here\n\n"
-                if not await run_in_threadpool(auth.check, token):
+                    text = ": still here\n\n"
+                if not await run_in_threadpool(auth.valid, token):      # signed out, or the key is deleted
                     return
+                yield text
         finally:
             core.bus.unsubscribe(q)
 

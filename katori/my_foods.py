@@ -13,6 +13,7 @@ from .who import Who
 if TYPE_CHECKING:
     from .core import Core
 
+MOST = {"kcal": 900, "protein_g": 100, "carbs_g": 100, "fat_g": 100, "fibre_g": 100, "sugar_g": 100, "water_g": 100}      # per 100 g
 LABEL_ONLY = "Nutrient numbers can only be typed by you, signed in."
 
 
@@ -31,7 +32,7 @@ class MyFoods:
             per100 = {n: d["per100"].get(n) for n in NUTRIENTS}
             if per100["kcal"] is None:
                 raise Invalid("Calories per 100 g are needed.")
-            if per100["kcal"] > 900 or any((per100[n] or 0) > 100 for n in ("protein_g", "carbs_g", "fat_g", "fibre_g", "sugar_g", "water_g")):
+            if any((per100[n] or 0) > most for n, most in MOST.items()):
                 raise Invalid("Per 100 g there can be at most 900 kcal, and 100 g of protein, carbs or fat.")
             out |= {"per100": jdump(per100), "partial": jdump([n for n in NUTRIENTS if per100[n] is None]), "based_on": None,
                     "strength": None, "basis": "Typed from a label"}
@@ -44,7 +45,11 @@ class MyFoods:
             if old and base == old["id"]:
                 raise Invalid("A food can't be based on itself.")
             f = self.core.foods.get(base)
-            out |= {"per100": jdump(version(f["per100"], strength)), "partial": jdump(f["partial"]), "based_on": base,
+            per100 = version(f["per100"], strength)
+            # Some fats in the tables have 902 kcal; a version may have as much as the food itself.
+            if any((per100[n] or 0) > max(most, f["per100"].get(n) or 0) for n, most in MOST.items()):
+                raise Invalid("That is richer than food can be: per 100 g at most 900 kcal, and 100 g of protein, carbs or fat.")
+            out |= {"per100": jdump(per100), "partial": jdump(f["partial"]), "based_on": base,
                     "strength": strength, "diet": f["diet"], "grp": f["grp"], "basis": f"{f['name']} × {strength:g}"}
         for key, column in (("name", "name"), ("diet", "diet"), ("group", "grp")):
             if d.get(key):

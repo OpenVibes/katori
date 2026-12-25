@@ -16,15 +16,18 @@ if TYPE_CHECKING:
 # What is made from raw foods: these words rule a raw one out.
 MADE = ("chutney pickle achar sauce jam juice shake halwa kheer cake sabzi sabji curry fry fried masala bhaji gravy soup cooked boiled "
         "steamed roast roasted stew bhurji kofta pakora dal grilled baked korma")
+# A bowl of these weighs far less than a bowl of dal, so the general sizes don't fit.
+LIGHT_GROUPS, BIG_UNITS = ("snack", "nuts", "spices"), ("cup", "bowl", "katori", "glass", "plate")
 TIER = {"mine": 0, "dish": 1, "table": 2, "packet": 3}
 Food = dict[str, Any]
 
 
 def words_of(text: str) -> list[str]:
     """Lower-case words without accents and plural endings, the same way for both sides of a comparison."""
-    plain = "".join(c for c in unicodedata.normalize("NFKD", text.lower()) if not unicodedata.combining(c))
+    plain = "".join(c if c.isalnum() or unicodedata.category(c)[0] == "M" else " " for c in unicodedata.normalize("NFKD", text.lower())
+                    if not "\u0300" <= c <= "\u036f" and unicodedata.category(c) != "Cf")
     out = []
-    for w in re.findall(r"[a-z0-9]+|[^\W_a-z0-9]+", plain):
+    for w in re.findall(r"[a-z0-9]+|[^\sa-z0-9]+", plain):         # the vowel signs of Hindi and its neighbours stay
         if len(w) > 2:
             w = w[:-1] if w.endswith("s") and not w.endswith("ss") else w
             w = w[:-1] if w.endswith("e") else w
@@ -165,8 +168,14 @@ class Foods:
         table = self.db.val("SELECT grams FROM food_portions WHERE food_id=? AND unit=?", (fid, unit))
         if table is not None:
             return table, "table"
-        general = None if unit == "serving" else self.db.val("SELECT grams FROM food_portions WHERE food_id='*' AND unit=?", (unit,))
+        if unit == "serving" or (unit in BIG_UNITS and self._light(fid)):
+            return None
+        general = self.db.val("SELECT grams FROM food_portions WHERE food_id='*' AND unit=?", (unit,))
         return None if general is None else (general, "general")
+
+    def _light(self, fid: str) -> bool:
+        f = self.db.one("SELECT f.name, f.grp, COALESCE(b.state, f.state) state FROM foods f LEFT JOIN foods b ON b.id=f.based_on WHERE f.id=?", (fid,))
+        return f is not None and (f["state"] in ("dry", "dried") or ", dry" in f["name"] or f["grp"].startswith(LIGHT_GROUPS))
 
     def weigh(self, food: Food | None, name: str, count: float, unit: str) -> tuple[float, str]:
         """Grams of one unit; a plain sentence when nobody knows."""

@@ -5,6 +5,18 @@ from __future__ import annotations
 import argparse
 import secrets
 import sys
+import tempfile
+from pathlib import Path
+
+
+def unusable(folder: Path) -> str | None:
+    """Why Katori can't keep its data there, or None."""
+    try:
+        folder.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryFile(dir=folder):
+            return None
+    except OSError as e:
+        return e.strerror or type(e).__name__
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -24,12 +36,17 @@ def main(argv: list[str] | None = None) -> int:
 
     from .config import Settings
 
+    if a.cmd != "demo":
+        st = Settings.from_env()
+        why = unusable(st.data)
+        if why:
+            print(f"Katori can't write to its data folder {st.data} ({why}). Set KATORI_DATA to a folder you own.", file=sys.stderr)
+            return 1
     if a.cmd == "serve":
         import uvicorn
 
         from .app import create_app
 
-        st = Settings.from_env()
         uvicorn.run(create_app(st), host=a.host or st.bind, port=a.port or st.port, proxy_headers=False, access_log=False,
                     timeout_keep_alive=60)
         return 0
@@ -42,8 +59,6 @@ def main(argv: list[str] | None = None) -> int:
     from .core import Core
     from .db import DB
 
-    st = Settings.from_env()
-    st.data.mkdir(parents=True, exist_ok=True)
     core = Core(st, DB(st.data / "katori.sqlite"))
     auth = Auth(core.db, st.session_days, core.clock.iso, core.new_links)
     user = core.db.one("SELECT * FROM users ORDER BY id LIMIT 1")

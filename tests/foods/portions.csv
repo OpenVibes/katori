@@ -12,3 +12,6 @@ usda:4,piece,100,Test
 *,cup,200,Test
 *,tbsp,15,Test
 *,tsp,5,Test
+usda:9,piece,46,Test
+usda:10,glass,250,Test
+usda:12,cup,14,Test

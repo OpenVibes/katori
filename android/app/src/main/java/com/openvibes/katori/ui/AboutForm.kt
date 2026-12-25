@@ -115,6 +115,7 @@ fun AboutPage(model: Model, b: Bundle) {
                     val kcal = got?.targets?.firstOrNull { it.nutrient == "kcal" }
                     val protein = got?.targets?.firstOrNull { it.nutrient == "protein_g" }
                     if (kcal != null && protein != null) Text("${Words.amount("kcal", kcal.value)} · ${Words.amount("protein_g", protein.value)} protein a day", style = Type.heading)
+                    else if (protein != null) Text("${Words.amount("protein_g", protein.value)} protein a day", style = Type.heading)
                     else Text("Fill in all of it and your day shows up here.", style = Type.body, color = Skin.quiet)
                     got?.warnings?.forEach { Text(it, style = Type.body, color = Skin.warn) }
                     if (!got?.formula.isNullOrEmpty()) Btn("How this is worked out", { how = !how }, look = Look.Quiet, edge = 0.dp)

@@ -138,9 +138,10 @@ class Log:
                     self.db.x("UPDATE activity SET undone_by=NULL WHERE id=?", (m["undoes"],))
             return self.out(self.db.one("SELECT * FROM activity WHERE id=?", (top,)))  # type: ignore[arg-type]
 
-    def forget(self, obj: str) -> None:
-        """After "delete forever": the changes stay listed, their contents go."""
-        self.db.x("UPDATE activity SET before=NULL, after=NULL WHERE object=?", (obj,))
+    def forget(self, obj: str, title: str) -> None:
+        """The object is gone for good: its changes stay listed under a plain title, their contents and the person's words go."""
+        self.db.x("UPDATE activity SET before=NULL, after=NULL, title=?, summary='Deleted for good' WHERE object=?", (title, obj))
+        self.db.x("DELETE FROM notify_outbox WHERE json_extract(payload, '$.object')=?", (obj,))         # alerts not sent yet
 
     def purge(self, now: float) -> None:
         self.db.x("UPDATE activity SET before=NULL, after=NULL WHERE at<? AND before IS NOT NULL", (now - KEEP,))

@@ -18,7 +18,7 @@ One person per server: the first account closes sign-up. A second person runs a 
 | Variable | Default | |
 |---|---|---|
 | `KATORI_DATA` | `/data` | database, secret, photos unless moved |
-| `KATORI_PHOTOS` | `<data>/photos` | photo folder |
+| `KATORI_PHOTOS` | `<data>/photos` | photo folder, for one Katori alone. Its hourly clean-up only touches files with the names Katori makes (24 hex digits, then `-full`, `-card` or `-thumb`, `.jpg`) |
 | `KATORI_FOOD_DIR` | `/app/data` | the CSV files; read again at start when they changed |
 | `KATORI_BIND` · `KATORI_PORT` | `0.0.0.0` · `8670` | |
 | `KATORI_TZ` | `UTC` | decides which day a meal belongs to |
@@ -36,7 +36,7 @@ One person per server: the first account closes sign-up. A second person runs a 
 | `KATORI_FAKE_ANALYSER` | `off` | demo and tests only (section 14) |
 
 ## 3. Signing in
-`Authorization: Bearer <token>`. A **session** `kts_…` comes from login or register. A browser gets it as the HttpOnly, SameSite=Strict cookie `kts` and sends `X-Katori: 1` with every change (login and register work without it). A **key** `ktk_…` is made by a signed-in person and shown once. Only hashes are stored; passwords use scrypt, **at least 10 characters** (every client shows this number).
+`Authorization: Bearer <token>`. A **session** `kts_…` comes from login or register. A browser gets it as the HttpOnly, SameSite=Strict cookie `kts` and sends `X-Katori: 1` with every change (login and register work without it); only a `Bearer` token makes the header unnecessary. A **key** `ktk_…` is made by a signed-in person and shown once. Only hashes are stored; passwords use scrypt, **at least 10 characters** (every client shows this number).
 
 | Mark | Who | Can |
 |---|---|---|
@@ -54,10 +54,10 @@ Every answer to a change that can be undone carries the header `X-Change-Id`, th
 
  `?dry=1` on `PATCH /profile` and `POST /foods` answers with the result and saves nothing (for live previews).
 
-Limits: 10 failed logins per 15 minutes; 60 new meals an hour per token; JSON bodies 256 KB; photo 15 MB and 40 megapixels (read from the header, before decoding: 413).
+Limits: 10 failed logins per 15 minutes from one address (one account per server, so nobody else's tries lock the owner out); 60 new meals an hour per token; JSON bodies 256 KB; photo 15 MB and 40 megapixels (read from the header, before decoding: 413).
 
 ## 4. Times, lists and changes
-- Stored in UTC, sent as ISO 8601 with the offset of `KATORI_TZ`: `2026-12-25T13:05:00+05:30`. A time sent without an offset is in `KATORI_TZ`. A meal's `day` is the local date of `eaten_at`; days run from midnight to midnight.
+- Stored in UTC, sent as ISO 8601 with the offset of `KATORI_TZ`: `2026-12-25T13:05:00+05:30`. A time sent without an offset is in `KATORI_TZ`. Years before 1900 and after 2200 are a 400. A meal's `day` is the local date of `eaten_at`; days run from midnight to midnight.
 - `from` and `to` take a date, a date-time, or `today`, `yesterday`, `last 7 days`, `this week`, `this month`. A phrase in `from` alone sets both ends. A date in `to` includes that whole day. "last 7 days" is today and the six days before; weeks start on Monday. Neither given = everything for lists, `last 7 days` for `/range`. `from` after `to` is a 400.
 - `by` is `created` or `updated`. Meals and weights also have `by=eaten`, their default: the time of the meal or weighing itself.
 - Lists take `limit` (default 50, at most 200) and `cursor`; they answer `next_cursor: s|null`. Newest first.
@@ -187,7 +187,7 @@ Day        {"day":"2026-12-25","meals":[…Meal],"totals":{…},"unknown":{"iron
     An answer is either 1..30 items without `problem`, or `items: []` with problem = not_food|unreadable. Anything else is a 422.
 - Exactly one source: `photo` (with or without `words`), `words`, `barcode` (alone, or with `count`+`unit` or `grams`), `copy_of`, `favourite_id` or `items`. Two or none: 400.
 - `eaten_at` left out: the photo's own date if it is within the last 7 days and not in the future, else now. More than 10 minutes in the future: 400.
-- Photos: JPEG, PNG or WebP (the file itself is checked, not its name), else 415 "Send the photo as JPEG, PNG or WebP." Of an animated file only the first frame is used. The server turns it upright, **removes all metadata** (place included), and keeps three JPEGs: `full` 2048 px on the long side, `card` 800, `thumb` 240. The upload itself isn't kept.
+- Photos: JPEG, PNG or WebP (the file itself is checked, not its name), else 415 "Send the photo as JPEG, PNG or WebP." Of an animated file only the first frame is used, and of a phone's JPEG with a second picture inside (MPF, "Ultra HDR") only the first picture. The server turns it upright, **removes all metadata** (place included), and keeps three JPEGs: `full` 2048 px on the long side, `card` 800, `thumb` 240. The upload itself isn't kept.
 - `count` 0.25–100, `grams` 1–5000. A count of 0 is a 400: "Delete the food instead."
 - **Any change to the foods by hand, or `confirmed: true`, ends what was going on** in an `analysing` or `failed` meal: the claim is void, no agent is waited for, `step` = `done`, `reason` = null. The status is `confirmed` when every food is `checked`, else `estimate`. Foods the person adds are `checked`; foods a key adds aren't. `confirmed: true` without foods is a 409, and from a key a 403 `session_only`. A key can't change or delete a food that is `checked`: 409 `edited`; what a key changes stays unchecked. A meal whose last food is deleted is an `estimate` without foods.
 - Logged with `items`, `copy_of`, `favourite_id`, or `barcode` with an amount, in a session: `confirmed` at once, the person chose them. With a key: `estimate`.
@@ -202,7 +202,7 @@ Day        {"day":"2026-12-25","meals":[…Meal],"totals":{…},"unknown":{"iron
     GET    /portions R -> {portions:Portion[]}   ·   PUT /portions F {food,unit,grams} -> Portion   ·   DELETE /portions/{id} F -> {ok}
     GET    /favourites R -> {favourites:Favourite[]}   ·   POST /favourites F {meal_id,name} -> Favourite   ·   DELETE /favourites/{id} F -> {ok}
 - Search order: my foods, a food called exactly that ("dahi" finds curd before dahi bhalla), foods I ate (most often first), names that start with the words, the rest. All words must occur in the name or an alias.
-- `per100` from a key of any scope is a 403: "Nutrient numbers can only be typed by you, signed in." In `per100`, `kcal` is required, each of the others may be left out (= unknown). Protein, carbs and fat each at most 100 g.
+- `per100` from a key of any scope is a 403: "Nutrient numbers can only be typed by you, signed in." In `per100`, `kcal` is required, each of the others may be left out (= unknown). Protein, carbs and fat each at most 100 g and calories at most 900; a version made with `strength` keeps to the same limits, or to its base food's own values where those are higher (some fats have 902 kcal).
 
 ### Days, weight, targets
     GET    /day R ?date=today -> Day
@@ -230,7 +230,7 @@ Every rule has an example; examples marked **T** are tests against the table in 
 **Dishes.** Sum of the ingredients, divided by `cooked_weight_g`, × 100. The weight lost or gained in cooking is water: `water = ingredients' water + (cooked weight − ingredients' weight)`, never below 0. A nutrient that any ingredient lacks is in `partial`.
 - **T3** 200 g dry dal (350 kcal, 24 g protein, 10 g water, iron unknown per 100 g) + 20 g ghee (900 kcal, 0 protein, 0 water, 0 iron), cooked weight 1000 g → per 100 g: 88 kcal, 4.8 g protein, 80 g water, iron `null` and partial.
 
-**Units to grams**, first match wins: (1) `mine`: my portion for this food and unit; (2) `table`: `portions.csv` for this food; (3) `general`: `portions.csv` for the unit in general. Nothing found: 400 "How many grams is one plate of poha? Send grams." `g` always means grams; words in ml count 1 ml as 1 g. `serving` is only (1) or (2).
+**Units to grams**, first match wins: (1) `mine`: my portion for this food and unit; (2) `table`: `portions.csv` for this food; (3) `general`: `portions.csv` for the unit in general. Nothing found: 400 "How many grams is one plate of poha? Send grams." Rule 3 doesn't give a cup, bowl, katori, glass or plate of a dry food, nuts, spices or a snack, which weigh far less: grams are asked for, and typed words go to the analyser. `g` always means grams; words in ml count 1 ml as 1 g. `serving` is only (1) or (2).
 
 | The analyser sends | Grams |
 |---|---|
@@ -247,7 +247,7 @@ Every rule has an example; examples marked **T** are tests against the table in 
 | `count` | count × the same `unit_grams`. An item without a unit: 400 "Choose a unit first." | nothing: a miscount |
 | `grams` | as given; `unit_grams` = grams ÷ count | my portion for (food, unit); without a unit the whole weight for (food, `serving`). Nothing for a food that isn't in the tables |
 | `count` and `grams` | as given | my portion, from grams ÷ count |
-| `unit`, or `count` and `unit` | unit rule again (count left out: the old one, else 1) | nothing |
+| `unit`, or `count` and `unit` | unit rule again (count left out: the old one, else 1) | nothing, also when `grams` come along with the new unit |
 | `food` | stay as they are | "you said A, it was B" for the next analysis |
 - **T6** 3 roti at 45 g (405 kcal) → `count: 2` → 90 g, 270 kcal, nothing learned.
 - **T7** 2 roti at 90 g → `grams: 80` → 240 kcal; learned "roti, piece = 40 g"; `learned.was` null. The next answer "roti, 3 piece" gives 120 g.
@@ -259,10 +259,10 @@ Every rule has an example; examples marked **T** are tests against the table in 
 **My foods.** `based_on` + `strength` (0.3–2) makes a thinner or richer version: every nutrient × strength, and water = 100 − strength × (100 − water), never below 0.
 - **T9** "Home dal" = dal tadka × 0.8 → 88 kcal, 4.8 g protein, 80.8 g water per 100 g.
 
-**Names from analysers and words.** An id must exist (400 otherwise). A name matches when it equals a name or alias, ignoring case, spaces, brackets and a plural s/es, with "Egg, boiled" also read as "boiled egg"; my foods come first, then dishes, then the tables. A dry food from the tables gives way to its cooked twin ("chana" is *Chickpeas, cooked*, not *dry*), unless "dry" was said. An agent's name that doesn't match is kept as an item with `food: null` and all nutrients unknown, and the answer lists up to 3 close foods. For the local model the closest food is used instead when every word of its name occurs in what the model said, with confidence `low`; a raw food never stands in for something made from it ("aloo sabzi" isn't a raw potato).
+**Names from analysers and words.** An id must exist (400 otherwise). A name matches when it equals a name or alias, ignoring case, accents on Latin letters, spaces, brackets and a plural s/es (vowel signs of Hindi, Bengali and their neighbours count), with "Egg, boiled" also read as "boiled egg"; my foods come first, then dishes, then the tables. A dry food from the tables gives way to its cooked twin ("chana" is *Chickpeas, cooked*, not *dry*), unless "dry" was said. An agent's name that doesn't match is kept as an item with `food: null` and all nutrients unknown, and the answer lists up to 3 close foods. For the local model the closest food is used instead when every word of its name occurs in what the model said, with confidence `low`; a raw food never stands in for something made from it ("aloo sabzi" isn't a raw potato).
 - **T10** Agent sends name "Jackfruit curry", 150 g → item saved, `kcal: null`, meal `unknown.kcal = 1`, totals of the other items stay.
 
-**Typed words.** Split at commas, `+`, `;`, new lines, `and`, `&`. Each part is `[how many] [unit] [of] food`. How many: `2`, `1.5`, `1/2`, `½`, `half`, `a`, `one`…`ten`, `ek do teen char paanch`, `aadha`; with `g`, `gm`, `kg`, `ml` it is grams. `spoon` and `chammach` mean tsp, `big spoon` tbsp, `bowl` bowl, `katori` and `small bowl` katori. No unit: the food's usual unit (my latest, else its first row in `portions.csv`). If every part matches, the meal is an `estimate` at once (path `words`; confidence `high` with a number, `medium` without). If one part doesn't, the whole meal goes to the analyser with the words.
+**Typed words.** Split at commas, `+`, `;`, new lines, `and`, `&`. Each part is `[how many] [unit] [of] food`. How many: `2`, `1.5`, `1/2`, `½`, `half`, `a`, `one`…`ten`, `ek do teen char paanch`, `aadha`; with `g`, `gm`, `kg`, `ml` it is grams. `spoon` and `chammach` mean tsp, `big spoon` tbsp, `bowl` bowl, `katori` and `small bowl` katori. A part that is a food's whole name or alias ("2% milk", "half fry") is that food without an amount. `half` before fried, fry, boiled or cooked, and a number before `%`, aren't amounts. No unit: the food's usual unit (my latest, else its first row in `portions.csv`). If every part matches, the meal is an `estimate` at once (path `words`; confidence `high` with a number, `medium` without). If one part doesn't, the whole meal goes to the analyser with the words.
 - **T11** "2 roti, 1 katori dal" → 90 g + 150 g, 435 kcal, no analyser asked. "2 roti and some of mum's curry" → `analysing`.
 - **T12** "same as yesterday's breakfast" (`same as` + `yesterday's|today's|last` + slot) copies the newest such meal; none found → 400 "No breakfast yesterday to copy."
 
@@ -304,6 +304,7 @@ A **claim** is the right to answer one meal. The database holds at most one curr
 - **Only the person can replace foods that are `checked`**, or ask for an agent. A `full` key may `/analyse` only with the local model and only a meal without checked foods, else 409 `session_only` or `edited`.
 - **Meals logged by a key** (`log_meal`) never call a hook or ask another agent. Words that match are an `estimate` at once. Else the local model answers, if the mode allows it and one is set; else the meal is `failed`, `no_answer`. Only that same key can `take` it or sees it in `pending`.
 - `local_at` is when the local model will take over (null when it won't), so clients can say so.
+- A local try whose claim ran out without an answer (it couldn't be saved, say) goes back in the queue.
 - After a restart the server goes on from the saved times; a claim held by the local model is put back in the queue, and a hook that wasn't confirmed as sent is sent again (harmless: only one agent can take the meal).
 - Re-analysis replaces all items, checked ones too: the person asked for it, and it can be undone.
 - **T14** Two agents call `take` at the same moment: one gets a claim, the other 409 "Claude is on it until 13:08:10." (code `taken`).
@@ -312,7 +313,7 @@ A **claim** is the right to answer one meal. The database holds at most one curr
 - **T17** Hook refused in `agent_then_local` → the local model starts without waiting 90 s.
 - A meal deleted meanwhile: the answer gets 409 (code `deleted`), also after it was restored. `meal.waiting` goes out at most once per try.
 - **T18** The person adds a food by hand while an agent looks → the agent's answer gets 409 "The person has filled this in." (code `edited`).
-- **T19** An answer with an extra field such as `protein_g` or `kcal` is a 422: "Nutrient numbers aren't accepted. Send food and grams." A nutrient amount in a `note` or `name` ("300 kcal") is a 400.
+- **T19** An answer with an extra field such as `protein_g` or `kcal` is a 422: "Nutrient numbers aren't accepted. Send food and grams." A nutrient amount in a `note` or `name` ("300 kcal", "Protein: 40 g") is a 400.
 - **T33** A takes, then the person switches to `local` → A's answer is a 409 `local_only`, the photo link A got is a 403, the meal is in the local queue.
 
 **Hook body** (ids and times only, no words, no photo): `{"app":"katori","event":"meal.created","at":ts,"meal":{"id":412,"eaten_at":ts},"tool":"take_meal","arguments":{"id":412}}`.
@@ -324,7 +325,7 @@ A **claim** is the right to answer one meal. The database holds at most one curr
 **Photo links** carry `exp` and `sig` (HMAC-SHA256 over photo id, size and `exp`, with the server's secret and a number that changes with every password change and "sign out everywhere"). For the apps `exp` is the full UTC hour after the next one (made at 07:36Z → 09:00Z), so a link lives 1–2 hours and stays the same for a browser's cache; for analysers it lives 15 minutes. The number also changes when `local` mode is switched on. Wrong or expired: 403 "This link has expired." An app with a token may also use `/photos/{id}/{size}` with its `Authorization` header. A photo never changes: cache it by id and size, not by link.
 
 ## 10. Targets and days
-**Formulas.** Age = this year − birth year. Resting energy (Mifflin-St Jeor) = 10 × kg + 6.25 × cm − 5 × age, + 5 (male), − 161 (female), − 78 (other: the middle). × activity: sitting 1.2, light 1.375, moderate 1.55, active 1.725, very active 1.9. Goal: ± 1100 kcal a day per kg a week (7700 kcal per kg), minus to lose, plus to gain. The result is never below resting energy; the calorie target's `how` then says "kept at your resting energy".
+**Formulas.** Age = this year − birth year; a birth year in the future or more than 120 years ago is a 400. The formula is for adults: under 18, or when resting energy isn't above 0, there is no calorie target (nor carbs, fat and fibre) unless the person sets an own one, and `warnings` says why. Resting energy (Mifflin-St Jeor) = 10 × kg + 6.25 × cm − 5 × age, + 5 (male), − 161 (female), − 78 (other: the middle). × activity: sitting 1.2, light 1.375, moderate 1.55, active 1.725, very active 1.9. Goal: ± 1100 kcal a day per kg a week (7700 kcal per kg), minus to lose, plus to gain. The result is never below resting energy; the calorie target's `how` then says "kept at your resting energy".
 
 | Nutrient | Target | Kind |
 |---|---|---|
@@ -369,14 +370,14 @@ Protein is given to 1 decimal, the others whole. Rounding happens last.
 - **T27** Left: 38 g protein and 900 kcal, diet `egg`. Mine: paneer 150 g (27 g, 450 kcal), chana 1 katori (14 g, 260 kcal), 2 eggs (12.6 g, 155 kcal) → in that order. With diet `veg` the eggs are gone.
 - Diet only filters what is offered, never what can be logged.
 
-**Suggestions** by agents: at most 3 a day are kept, the newest win. Only today or yesterday. A text with a nutrient amount (a number followed by kcal, cal, calories, or by g/mg/µg and a nutrient's name) is a 400: "Leave the numbers out: send foods with grams and Katori adds them."
+**Suggestions** by agents: at most 3 a day are kept, the newest win. Only today or yesterday. A text with a nutrient amount (a number followed by kcal, cal, calories, or by g/mg/µg and a nutrient's name, or the name first: "calories 900") is a 400: "Leave the numbers out: send foods with grams and Katori adds them."
 
 **Undo.** Every change is logged with who and through what, and can be undone for 30 days, except keys, password, settings and "delete forever". When the object was changed again since: 409 "Changed again since then. Undo the newer change first."; changes that were undone again don't count. Undo is a change itself. Undoing never brings back a claim or a running analysis: a meal that was `analysing` before comes back as `failed`, `no_answer` with its old foods, if any, and isn't offered to agents again. Undoing a delete is the same as restoring.
 
-**Trash.** 30 days, then the photo files and the meal are gone; its `deleted` row stays in `/changes` 30 days more as the tombstone (id, kind, title, when, by whom), without the contents. "Delete forever" does it at once.
+**Trash.** 30 days, then the photo files and the meal are gone; its rows stay in `/changes` 30 days more as the tombstone (id, kind, when, by whom, and as title the foods' names or the slot), without the contents and the person's words. Other things that leave the trash lose their contents and words in `/changes` the same way. Alerts about them that aren't sent yet are dropped. "Delete forever" does it at once.
 
 ## 11. Live stream and alerts
-`GET /stream` (cookie or token): default `message` events with JSON `{"type","id","day","seq"}`. `type`: `hello`, `meal` (id; made, changed, analysed, deleted), `day` (water, suggestions, targets), `foods` (my foods, portions, favourites), `profile`, `settings`. A comment line every 25 s keeps it open. Events carry no content: read again what you show. After a reconnect, read everything on screen again. `seq` grows with every change.
+`GET /stream` (cookie or token): default `message` events with JSON `{"type","id","day","seq"}`. `type`: `hello`, `meal` (id; made, changed, analysed, deleted), `day` (water, suggestions, targets), `foods` (my foods, portions, favourites), `profile`, `settings`. A comment line every 25 s keeps it open. The token is checked before every line, without making the session longer: after signing out, or when the key is deleted, the stream ends without another event. Events carry no content: read again what you show. After a reconnect, read everything on screen again. `seq` grows with every change.
 
 Kinds in `/changes` and alerts: `katori.meal.created|analysed|failed|waiting|confirmed|updated|deleted|restored`, `katori.weight.created|deleted`, `katori.water.created|deleted`, `katori.portion.created|updated|deleted`, `katori.food.created|updated|deleted`, `katori.favourite.created|deleted`, `katori.profile.updated`, `katori.suggestion.created|deleted`. Objects: `meal:412`, `weight:31`, `portion:7`, `food:mine:3`, `profile`. Water isn't sent as an alert.
 
@@ -496,3 +497,4 @@ A day that starts at 04:00; iPhone and Mac apps; editing results offline; severa
 12. Own numbers that leave no room for carbs and fat are refused.
 13. Pictures: at most 40 megapixels, one frame. The outbox table is `notify_outbox`; alerts need both `NOTIFY_URL` and `NOTIFY_KEY`.
 14. Food ids can start with `own:`. `works_now.local_model` names the model. MCP answers to changes carry `change_id`.
+15. After the review of 25 December: own names and `%` in typed words, no general sizes for light foods, Hindi vowel signs, a unit change never teaches, no calorie target under 18, limits for versions, failed logins per address, streams end with their token, "delete forever" also removes the words from `/changes`, the photo clean-up only touches Katori's own files.

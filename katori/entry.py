@@ -142,7 +142,8 @@ class Entry:
         for part in words.split(text):
             pieces = [part] if self.core.foods.find(part) else words.split_and(part)
             for piece in pieces:
-                got = words.read(piece)
+                # "2% milk" or "half fry" is a food's own name, not an amount.
+                got = words.Part(piece) if self.core.foods.find(piece) else words.read(piece)
                 food = self.core.foods.find(got.food) if got else None
                 if got is None or food is None:
                     return None

@@ -107,6 +107,11 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     async def _invalid(_: Request, e: RequestValidationError) -> JSONResponse:
         return JSONResponse({"detail": sentence(e.errors())}, status_code=422)
 
+    @app.exception_handler(UnicodeEncodeError)
+    async def _broken_text(_: Request, e: UnicodeEncodeError) -> JSONResponse:
+        """Half of a character ("\\ud800") passes as JSON, but can be neither hashed nor stored."""
+        return JSONResponse({"detail": "This text has broken characters."}, status_code=422)
+
     @app.exception_handler(StarletteHTTPException)
     async def _http(_: Request, e: StarletteHTTPException) -> JSONResponse:
         return JSONResponse({"detail": e.detail if isinstance(e.detail, str) else "Error."}, status_code=e.status_code,

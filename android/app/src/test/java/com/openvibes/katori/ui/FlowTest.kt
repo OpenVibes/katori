@@ -165,8 +165,8 @@ class FlowTest : Stage() {
         val share = Intent(app, MainActivity::class.java).setAction(Intent.ACTION_SEND_MULTIPLE).setType("image/jpeg").putParcelableArrayListExtra(Intent.EXTRA_STREAM, ArrayList(uris))
         scene = ActivityScenario.launch(share)
         settle()
+        rule.waitUntil(20_000) { settle(); sees("1 more after this") }      // two photos are decoded first, which a busy computer does slowly
         assertEquals(2, app.book.ops.count { it.held })
-        assertTrue(sees("1 more after this"))
     }
 
     @Test fun `signed out by the server, plates still wait`() {

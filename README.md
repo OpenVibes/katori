@@ -10,6 +10,7 @@ Katori is a food diary on your own server. An agent such as Claude, or a model o
 - Estimates, not medical advice.
 
 ## Try it
+Python 3.11 or newer:
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -e '.[test]'
 .venv/bin/katori demo            # http://127.0.0.1:8671/app/ with four made-up weeks; nothing is kept
@@ -21,6 +22,8 @@ Words in the demo make the other states: `[fail]`, `[slow]`, `[offline]`, `[wait
 cp server/.env.example server/.env      # time zone, agent hook, alerts: everything is optional
 server/deploy.sh my-server              # copies, builds, runs the tests in the image, then restarts
 ```
+`deploy.sh` sends your `server/.env` along. Set `KATORI_TZ` before the first meal: without it the server runs in UTC, and the day and slot of a meal are saved with it. Without Docker, `KATORI_DATA=~/katori-data .venv/bin/katori serve` does the same; `KATORI_DATA` is needed there, because the default is `/data`.
+
 Open `http://my-server:8670/app/` and make your account; that closes sign-up. The database and the photos live in the volume `katori_data`. `katori create-key --scope analyse` and `katori reset-password` work inside the container.
 
 ## Connect an agent

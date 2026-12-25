@@ -24,7 +24,7 @@ class Plate:
         fid = food["id"] if food else None
         given = "person" if origin == "person" else "seen"
         if unit == "g":
-            count, unit, grams = None, None, grams or count
+            count, unit, grams = None, None, count if grams is None else grams
         if count is not None and unit is None and grams is None:
             unit = (self.core.foods.last_unit(fid) or self.core.foods.first_unit(fid)) if fid else None
             if unit is None:

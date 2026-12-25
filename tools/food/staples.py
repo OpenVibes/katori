@@ -95,7 +95,7 @@ PINNED_FOODS: dict[int, str] = {
     168106: "Papad, dry",
     # Dairy & plant milks
     746782: "Milk, full cream",
-    171267: "Milk, toned (2%)",
+    171267: "Milk, low fat (2%)",
     171269: "Milk, skim",
     171280: "Buffalo milk",
     171278: "Goat milk",

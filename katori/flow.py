@@ -260,8 +260,11 @@ class Flow:
         """After a restart: nobody works on what the local model held."""
         with self.db.tx():
             for m in self.db.q("SELECT id FROM meals WHERE status='analysing' AND step='local'"):
-                self.claims.end(m["id"], "passed")
-                self._set(m["id"], step="local_queue", by="")
+                self._requeue(m["id"])
+
+    def _requeue(self, mid: int) -> None:
+        self.claims.end(mid, "passed")
+        self._set(mid, step="local_queue", by="")
 
     # -------------------------------------------------------------- the hook
 
@@ -284,18 +287,21 @@ class Flow:
     # -------------------------------------------------------------- by the clock
 
     def tick(self) -> None:
-        for m in self.db.q("SELECT id FROM meals WHERE status='analysing' AND step IN ('waiting','taken') AND deleted_at IS NULL"):
+        for m in self.db.q("SELECT id FROM meals WHERE status='analysing' AND step IN ('waiting','taken','local') AND deleted_at IS NULL"):
             with self.db.tx():
                 self._tick_one(self.row(m["id"]))
 
     def _tick_one(self, m: Meal) -> None:
-        if m["status"] != "analysing" or m["step"] not in ("waiting", "taken"):
+        if m["status"] != "analysing" or m["step"] not in ("waiting", "taken", "local"):
             return
         s, now, c = self.core.settings, self.core.clock.now(), self.claims.current(m["id"])
         busy_until = c["until"] if c else 0.0
         if now < busy_until:
             return
-        if m["plan"] == "rescue":
+        if m["step"] == "local":            # its worker is long done, but couldn't save that
+            self._requeue(m["id"])
+            self._tell(m)
+        elif m["plan"] == "rescue":
             back = m["prev_reason"] or "no_answer"
             self.claims.end(m["id"], "expired")
             self._set(m["id"], status="failed", step="failed", reason=back, prev_reason=None)

@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import hmac
 import io
+import re
 import secrets
 import threading
 import time
@@ -23,6 +24,7 @@ if TYPE_CHECKING:
 SIZES = {"full": 2048, "card": 800, "thumb": 240}
 MAX_PIXELS = 40_000_000
 FORMATS = ("JPEG", "PNG", "WEBP")
+OURS = re.compile(r"([0-9a-f]{24})-(?:full|card|thumb)\.jpg")
 WRONG = "Send the photo as JPEG, PNG or WebP."
 Image.MAX_IMAGE_PIXELS = MAX_PIXELS * 2     # ours is checked first, from the header
 _one_at_a_time = threading.Lock()           # a 40 megapixel photo takes about 120 MB while it is decoded
@@ -93,10 +95,11 @@ class Photos:
             (self.folder / f"{file}-{label}.jpg").unlink(missing_ok=True)
 
     def sweep(self) -> None:
-        """Remove files that lost their row, or never got one because the server stopped in between."""
+        """Remove photos of ours that lost their row, or never got one because the server stopped in between."""
         known = {r["file"] for r in self.db.q("SELECT file FROM photos")}
         for p in self.folder.glob("*-*.jpg"):
-            if p.name.rsplit("-", 1)[0] not in known and time.time() - p.stat().st_mtime > 3600:
+            ours = OURS.fullmatch(p.name)
+            if ours and ours[1] not in known and time.time() - p.stat().st_mtime > 3600:
                 p.unlink(missing_ok=True)
 
     # -------------------------------------------------------------- links
@@ -119,7 +122,7 @@ class Photos:
                 "expires_at": None if hidden else self.core.clock.iso(exp)}
 
     def check_link(self, pid: int, size: str, exp: str, sig: str) -> None:
-        good = exp.isdigit() and hmac.compare_digest(self._sign(pid, size, int(exp)), sig)
+        good = re.fullmatch(r"[0-9]{1,12}", exp) and hmac.compare_digest(self._sign(pid, size, int(exp)).encode(), sig.encode())
         if not good or int(exp) < self.core.clock.now():
             raise Forbidden("This link has expired.")
 

@@ -10,3 +10,7 @@ usda:5,"Lentils, dry",masoor,pulses,raw,,350,24,60,1,10,2,5,,35,0,,10,test
 usda:6,Ghee,desi ghee,fat,raw,,900,0,0,100,0,0,0,0,0,0,,0,test
 usda:7,"Chicken breast, grilled",chicken breast,poultry,cooked,,165,31,0,3.6,0,0,74,1,15,0.3,0.1,65,test
 "usda:8","Lentils, cooked",,pulses,cooked,veg,116,9,20,0.4,7.9,1.8,2,3.3,19,0,0,70,test
+usda:9,Fried egg,half fry|half fried egg,eggs,cooked,egg,196,13.6,0.8,14.8,0,0.4,207,1.9,62,1,2.2,69,test
+usda:10,"Milk, low fat (2%)",2% milk,dairy,raw,veg,50,3.3,4.8,2,0,5,47,0,120,0.5,,89,test
+usda:11,Popcorn,,snacks,cooked,veg,387,12.9,77.8,4.5,14.5,0.9,8,3.2,7,0,0,3,test
+usda:12,Puffed rice,murmura,grains,dry,veg,402,6.3,89.8,0.5,1.7,,3,,6,0,,3,test

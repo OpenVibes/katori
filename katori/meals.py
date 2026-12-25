@@ -177,14 +177,16 @@ class Meals:
                 values = self.core.plate.values(f, f["name"])
                 self.db.x("UPDATE items SET per100=?, partial=? WHERE id=?", (values["per100"], values["partial"], item))
                 new |= {"food": f["id"], "name": f["name"], "swapped": int(f["name"] != i["name"] or bool(i["swapped"]))}
+            learn = learn and unit is None          # another unit says nothing about the weight of one
             if unit == "g":
-                grams, count, unit = grams or count or new["grams"], None, None
+                grams = next(x for x in (grams, count, new["grams"]) if x is not None)
+                count = unit = None
                 new |= {"count": None, "unit": None, "unit_grams": None}
             if count is not None and unit is None and new["unit"] is None:
                 raise Invalid("Choose a unit first.")
             if unit is not None:
                 known = self.core.foods.get(new["food"], deleted=True) if new["food"] else None
-                new |= {"unit": unit, "count": count or new["count"] or 1.0}
+                new |= {"unit": unit, "count": count if count is not None else new["count"] or 1.0}
                 if grams is None:
                     each, source = self.core.foods.weigh(known, new["name"], new["count"], unit)
                     new |= {"unit_grams": each, "grams": new["count"] * each, "grams_from": source}
@@ -231,11 +233,12 @@ class Meals:
 
     def delete_forever(self, who: Who, mid: int) -> None:
         with self.db.tx():
-            m, title = self.core.flow.row(mid), self.title(mid)
+            m, items = self.core.flow.row(mid), self.items(mid)
+            title = self.title(mid, items) if items else m["slot"].capitalize()         # never the person's words
             photo = self.db.one("SELECT * FROM photos WHERE id=?", (m["photo_id"],)) if m["photo_id"] else None
             self.db.x("DELETE FROM meals WHERE id=?", (mid,))
             if photo:
                 self.db.x("DELETE FROM photos WHERE id=?", (photo["id"],))
                 self.db.after(lambda: self.core.photos.discard(photo["file"]))
-            self.core.log.forget(f"meal:{mid}")
+            self.core.log.forget(f"meal:{mid}", title)
             self.core.log.record(who, "meal.deleted", f"meal:{mid}", title, f"Deleted {title} for good", day=m["day"])

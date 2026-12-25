@@ -75,7 +75,7 @@ def register(body: Register, request: Request, response: Response) -> dict[str, 
 @router.post("/auth/login")
 def login(body: Login, request: Request, response: Response) -> dict[str, Any]:
     a = _auth(request)
-    user = a.login(body.email, body.password)
+    user = a.login(body.email, body.password, request.client.host if request.client else "")
     return {"user": a.user_out(user), "token": _sign_in(request, response, user["id"], body.client, body.device)}
 
 

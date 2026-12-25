@@ -41,7 +41,7 @@ fun YouPage(model: Model, b: Bundle) {
             Panel(inset = 0.dp) {
                 val kcal = b.targets.firstOrNull { it.nutrient == "kcal" }
                 val protein = b.targets.firstOrNull { it.nutrient == "protein_g" }
-                Entry("Profile", if (kcal != null && protein != null) "${Words.amount("kcal", kcal.value)} · ${Words.amount("protein_g", protein.value)} protein a day" else "Your weight, height and targets", Icons.Target, onClick = { model.open(Page.Profile) }) { Go() }
+                Entry("Profile", if (kcal != null && protein != null) "${Words.amount("kcal", kcal.value)} · ${Words.amount("protein_g", protein.value)} protein a day" else if (protein != null) "${Words.amount("protein_g", protein.value)} protein a day" else "Your weight, height and targets", Icons.Target, onClick = { model.open(Page.Profile) }) { Go() }
                 Line()
                 Entry("Settings", "Photos, reminders, notifications, account", Icons.Settings, onClick = { model.open(Page.Settings) }) { Go() }
                 Line()

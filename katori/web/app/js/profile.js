@@ -140,6 +140,8 @@ export async function onboardingPage(main, go) {
       const tMap = Object.fromEntries((d.targets || []).map((t) => [t.nutrient, t]));
       if (tMap.kcal && tMap.protein_g) {
         liveLine.textContent = `${Math.round(tMap.kcal.value)} kcal · ${num(tMap.protein_g.value)} g protein a day`;
+      } else if (tMap.protein_g) {
+        liveLine.textContent = `${num(tMap.protein_g.value)} g protein a day`;
       } else {
         liveLine.textContent = "Fill in all five fields above to work out your targets.";
       }

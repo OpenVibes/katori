@@ -35,10 +35,17 @@ class Clock:
     def start_of(self, d: date) -> float:
         return datetime(d.year, d.month, d.day, tzinfo=self.tz).timestamp()
 
+    @staticmethod
+    def _likely(got: date) -> None:
+        """Dates at the ends of the calendar can't be moved to another zone or counted on from."""
+        if not 1900 <= got.year <= 2200:
+            raise ValueError("year")
+
     def parse(self, value: str) -> float:
         """A moment. Without an offset it is in the server's zone."""
         try:
             got = datetime.fromisoformat(value.strip())
+            self._likely(got)
         except (ValueError, AttributeError):
             raise Invalid(f"'{value}' isn't a time like 2026-12-25T13:05:00+05:30.") from None
         return (got if got.tzinfo else got.replace(tzinfo=self.tz)).timestamp()
@@ -50,7 +57,9 @@ class Clock:
         if v == "yesterday":
             return self.today() - timedelta(days=1)
         try:
-            return date.fromisoformat(v)
+            got = date.fromisoformat(v)
+            self._likely(got)
+            return got
         except ValueError:
             raise Invalid(f"'{value}' isn't a date like 2026-12-25.") from None
 
@@ -77,6 +86,7 @@ class Clock:
     def _edge(self, value: str, end: bool) -> float:
         try:
             d = date.fromisoformat(value.strip())
+            self._likely(d)
             return self.start_of(d + timedelta(days=1)) if end else self.start_of(d)
         except ValueError:
             pass

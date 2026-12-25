@@ -35,12 +35,12 @@ class Guard:
         if path not in OPEN and not path.startswith("/mcp"):
             if not self.fastapi_app.state.auth.check(raw_token(r)):
                 return say(401, "Sign in first.")
-            if not r.headers.get("authorization") and r.headers.get(CSRF_HEADER) != "1":
+            if not r.headers.get("authorization", "").lower().startswith("bearer ") and r.headers.get(CSRF_HEADER) != "1":
                 return say(403, "Missing the X-Katori: 1 header.")
         photo = path == "/api/v1/meals" and r.headers.get("content-type", "").lower().startswith("multipart/")
         length = r.headers.get("content-length")
         if length is None and r.headers.get("transfer-encoding"):
             return say(411, "Send a Content-Length.")
-        if length is not None and (not length.isdigit() or int(length) > (PHOTO_CAP + 64 * KB if photo else 256 * KB)):
+        if length is not None and (not (length.isascii() and length.isdigit()) or int(length) > (PHOTO_CAP + 64 * KB if photo else 256 * KB)):
             return say(413, "This photo is over 15 MB." if photo else "That's larger than 256 KB.")
         return None

@@ -16,8 +16,16 @@ WORDS = {"kcal": "kcal", "protein_g": "protein", "carbs_g": "carbs", "fat_g": "f
          "sodium_mg": "sodium", "iron_mg": "iron", "calcium_mg": "calcium", "b12_ug": "B12", "vitd_ug": "vitamin D",
          "water_g": "water"}
 Values = dict[str, float | None]
+_NAME = r"(?:proteins?|carbs?|carbohydrates?|fats?|fib(?:re|er)|sugars?|sodium|salt|iron|calcium|vitamin\s?d|b\s?-?12)"
+_ENERGY = r"(?:kilo|k)?calories|k?cals?|kcals?|kj|energy"
+_PLAIN = "".join(rf"(?<!\b{w}[\s-])" for w in ("low", "no", "high", "less", "zero", "full", "reduced"))       # "low fat 200 g curd"
+_IS = r"[\s(]*(?:[:=~≈–—-]|\b(?:is|was|are|of|about|around|approx|approximately|roughly|nearly)\b)[\s.~≈]*(?:about\s+|around\s+)?"
+_GRAMS = r"\d[\d.,]*\s*(?:g|gm|gms|grams?|mg|µg|μg|ug|mcg)\b"
 _AMOUNT = re.compile(
-    r"\d[\d.,]*\s*(k?cals?\b|k?calories?\b|kj\b"
+    rf"\b{_NAME}\b{_IS}{_GRAMS}|{_PLAIN}\b{_NAME}[\s(]+{_GRAMS}"           # "protein: 40 g", "protein 40 g"
+    rf"|\b{_NAME}\s*[:=]\s*\d[\d.,]*(?!\s*\w)"                             # "protein: 40"
+    rf"|\b(?:{_ENERGY})\b{_IS}\d\d|{_PLAIN}\b(?:{_ENERGY})[\s(]+\d\d"      # "calories: 650", "calories 650"
+    r"|\d[\d.,]*\s*(k?cals?\b|(?:kilo|k)?calories?\b|kj\b"
     r"|(g|gm|gms|grams?|mg|µg|μg|ug|mcg)\s*(of\s+|more\s+|less\s+)*(protein|carb|fat\b|fats\b|fib(re|er)|sugar|sodium|salt\b"
     r"|iron|calcium|b\s?-?12|vit))", re.I)
 

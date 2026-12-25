@@ -218,11 +218,11 @@ usda:171274,"Milk, buttermilk, dried",,dairy,dried,veg,387,34.3,49,5.78,0,49,517
 usda:170874,"Milk, buttermilk, fluid, cultured, lowfat",,dairy,prepared,veg,40,3.31,4.79,1.07,0,5.36,148,0.05,116,0.22,0,90.13,usda_sr_legacy_2018-04
 usda:171277,"Milk, chocolate beverage, hot cocoa, homemade",,dairy,prepared,veg,77,3.52,10.74,2.34,1,9.66,44,0.42,114,0.49,1.1,82.45,usda_sr_legacy_2018-04
 usda:170862,"Milk, filled, fluid, with lauric acid oil",,dairy,prepared,veg,63,3.33,4.74,3.4,0,4.74,57,0.05,128,0.34,0,87.73,usda_sr_legacy_2018-04
-usda:746782,"Milk, full cream","milk|doodh|cow milk|whole milk|full cream milk|milk, whole (3.25% fat)",dairy,prepared,veg,60,3.27,4.63,3.2,,4.81,38,0,123,0.54,0.96,88.1,usda_foundation_2026-10
+usda:746782,"Milk, full cream","milk|doodh|cow milk|whole milk|full cream milk|toned milk|toned doodh|milk, whole (3.25% fat)",dairy,prepared,veg,60,3.27,4.63,3.2,,4.81,38,0,123,0.54,0.96,88.1,usda_foundation_2026-10
+usda:171267,"Milk, low fat (2%)","double toned milk|double toned doodh|low fat milk|2% milk|milk, reduced fat (2%)",dairy,prepared,veg,50,3.3,4.8,1.98,0,5.06,47,0.02,120,0.53,1.2,89.21,usda_sr_legacy_2018-04
 usda:171266,"Milk, producer, fluid, 3.7% milkfat",,dairy,prepared,veg,64,3.28,4.65,3.66,0,,49,0.05,119,0.36,,87.69,usda_sr_legacy_2018-04
 usda:170882,"Milk, sheep, fluid",,dairy,prepared,veg,108,5.98,5.36,7,0,,44,0.1,193,0.71,,80.7,usda_sr_legacy_2018-04
-usda:171269,"Milk, skim","skim milk|double toned milk|fat free milk|milk, skim (nonfat)",dairy,prepared,veg,34,3.37,4.96,0.08,0,5.09,42,0.03,122,0.5,1.2,90.84,usda_sr_legacy_2018-04
-usda:171267,"Milk, toned (2%)","toned milk|toned doodh|low fat milk|2% milk|milk, reduced fat (2%)",dairy,prepared,veg,50,3.3,4.8,1.98,0,5.06,47,0.02,120,0.53,1.2,89.21,usda_sr_legacy_2018-04
+usda:171269,"Milk, skim","skim milk|fat free milk|milk, skim (nonfat)",dairy,prepared,veg,34,3.37,4.96,0.08,0,5.09,42,0.03,122,0.5,1.2,90.84,usda_sr_legacy_2018-04
 usda:170845,Mozzarella cheese,"mozzarella|cheese, mozzarella, whole milk",dairy,prepared,veg,299,22.17,2.4,22.14,0,0,486,0.44,505,2.28,0.4,50.01,usda_sr_legacy_2018-04
 usda:170847,"Mozzarella cheese, part-skim","cheese, mozzarella, part-skim",dairy,prepared,veg,254,24.26,2.77,15.92,0,1.13,619,0.22,782,0.82,0.3,53.78,usda_sr_legacy_2018-04
 usda:170892,"Nutritional supplement for people with diabetes, liquid",,dairy,prepared,veg,88,4.4,11.88,3.08,2.2,2.64,92,1.98,110,0.66,1.1,79.74,usda_sr_legacy_2018-04
@@ -311,7 +311,7 @@ usda:175103,"Water, tap, municipal",,drinks,prepared,veg,0,0,0,0,0,0,3,0,3,0,0,9
 usda:174815,Whiskey / spirits (40%),whiskey|whisky|vodka|rum|gin|spirits|distilled spirits (80 proof),drinks,prepared,veg,231,0,0,0,0,0,1,0.04,0,0,0,66.6,usda_sr_legacy_2018-04
 usda:174837,White wine,"wine, table, white",drinks,prepared,veg,82,0.07,2.6,0,0,0.96,5,0.27,9,0,0,86.86,usda_sr_legacy_2018-04
 usda:174157,"Wine, non-alcoholic",,drinks,prepared,veg,6,0.5,1.1,0,0,1.1,7,0.4,9,0,0,98.2,usda_sr_legacy_2018-04
-usda:173424,Boiled egg,"egg|anda|ubla anda|hard boiled egg|egg, whole, hard-boiled",eggs,cooked,egg,155,12.58,1.12,10.61,0,1.12,124,1.19,50,1.11,2.2,74.62,usda_sr_legacy_2018-04
+usda:173424,Boiled egg,"egg|anda|ubla anda|hard boiled egg|half boiled egg|egg, whole, hard-boiled",eggs,cooked,egg,155,12.58,1.12,10.61,0,1.12,124,1.19,50,1.11,2.2,74.62,usda_sr_legacy_2018-04
 usda:172183,Egg white,"ande ki safedi|egg white, raw",eggs,raw,egg,52,10.9,0.73,0.17,0,0.71,166,0.08,7,0.09,0,87.57,usda_sr_legacy_2018-04
 usda:172184,Egg yolk,"ande ki zardi|egg yolk, raw",eggs,raw,egg,322,15.86,3.59,26.54,0,0.56,48,2.73,129,1.95,5.4,52.31,usda_sr_legacy_2018-04
 usda:172189,"Egg, duck, whole, fresh, raw",,eggs,raw,egg,185,12.81,1.45,13.77,0,0.93,146,3.85,64,5.4,1.7,70.83,usda_sr_legacy_2018-04
@@ -326,7 +326,7 @@ usda:172202,"Egg, whole, raw, frozen, pasteurized",,eggs,frozen,egg,147,12.33,1.
 usda:173428,"Egg, yolk, dried",,eggs,dried,egg,669,33.63,0.66,59.13,0,0.23,149,9.56,289,5.11,10.4,3.08,usda_sr_legacy_2018-04
 usda:173421,"Egg, yolk, raw, frozen, pasteurized",,eggs,frozen,egg,296,15.53,0.81,25.6,0,0.16,67,4.55,134,1.9,6,56.44,usda_sr_legacy_2018-04
 usda:169904,"Eggs, scrambled, frozen mixture",,eggs,cooked,egg,131,13.1,7.5,5.6,0,7.5,162,0.23,17,0.17,1.8,72.7,usda_sr_legacy_2018-04
-usda:173423,Fried egg,"half fry|half fry anda|sunny side up|egg, whole, fried",eggs,cooked,egg,196,13.61,0.83,14.84,0,0.4,207,1.89,62,0.97,2.2,69.47,usda_sr_legacy_2018-04
+usda:173423,Fried egg,"half fry|half fry anda|half fried egg|sunny side up|egg, whole, fried",eggs,cooked,egg,196,13.61,0.83,14.84,0,0.4,207,1.89,62,0.97,2.2,69.47,usda_sr_legacy_2018-04
 usda:172185,Plain omelette,"plain omelet|egg, whole, plain omelet",eggs,cooked,egg,154,10.57,0.64,11.66,0,0.31,155,1.48,48,0.76,1.7,76.13,usda_sr_legacy_2018-04
 usda:172186,Poached egg,"egg, whole, poached",eggs,cooked,egg,143,12.51,0.71,9.47,0,0.37,297,1.75,56,0.71,2,75.85,usda_sr_legacy_2018-04
 usda:748967,Raw egg,"kacha anda|egg, whole, raw",eggs,prepared,egg,148,12.4,0.96,9.96,0,0.2,129,1.67,48,1.02,2.46,75.8,usda_foundation_2026-10

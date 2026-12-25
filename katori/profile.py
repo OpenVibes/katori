@@ -52,6 +52,8 @@ class Profiles:
             if any(n not in NUTRIENTS for n in own):
                 raise Invalid(f"Own numbers can be set for: {', '.join(NUTRIENTS)}.")
             new = data | {k: v for k, v in change.items()} | {"own": asked} | ({"weight_kg": kg} if kg else {})
+            if change.get("birth_year") is not None and not today.year - 120 <= change["birth_year"] <= today.year:
+                raise Invalid("Check the year of birth.")
             warnings = work_out(new, today.year)[2]
             if warnings and asked.get("kcal") is not None and asked.get("kcal") != data.get("own", {}).get("kcal"):
                 raise Invalid(warnings[0].split(", so")[0] + ".")

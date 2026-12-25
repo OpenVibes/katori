@@ -1,6 +1,6 @@
 # Photos in the demo
 
-All from Wikimedia Commons, shrunk to 1280 px on the long side, otherwise unchanged.
+All from Wikimedia Commons, shrunk to 1280 px on the long side, otherwise unchanged. The Android tests use smaller copies in `android/app/src/test/resources/demo/`: `photo-5.jpg` is `poha-chai.jpg`, `photo-6.jpg` is `thali.jpg`, `photo-7.jpg` is `seaweed.jpg`.
 
 | File | Title | Author | Licence | Source |
 |---|---|---|---|---|

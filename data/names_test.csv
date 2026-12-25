@@ -173,7 +173,7 @@ nimbu pani,dish:nimbu-pani-sweet
 haldi doodh,dish:haldi-doodh
 milk,usda:746782
 doodh,usda:746782
-toned milk,usda:171267
+toned milk,usda:746782
 ghee,usda:171314
 butter,usda:173410
 whey protein,own:whey-protein
@@ -213,3 +213,8 @@ pizza,dish:veg-pizza
 "Milk, whole (3.25% fat)",usda:746782
 cooked white rice,usda:169757
 aloo sabzi,dish:aloo-jeera
+double toned milk,usda:171267
+2% milk,usda:171267
+half fry,usda:173423
+half fried egg,usda:173423
+half boiled egg,usda:173424

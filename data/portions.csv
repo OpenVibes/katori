@@ -255,9 +255,12 @@ dish:sprouts-chaat,bowl,180,One bowl moong sprouts chaat
 dish:sprouts-chaat,katori,130,One katori sprouts chaat
 dish:roasted-makhana,katori,25,One katori light roasted makhana
 dish:roasted-makhana,piece,0.7,One popped roasted makhana
+dish:roasted-makhana,bowl,40,"Estimate: one bowl, in proportion to the katori"
+dish:roasted-makhana,cup,40,"Estimate: one cup, in proportion to the katori"
 dish:masala-peanuts,katori,45,One small katori masala peanuts
 dish:masala-peanuts,piece,1.0,One coated masala peanut
 dish:roasted-papad,piece,12,One medium roasted urad papad
+dish:roasted-papad,plate,24,Estimate: two papads
 dish:boondi-raita,katori,120,One standard katori of raita
 dish:cucumber-raita,katori,120,One standard katori of raita
 dish:onion-tomato-raita,katori,120,One standard katori of raita
@@ -444,6 +447,8 @@ usda:168191,piece,24,One pitted Medjool date (USDA)
 usda:171726,piece,8,One pitted Deglet Noor date (USDA)
 usda:168165,tbsp,10,One tablespoon raisins
 usda:168165,piece,0.5,One seedless raisin
+usda:168165,katori,90,"Estimate: one 150 ml katori, from the USDA cup"
+usda:168165,cup,145,"One cup raisins, not packed (USDA)"
 usda:174665,piece,15,One dried fig / anjeer
 usda:170026,piece,150,One medium raw potato
 usda:170438,piece,135,One medium boiled peeled potato
@@ -453,12 +458,19 @@ usda:170393,piece,61,One medium raw carrot (USDA)
 usda:169225,piece,150,One medium peeled Indian cucumber
 usda:170567,piece,1.2,One whole almond (USDA)
 usda:170567,serving,28,One handful (~23 almonds)
+usda:170567,katori,90,"Estimate: one 150 ml katori, from the USDA cup"
+usda:170567,cup,143,One cup whole almonds (USDA)
 usda:170162,piece,1.6,One whole cashew (USDA)
 usda:170162,serving,28,One handful (~18 cashews)
+usda:170162,katori,85,Estimate: one 150 ml katori of whole cashews
 usda:170187,piece,4,One whole walnut / two halves (USDA)
 usda:170187,serving,28,One handful walnuts
+usda:170187,katori,60,"Estimate: one 150 ml katori, from the USDA cup"
+usda:170187,cup,100,One cup walnut halves (USDA)
 usda:172430,serving,30,One handful shelled peanuts
 usda:172430,piece,0.9,One peanut kernel
+usda:172430,katori,90,"Estimate: one 150 ml katori, from the USDA cup"
+usda:172430,cup,146,One cup shelled peanuts (USDA)
 usda:172470,tbsp,16,One level tablespoon smooth peanut butter (USDA)
 usda:172470,tsp,5.3,One teaspoon peanut butter
 usda:169655,tsp,4.2,One level teaspoon granulated sugar (USDA)
@@ -491,10 +503,14 @@ usda:174815,serving,30,One Indian small peg (30 ml) spirits
 usda:174815,glass,60,One Indian large peg (60 ml) spirits
 usda:169677,serving,30,One small snack pack of potato chips
 usda:169677,piece,1.8,One medium potato chip (USDA)
+usda:169677,bowl,30,"Estimate: one bowl, a small snack pack"
+usda:169677,katori,15,Estimate: half a small snack pack
 usda:167558,serving,30,One snack serving tortilla chips
 usda:167558,piece,2.5,One tortilla chip
 usda:167959,bowl,25,One large bowl (~3 cups) air-popped popcorn
 usda:167959,piece,0.4,One popped kernel
+usda:167959,cup,8,One cup air-popped popcorn (USDA)
+usda:167959,katori,5,"Estimate: one 150 ml katori, from the USDA cup"
 usda:167555,serving,30,One snack serving hard pretzels
 usda:167555,piece,6,One pretzel twist (USDA)
 usda:1105073,piece,110.0,USDA portion (Peeled)
@@ -715,6 +731,7 @@ usda:169700,katori,150.0,One standard katori cooked grain
 usda:169711,katori,150.0,One standard katori cooked grain
 usda:169861,serving,30.0,Standard 30 g snack serving
 usda:169861,piece,15.0,Typical single snack piece/bar
+usda:169861,cup,8,One cup oil-popped popcorn (USDA)
 usda:169863,piece,15.0,Typical single snack piece/bar
 usda:169904,piece,50.0,Standard single egg portion
 usda:169907,piece,1.7,USDA portion (fruit)
@@ -1078,3 +1095,8 @@ usda:332791,piece,3.2,USDA portion (olive)
 usda:333008,piece,27.0,USDA portion (cookie)
 usda:746771,piece,140.0,"USDA portion (2-7/8"" dia)"
 usda:746773,piece,178.0,USDA portion (medium)
+usda:173912,bowl,15,"Estimate: one 250 ml bowl, from the USDA cup"
+usda:173912,katori,9,"Estimate: one 150 ml katori, from the USDA cup"
+usda:173912,cup,14,One cup puffed rice (USDA)
+usda:170184,katori,75,"Estimate: one 150 ml katori, from the USDA cup"
+usda:170184,cup,123,One cup shelled pistachios (USDA)

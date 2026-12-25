@@ -15,6 +15,7 @@ import httpx
 from .db import AppError
 from .flow import LOCAL_NAME
 from .local import BadAnswer, ModelDown
+from .objects import PLAIN
 from .times import DAY
 from .who import Who, app_itself
 
@@ -116,6 +117,8 @@ class Workers:
                 return
             except (BadAnswer, AppError) as e:
                 log.warning("Local model, meal %s: %s", mid, e)
+            except Exception:  # noqa: BLE001  (a full disk, say: the meal must not wait for ever)
+                log.exception("Local model, meal %s", mid)
         core.flow.local_failed(mid, claim, "local_failed")
 
     # -------------------------------------------------------------- the demo's analyser
@@ -144,7 +147,8 @@ class Workers:
         for m in core.db.q("SELECT id FROM meals WHERE deleted_at<?", (old,)):
             core.meals.delete_forever(app_itself(), m["id"])
         with core.db.tx():
-            for table in ("weights", "water", "favourites", "suggestions", "my_portions"):
-                core.db.x(f"DELETE FROM {table} WHERE deleted_at<?", (old,))
+            for kind in ("weight", "water", "favourite", "suggestion", "portion"):
+                for r in core.db.q(f"DELETE FROM {PLAIN[kind][0]} WHERE deleted_at<? RETURNING id", (old,)):
+                    core.log.forget(f"{kind}:{r['id']}", kind.capitalize())
             core.log.purge(core.clock.now())
         core.photos.sweep()

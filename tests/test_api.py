@@ -217,7 +217,7 @@ def test_settings(s):
 
 
 def test_pages_and_health(s):
-    assert s.get("/health") == {"app": "katori", "version": "0.1.0", "ok": True}
+    assert s.get("/health") == {"app": "katori", "version": "0.1.1", "ok": True}
     assert s.c.get("/app/").status_code == 200 and s.c.get("/").status_code == 200 and s.c.get("/api/docs").status_code == 200
 
 

@@ -69,7 +69,8 @@ class Throttle:
     def check(self, key: str) -> None:
         with self._lock:
             t = time.time()
-            recent = self.fails[key] = [x for x in self.fails.get(key, []) if t - x < self.window]
+            self.fails = {k: [x for x in v if t - x < self.window] for k, v in self.fails.items() if t - v[-1] < self.window}
+            recent = self.fails.get(key, [])
             if len(recent) >= self.limit:
                 raise TooMany("Too many wrong attempts. Wait 15 minutes and try again.",
                               retry_after=int(recent[0] + self.window - t) + 1)
@@ -122,14 +123,15 @@ class Auth:
                             (email, (name or "").strip()[:80], hashed, time.time())).lastrowid
         return self.get_user(uid)
 
-    def login(self, email: str, password: str) -> dict[str, Any]:
-        email = (email or "").strip().lower()
-        self.throttle.check("login")
+    def login(self, email: str, password: str, address: str = "") -> dict[str, Any]:
+        """Failures count per address: with one account per server, that is also per account, and a stranger can't lock the owner out."""
+        email, tries = (email or "").strip().lower(), f"login {address}"
+        self.throttle.check(tries)
         u = self.find_user(email)
         if u is None or not verify_password(u["password"], password or ""):
-            self.throttle.fail("login")
+            self.throttle.fail(tries)
             raise Unauthorized("Email or password is wrong.")
-        self.throttle.reset("login")
+        self.throttle.reset(tries)
         return u
 
     def set_password(self, user_id: int, new: str) -> None:
@@ -165,13 +167,17 @@ class Auth:
             "VALUES(:user_id,:kind,:name,:prefix,:hash,:scope,:client,:created_at,:last_used_at,:expires_at)", row).lastrowid
         return raw, row
 
-    def check(self, raw: str | None) -> dict[str, Any] | None:
-        """The token's row for a valid session or key, else None. Sessions slide."""
+    def valid(self, raw: str | None) -> dict[str, Any] | None:
+        """The token's row for a valid session or key, else None. Changes nothing."""
         if not raw or not raw.startswith((SESSION_PREFIX, KEY_PREFIX)):
             return None
         t = self.db.one("SELECT * FROM tokens WHERE hash=?", (_h(raw),))
-        n = time.time()
-        if not t or (t["expires_at"] and n > t["expires_at"]):
+        return None if not t or (t["expires_at"] and time.time() > t["expires_at"]) else t
+
+    def check(self, raw: str | None) -> dict[str, Any] | None:
+        """The same for a request: sessions slide."""
+        t, n = self.valid(raw), time.time()
+        if t is None:
             return None
         if n - self._touch.get(t["id"], 0) > 120:
             self._touch[t["id"]] = n

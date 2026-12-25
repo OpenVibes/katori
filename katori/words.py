@@ -14,6 +14,7 @@ UNIT_WORDS = {"small bowl": "katori", "big spoon": "tbsp", "small bowls": "kator
               "chammach": "tsp", "serving": "serving"}
 UNIT_WORDS |= {w + "s": u for w, u in list(UNIT_WORDS.items()) if " " not in w and w not in ("pcs", "glass")} | {"glasses": "glass"}
 GRAMS = {"g": 1, "gm": 1, "gms": 1, "gram": 1, "grams": 1, "kg": 1000, "ml": 1, "l": 1000, "litre": 1000, "liter": 1000}
+_STYLE = re.compile(r"half[\s-]+(?:fried|fry|boiled|cooked)\b")        # a way of cooking, not an amount
 _NUMBER = re.compile(r"(\d+)\s+(\d+)\s*/\s*(\d+)|(\d+)\s*/\s*(\d+)|(\d+(?:\.\d+)?)\s*([½¼¾])?|([½¼¾])")
 SAME = re.compile(r"^\s*(?:the\s+)?same\s+as\s+(yesterday|today|last)(?:['’]?s)?\s+(breakfast|lunch|snack|dinner)\s*\.?\s*$", re.I)
 
@@ -39,6 +40,8 @@ def read(part: str) -> Part | None:
     """`[how many] [unit] [of] food`"""
     rest, count = part.strip().lower(), None
     m = _NUMBER.match(rest)
+    if _STYLE.match(rest) or (m and rest[m.end():].lstrip().startswith("%")):
+        return _named(rest)
     if m:
         whole, top, low, t2, l2, n, frac, alone = m.groups()
         if (low and not int(low)) or (l2 and not int(l2)):

@@ -233,8 +233,8 @@ def test_packets(make, fake):
 
 
 @pytest.mark.parametrize("file,line,says", [
-    ("portions.csv", "dish:nothing,piece,5,x", "portions.csv, line 15: no food has the id 'dish:nothing'."),
-    ("portions.csv", "dish:roti,handful,5,x", "portions.csv, line 15: unknown unit 'handful' or no grams."),
+    ("portions.csv", "dish:nothing,piece,5,x", "portions.csv, line 18: no food has the id 'dish:nothing'."),
+    ("portions.csv", "dish:roti,handful,5,x", "portions.csv, line 18: unknown unit 'handful' or no grams."),
     ("dish_items.csv", "dish:roti,usda:0,5", "dish_items.csv, line 7: no food has the id 'usda:0'."),
     ("dish_items.csv", "dish:roti,usda:1,lots", "dish_items.csv, line 7: grams is 'lots', not a number."),
     ("dishes.csv", "dish:air,Air,,x,veg,100,x", "dishes.csv, line 6: dish:air has no cooked weight or no ingredients.")])

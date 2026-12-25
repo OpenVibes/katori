@@ -105,7 +105,7 @@ Search field over everything. Without a search: "My portions" ("Roti, piece: 40 
 - Empty: "Correct a weight once and it shows up here." No results: "No food called 'xyz'." with "Make it a food".
 
 ## Profile
-The fields of "About you", all saved when changed. "Your targets": each nutrient, value and where it comes from ("1.2 g × 70 kg", "your own number"). Tap: "Use my own number" (field) or "Back to the formula". "Protein per kg" and "Carbs / fat split" as sliders. "How this is worked out" opens the formula lines. A number that can't work is refused with the server's sentence ("300 kcal can't hold 84 g protein."), also while previewing; `warnings` show as a line in *warn* above the targets. A goal under resting energy: "Kept at your resting energy, 1277 kcal."
+The fields of "About you", all saved when changed. "Your targets": each nutrient, value and where it comes from ("1.2 g × 70 kg", "your own number"). Tap: "Use my own number" (field) or "Back to the formula". "Protein per kg" and "Carbs / fat split" as sliders. "How this is worked out" opens the formula lines. A number that can't work is refused with the server's sentence ("300 kcal can't hold 84 g protein."), also while previewing; `warnings` show as a line in *warn* above the targets. Under 18: "The energy formula is for adults, so there is no calorie target under 18. You can set your own number." A goal under resting energy: "Kept at your resting energy, 1277 kcal."
 Changing anything: "Targets updated from today."
 
 ## Settings
@@ -114,7 +114,7 @@ Changing anything: "Targets updated from today."
   Choosing something that can't work now: "No agent is set up yet, so your server's model does it." / "The model isn't running, so photos will wait."
 - **AI access:** keys with name, scope ("Can read", "Can analyse meals", "Can do everything"), last use, "Revoke". "New key" shows it once: "Copy it now, it isn't shown again.", with ready commands for connecting an agent over MCP.
 - **Reminders** (off at first): "No lunch by 15:00", "The day at 21:30", each with a time. **Web** adds "Sent by the phone app."
-- **What changed:** list of changes by day with who ("You, phone", "Claude"), filter, "Undo". **Trash:** meals with "Restore", "Delete forever" ("The photo is removed for good.").
+- **What changed:** list of changes by day with who ("You, phone", "Claude"), filter, "Undo". **Trash:** meals with "Restore", "Delete forever" ("The photo is removed for good."; its words go from this list too, where it then says "Deleted for good").
 - **Account:** name, change password ("At least 10 characters"), "Sign out everywhere" ("This also turns off all keys."). **Phone:** server address, version.
 
 ## Phone only
