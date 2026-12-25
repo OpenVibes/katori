@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Katori: snap the plate, see what’s left</title>
+  <meta name="description" content="A food diary for Indian kitchens, on your own server. A photo or a few words become foods and grams, and Katori works out twelve nutrients from its own tables. MIT.">
+  <meta name="theme-color" content="#131718">
+  <link rel="canonical" href="https://katori.servewell.site/">
+  <meta property="og:title" content="Katori: snap the plate, see what’s left">
+  <meta property="og:description" content="A food diary for Indian kitchens, on your own server. A model may name the food. The numbers come from the tables.">
+  <meta property="og:image" content="https://katori.servewell.site/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A steel thali with roti, dal, palak paneer, curd and rice, and a beet-coloured ring around its rim.">
+  <meta property="og:url" content="https://katori.servewell.site/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="boot.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="page.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#film">Skip the story</a>
+  <header class="nav">
+    <a class="brand" href="#top"><svg class="mark" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="38" fill="none" stroke="#DDE3E2" stroke-width="9"/><path d="M48 22A26 26 0 1 1 22 48" fill="none" stroke="#E8588A" stroke-width="8.5" stroke-linecap="round"/></svg>Katori</a>
+    <nav aria-label="Sections"><a href="#film">Film</a><a href="#bowls">Screens</a><a href="#agents">Agents</a><a href="#install">Install</a></nav>
+  </header>
+
+  <main>
+    <div class="story" id="top">
+      <div class="stage">
+        <canvas id="scene" aria-hidden="true"></canvas>
+
+        <section class="hero" aria-label="Katori">
+          <h1>Snap the plate, <span>see what’s left.</span></h1>
+          <p class="lede">A food diary for Indian kitchens, on your own server. A photo or a few words become foods and grams. <span>Tables do the counting.</span></p>
+          <div class="try">
+            <p class="left" role="status"><b data-left aria-hidden="true">46 g</b><span class="say" data-left-say>46 g</span> <span>protein left <small>of 73 g today</small></span></p>
+            <p class="hint">Put the rest of lunch on it:</p>
+            <div class="foods" role="group" aria-label="Put food on the plate">
+              <div class="food stepper" data-food="roti"><button type="button" data-less aria-label="One roti less">−</button><span class="mid"><i style="--c:#d3b07c"></i><span><b data-rotis>2</b> roti</span><small data-protein="roti">3.6 g</small></span><button type="button" data-more aria-label="One roti more">+</button></div>
+              <button type="button" class="food" data-food="dal" aria-pressed="true"><i style="--c:#d88f1a"></i><span>Dal tadka</span><small data-protein="dal">7.5 g</small></button>
+              <button type="button" class="food" data-food="palak" aria-pressed="true"><i style="--c:#4a7728"></i><span>Palak paneer</span><small data-protein="palak">12.9 g</small></button>
+              <button type="button" class="food" data-food="curd" aria-pressed="false"><i style="--c:#f3ecdc"></i><span>Curd</span><small data-protein="curd">5.2 g</small></button>
+              <button type="button" class="food" data-food="rice" aria-pressed="false"><i style="--c:#e2dac4"></i><span>Rice</span><small data-protein="rice">4 g</small></button>
+            </div>
+          </div>
+          <div class="go"><a class="btn" href="#install">Install it</a><a class="quiet" href="https://github.com/OpenVibes/katori">Source on GitHub</a></div>
+        </section>
+        <div class="poster" role="img" aria-label="A steel thali seen from above, with two rotis and three katoris, one of dal, one of palak paneer, one empty. A beet-coloured ring runs part of the way around the rim.">
+          <img src="assets/still/plate.webp" width="1200" height="1000" loading="lazy" alt="">
+          <img src="assets/still/rice.webp" data-layer="rice" width="1200" height="1000" loading="lazy" alt="" hidden><img src="assets/still/dal.webp" data-layer="dal" width="1200" height="1000" loading="lazy" alt=""><img src="assets/still/palak.webp" data-layer="palak" width="1200" height="1000" loading="lazy" alt=""><img src="assets/still/curd.webp" data-layer="curd" width="1200" height="1000" loading="lazy" alt="" hidden>
+          <img src="assets/still/roti1.webp" data-layer="roti1" width="1200" height="1000" loading="lazy" alt=""><img src="assets/still/roti2.webp" data-layer="roti2" width="1200" height="1000" loading="lazy" alt=""><img src="assets/still/roti3.webp" data-layer="roti3" width="1200" height="1000" loading="lazy" alt="" hidden><img src="assets/still/roti4.webp" data-layer="roti4" width="1200" height="1000" loading="lazy" alt="" hidden>
+          <svg viewBox="0 0 1200 1000"><path data-ring data-at="0.0000 0.0082 0.0165 0.0247 0.0329 0.0411 0.0493 0.0574 0.0656 0.0736 0.0817 0.0897 0.0976 0.1056 0.1134 0.1212 0.1289 0.1366 0.1443 0.1518 0.1593 0.1668 0.1742 0.1815 0.1888 0.1961 0.2033 0.2105 0.2177 0.2248 0.2320 0.2392 0.2464 0.2536 0.2610 0.2683 0.2758 0.2834 0.2911 0.2989 0.3069 0.3150 0.3233 0.3317 0.3404 0.3492 0.3582 0.3674 0.3767 0.3863 0.3960 0.4059 0.4159 0.4261 0.4364 0.4468 0.4573 0.4679 0.4786 0.4893 0.5000 0.5107 0.5214 0.5321 0.5427 0.5532 0.5636 0.5739 0.5841 0.5941 0.6040 0.6137 0.6233 0.6326 0.6418 0.6508 0.6596 0.6683 0.6767 0.6850 0.6931 0.7011 0.7089 0.7166 0.7242 0.7317 0.7390 0.7464 0.7536 0.7608 0.7680 0.7752 0.7823 0.7895 0.7967 0.8039 0.8112 0.8185 0.8258 0.8332 0.8407 0.8482 0.8557 0.8634 0.8711 0.8788 0.8866 0.8944 0.9024 0.9103 0.9183 0.9264 0.9344 0.9426 0.9507 0.9589 0.9671 0.9753 0.9835 0.9918 1.0000" fill="none" stroke="#E8588A" stroke-width="30" stroke-linecap="round" stroke-dasharray="35.0099 200" pathLength="100" d="M600.0 147.5L622.1 147.9L644.2 149.0L666.2 151.0L688.1 153.7L709.8 157.2L731.3 161.4L752.6 166.5L773.6 172.2L794.3 178.8L814.6 186.1L834.5 194.1L853.9 202.9L872.9 212.3L891.3 222.5L909.2 233.4L926.4 245.0L943.0 257.3L958.9 270.2L974.0 283.8L988.3 297.9L1001.8 312.7L1014.3 328.1L1026.0 344.0L1036.6 360.4L1046.3 377.3L1054.9 394.7L1062.3 412.5L1068.6 430.7L1073.7 449.2L1077.6 468.0L1080.3 487.1L1081.6 506.4L1081.6 525.9L1080.2 545.5L1077.5 565.1L1073.3 584.7L1067.8 604.3L1060.8 623.7L1052.4 642.9L1042.5 661.9L1031.2 680.5L1018.5 698.7L1004.4 716.5L988.9 733.7L972.1 750.3L953.9 766.2L934.5 781.4L913.9 795.8L892.1 809.3L869.2 821.8L845.4 833.4L820.6 843.9L794.9 853.3L768.5 861.5L741.5 868.5L713.8 874.3L685.8 878.9L657.4 882.2L628.7 884.1L600.0 884.8L571.3 884.1L542.6 882.2L514.2 878.9L486.2 874.3L458.5 868.5L431.5 861.5L405.1 853.3L379.4 843.9L354.6 833.4L330.8 821.8L307.9 809.3L286.1 795.8L265.5 781.4L246.1 766.2L227.9 750.3L211.1 733.7L195.6 716.5L181.5 698.7L168.8 680.5L157.5 661.9L147.6 642.9L139.2 623.7L132.2 604.3L126.7 584.7L122.5 565.1L119.8 545.5L118.4 525.9L118.4 506.4L119.7 487.1L122.4 468.0L126.3 449.2L131.4 430.7L137.7 412.5L145.1 394.7L153.7 377.3L163.4 360.4L174.0 344.0L185.7 328.1L198.2 312.7L211.7 297.9L226.0 283.8L241.1 270.2L257.0 257.3L273.6 245.0L290.8 233.4L308.7 222.5L327.1 212.3L346.1 202.9L365.5 194.1L385.4 186.1L405.7 178.8L426.4 172.2L447.4 166.5L468.7 161.4L490.2 157.2L511.9 153.7L533.8 151.0L555.8 149.0L577.9 147.9L600.0 147.5"/></svg>
+        </div>
+
+        <div class="steps">
+          <section class="step snap" id="snap">
+            <h2>Take the photo. <span>Put the phone away.</span></h2>
+            <p>Two taps, and you eat while it’s hot. The numbers turn up later. No signal? The photo waits on the phone and goes out once, not twice.</p>
+            <img class="still" src="assets/still/snap.webp" width="960" height="720" loading="lazy" alt="The plate seen through the closing blades of a camera shutter.">
+          </section>
+          <section class="step apart" id="apart">
+            <h2>A model may name the food.</h2>
+            <p>An agent, or a model on your server, says what is on the plate and how much. That is all it may say. <span>An answer with calories in it is turned down: twelve nutrients come from Katori’s own tables.</span></p>
+            <img class="still" src="assets/still/apart.webp" width="960" height="720" loading="lazy" alt="The foods float above the plate, apart from each other.">
+            <ul class="tags">
+              <li data-tag="dal"><b>Dal tadka</b><span>1 katori · 150 g</span><em><i class="dot full"></i>sure</em></li>
+              <li data-tag="palak"><b>Palak paneer</b><span>1 katori · 150 g</span><em><i class="dot half"></i>fairly sure</em></li>
+              <li data-tag="curd"><b>Curd</b><span>1 katori · 150 g</span><em><i class="dot full"></i>sure</em></li>
+              <li data-tag="roti"><b>Roti</b><span data-roti-line>2 pieces · 70 g</span><em data-roti-sure><i class="dot"></i>not sure</em></li>
+              <li data-tag="rice"><b>Rice</b><span>1 katori · 150 g</span><em><i class="dot full"></i>sure</em></li>
+            </ul>
+          </section>
+          <section class="step weigh" id="weigh">
+            <h2>A photo can’t weigh a roti.</h2>
+            <p>So a guess is marked as one. Weigh your roti once and say so. Go on, this one is off.</p>
+            <img class="still" src="assets/still/weigh.webp" width="960" height="720" loading="lazy" alt="Two rotis above the empty plate.">
+            <div class="scale">
+              <p class="who"><b>Roti</b><em data-scale-sure><i class="dot"></i>not sure</em></p>
+              <div class="grams"><button type="button" data-lighter aria-label="5 grams lighter">−</button><output data-grams>35 g</output><button type="button" data-heavier aria-label="5 grams heavier">+</button></div>
+              <p class="sum" data-scale-sum>2 pieces · 70 g · 7.1 g protein</p>
+            </div>
+            <p class="learned" role="status" data-learned></p>
+            <div class="after"><button type="button" class="btn small" data-next>Next lunch</button><button type="button" class="quiet" data-forget>Forget it</button></div>
+          </section>
+          <section class="step dial" id="dial">
+            <h2>Unknown is not zero.</h2>
+            <p data-dial-text>The labels on paneer don’t say how much iron is in it. So this lunch has <em>at least</em> <span data-iron>7.5 mg</span>, and Katori says it that way.</p>
+            <p class="behind" role="status" data-behind>Iron: Palak paneer 2.7 or more, Dal tadka 2.5, Roti 1.9. Not fully known in palak paneer.</p>
+            <ul class="nutrients" aria-label="The twelve nutrients of this lunch">
+              <li data-n="0"><button type="button" aria-pressed="false"><span>Calories</span><b>889 kcal</b></button></li>
+              <li data-n="1"><button type="button" aria-pressed="false"><span>Protein</span><b>36.8 g</b></button></li>
+              <li data-n="2"><button type="button" aria-pressed="false"><span>Carbs</span><b>120.7 g</b></button></li>
+              <li data-n="3"><button type="button" aria-pressed="false"><span>Fat</span><b>31.1 g</b></button></li>
+              <li data-n="4"><button type="button" aria-pressed="false"><span>Fibre</span><b>14.6 g</b></button></li>
+              <li data-n="5" class="partly"><button type="button" aria-pressed="false"><span>Sugar</span><b><i>at least</i> 12.5 g</b></button></li>
+              <li data-n="6" class="partly"><button type="button" aria-pressed="false"><span>Sodium</span><b><i>at least</i> 1356 mg</b></button></li>
+              <li data-n="7" class="partly"><button type="button" aria-pressed="false"><span>Iron</span><b><i>at least</i> 7.5 mg</b></button></li>
+              <li data-n="8"><button type="button" aria-pressed="false"><span>Calcium</span><b>634 mg</b></button></li>
+              <li data-n="9" class="partly"><button type="button" aria-pressed="false"><span>B12</span><b><i>at least</i> 0.56 µg</b></button></li>
+              <li data-n="10" class="partly"><button type="button" aria-pressed="false"><span>Vitamin D</span><b><i>at least</i> 0.23 µg</b></button></li>
+              <li data-n="11" class="partly"><button type="button" aria-pressed="false"><span>Water</span><b><i>at least</i> 444 g</b></button></li>
+            </ul>
+            <div class="hub" aria-hidden="true"><small data-hub-name>Iron, at least</small><b data-hub>7.5 mg</b></div>
+          </section>
+          <section class="step lid" id="lid">
+            <h2>Or keep the lid on.</h2>
+            <div class="switch" role="group" aria-label="Who looks at your photos"><button type="button" data-who="agent" aria-pressed="false">An agent, then my server</button><button type="button" data-who="local" aria-pressed="true">Only my server</button></div>
+            <p data-who-text="local"><b class="which">Only my server.</b> No photo leaves the house, old ones included. A model on your own computer looks at the plate, and agents can’t open the pictures at all.</p>
+            <p data-who-text="agent"><b class="which">An agent, then my server.</b> Your agent gets the photo, which means its provider does too. If no agent has taken it after 90 seconds, the model on your server does.</p>
+            <img class="still" src="assets/still/lid.webp" width="960" height="720" loading="lazy" alt="A domed steel lid lies on the plate.">
+          </section>
+          <section class="step rest" id="rest">
+            <h2>The plate is empty. The day isn’t.</h2>
+            <p class="left"><b data-left-lunch>36 g</b> <span>protein left <small data-kcal-lunch>and 651 kcal</small></span></p>
+            <p>That is the number Katori opens with. Below it are three foods that would fill the gap by tonight.</p>
+            <img class="still" src="assets/still/empty.webp" width="960" height="720" loading="lazy" alt="The empty steel plate. The ring shows how much of the day’s protein is eaten.">
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <section class="film" id="film" aria-labelledby="film-title">
+      <h2 id="film-title">The same in thirty seconds.</h2>
+      <video controls preload="none" playsinline poster="assets/film-poster.jpg" width="1600" height="900" aria-label="Katori, a film of thirty seconds"><source src="https://github.com/OpenVibes/katori/releases/latest/download/Katori_demo.mp4" type="video/mp4"></video>
+    </section>
+
+    <section class="bowls" id="bowls" aria-labelledby="bowls-title">
+      <div class="lead"><h2 id="bowls-title">Eight small bowls.</h2><p>Each has a screen of the app in it. <span class="needs-js">Tap one.</span></p></div>
+      <ul class="shelf">
+        <li class="bowl" id="bowl-today">
+          <h3><button type="button" class="open" aria-haspopup="dialog"><span class="steel"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 8a16 16 0 1 1-16 16"/><path d="M24 17v8l5 3"/></svg></span><b>What’s left</b><small>The first number you see</small></button></h3>
+          <div class="detail"><div class="words"><p>Protein first, calories next to it, four rings under them. Meals of the day follow as photo cards.</p><ul><li>Water is one tap for a glass.</li><li>Days you logged nothing are left out of every average. They don’t count as zero.</li></ul></div><div class="pics two"><img class="web" src="assets/shots/today.webp" width="1300" height="1125" loading="lazy" alt="Katori in a browser, Today: 41 g protein left, four rings, and two meals with photos."><img class="phone" src="assets/phone/shot-1.webp" width="540" height="1170" loading="lazy" alt="The same in the Android app."></div></div>
+        </li>
+        <li class="bowl" id="bowl-meal">
+          <h3><button type="button" class="open" aria-haspopup="dialog"><span class="steel"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="15"/><path d="M17 24h14M24 17v14"/></svg></span><b>Fix a food</b><small>Two taps, then it’s right</small></button></h3>
+          <div class="detail"><div class="words"><p>Open a food to change how many, in which unit, or what it weighs. The numbers follow straight away.</p><ul><li>Swap a food that was read wrong. Agents are told about it with the next meal.</li><li>“Looks right” confirms a meal. You never have to.</li></ul></div><div class="pics two"><img class="web" src="assets/shots/item.webp" width="1300" height="1125" loading="lazy" alt="Katori in a browser: a lunch with its foods, the roti opened to change its count and weight."><img class="phone" src="assets/phone/shot-2.webp" width="540" height="1170" loading="lazy" alt="The same in the Android app."></div></div>
+        </li>
+        <li class="bowl" id="bowl-type">
+          <h3><button type="button" class="open" aria-haspopup="dialog"><span class="steel"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14v-3h28v3M24 11v27M18 38h12"/></svg></span><b>Type it</b><small>“2 roti, 1 katori dal”</small></button></h3>
+          <div class="detail"><div class="words"><p>No camera needed. Plain rules read the words and the tables do the rest, without a model.</p><ul><li>Yesterday’s lunch, favourites and the foods you eat most are one tap.</li><li>It knows katori, bowl, glass, plate, tbsp and piece.</li></ul></div><div class="pics two"><img class="web" src="assets/shots/type.webp" width="1300" height="1125" loading="lazy" alt="Katori in a browser: Add meal, with a field for words and chips for foods eaten often."><img class="phone" src="assets/phone/type.webp" width="540" height="1169" loading="lazy" alt="The same in a phone’s browser."></div></div>
+        </li>
+        <li class="bowl" id="bowl-scan">
+          <h3><button type="button" class="open" aria-haspopup="dialog"><span class="steel"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 13v22M15 13v22M20 13v22M27 13v22M32 13v22M39 13v22"/></svg></span><b>Scan it</b><small>Packets, by barcode</small></button></h3>
+          <div class="detail"><div class="words"><p>The Android app reads the barcode, a browser takes the digits. Katori looks the packet up in Open Food Facts and sends nothing but the number.</p><ul><li>Not in there? Type the label once and the packet is known from then on.</li><li>It can be switched off: <code>KATORI_BARCODES=off</code>.</li></ul></div><div class="pics"><img class="web" src="assets/shots/scan.webp" width="1300" height="1125" loading="lazy" alt="Katori in a browser: Add meal, with a field for the digits of a barcode."></div></div>
+        </li>
+        <li class="bowl" id="bowl-gap">
+          <h3><button type="button" class="open" aria-haspopup="dialog"><span class="steel"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 8a16 16 0 0 1 14 24"/><path d="M33.5 37a16 16 0 0 1-22.500-24" stroke-dasharray="1 6"/></svg></span><b>Fill the gap</b><small>Three foods that fit</small></button></h3>
+          <div class="detail"><div class="words"><p>When protein is left, Katori offers up to three foods in your usual amounts that fit the calories you still have. No model is asked.</p><ul><li>It learns from the last 60 days, and starts with a short list until it can.</li><li>It keeps to your diet: veg, veg and egg, or everything.</li></ul></div><div class="pics two"><img class="web" src="assets/shots/gap.webp" width="1300" height="1125" loading="lazy" alt="Katori in a browser, Today: a list of foods that would reach the day’s protein."><img class="phone" src="assets/phone/gap.webp" width="540" height="1169" loading="lazy" alt="The same in a phone’s browser."></div></div>
+        </li>
+        <li class="bowl" id="bowl-version">
+          <h3><button type="button" class="open" aria-haspopup="dialog"><span class="steel"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 16h12M29 16h10M9 32h4M21 32h18"/><circle cx="25" cy="16" r="4"/><circle cx="17" cy="32" r="4"/></svg></span><b>Your own dal</b><small>Thinner or richer</small></button></h3>
+          <div class="detail"><div class="words"><p>Your kitchen isn’t the table’s kitchen. Make your version of a dish with one slider and log that instead.</p><ul><li>200 or so North Indian dishes are in, each with its recipe.</li><li>What you make is yours: it isn’t sent anywhere.</li></ul></div><div class="pics two"><img class="web" src="assets/shots/version.webp" width="1300" height="1125" loading="lazy" alt="Katori in a browser: Make my version of Dal tadka, with a slider from thinner to richer."><img class="phone" src="assets/phone/shot-5.webp" width="540" height="1170" loading="lazy" alt="The same in the Android app."></div></div>
+        </li>
+        <li class="bowl" id="bowl-week">
+          <h3><button type="button" class="open" aria-haspopup="dialog"><span class="steel"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 37V24M17 37V16M24 37V20M31 37V12M38 37V28"/></svg></span><b>The week</b><small>Averages that are fair</small></button></h3>
+          <div class="detail"><div class="words"><p>Bars for each day, the average against your target, and weight with a seven-day line.</p><ul><li>Today isn’t counted until it is over.</li><li>Change your weight and the targets move with it, from that day on.</li></ul></div><div class="pics two"><img class="web" src="assets/shots/week.webp" width="1300" height="1125" loading="lazy" alt="Katori in a browser, Week: averages against targets and a bar of protein for each day."><img class="phone" src="assets/phone/shot-3.webp" width="540" height="1170" loading="lazy" alt="The same in the Android app."></div></div>
+        </li>
+        <li class="bowl" id="bowl-undo">
+          <h3><button type="button" class="open" aria-haspopup="dialog"><span class="steel"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 11 9 19l8 8"/><path d="M10 19h18a9.500 9.500 0 0 1 0 19h-8"/></svg></span><b>Undo</b><small>Thirty days back</small></button></h3>
+          <div class="detail"><div class="words"><p>Every change is listed with who made it, you or an agent, and can be taken back for 30 days.</p><ul><li>Deleted meals wait in the trash just as long.</li><li>“Delete forever” means the photo and your words too.</li></ul></div><div class="pics"><img class="web" src="assets/shots/changes.webp" width="1300" height="1125" loading="lazy" alt="Katori in a browser, Settings: the list of changes, who made them, and Undo buttons."></div></div>
+        </li>
+      </ul>
+      <p class="fine">All screens show the demo: a made-up person and four made-up weeks. Try it yourself with <code>katori demo</code>.</p>
+    </section>
+
+    <section class="agents" id="agents" aria-labelledby="agents-title">
+      <div class="lead"><h2 id="agents-title">Your agent looks. Katori counts.</h2><p>Katori speaks MCP, with 15 tools. An agent takes a waiting meal, looks at the photo and answers with foods. <span class="needs-js">Try answering yourself.</span></p></div>
+      <div class="talk">
+        <div class="ask">
+          <div class="switch" role="group" aria-label="What the agent sends"><button type="button" data-say="food" aria-pressed="true">Food and amounts</button><button type="button" data-say="kcal" aria-pressed="false">Food and calories</button></div>
+          <pre data-said="food">set_meal_items(
+  id: 412, claim: "clm_7Gd2",
+  items: [
+    {food: "dish:roti", count: 2, unit: "piece",
+     confidence: "low"},
+    {name: "dal tadka", count: 1, unit: "katori",
+     confidence: "high"}
+  ])</pre>
+          <pre data-said="kcal" hidden>set_meal_items(
+  id: 412, claim: "clm_7Gd2",
+  items: [
+    {food: "dish:roti", count: 2, unit: "piece",
+     confidence: "low", <mark>kcal: 240</mark>}
+  ])</pre>
+        </div>
+        <div class="answer" aria-live="polite">
+          <p class="from">Katori answers</p>
+          <div data-reply="food"><p class="big">374 kcal, 15.6 g protein.</p><p>Roti: 2 pieces, 80 g, because this kitchen’s roti is 40 g. Dal tadka: 1 katori, 150 g. Vitamin D and B12: unknown in the dal.</p></div>
+          <div data-reply="kcal" hidden><p class="big">“Nutrient numbers aren’t accepted. Send food and grams.”</p><p>Nothing was saved. The same goes for calories hidden in a note.</p></div>
+        </div>
+      </div>
+      <div class="tools">
+        <div><h3>Can read</h3><p><code>day</code> <code>range_summary</code> <code>list_meals</code> <code>get_meal</code> <code>pending_meals</code> <code>lookup_food</code> <code>profile</code> <code>changes</code></p></div>
+        <div><h3>Can analyse meals</h3><p><code>take_meal</code> <code>set_meal_items</code> <code>suggest</code> <code>undo</code></p></div>
+        <div><h3>Can do everything</h3><p><code>log_meal</code> <code>log_weight</code> <code>set_profile</code></p></div>
+      </div>
+      <p class="fine">Each kind of key can also do what the ones before it can. Keys are shown once and can be revoked one by one.</p>
+    </section>
+
+    <section class="install" id="install" aria-labelledby="install-title">
+      <h2 id="install-title">Set the table.</h2>
+      <ol>
+        <li><div><h3>Start it on your server</h3><p>Any machine at home with Docker. Set your time zone in <code>.env</code> first, because it decides which day a meal belongs to.</p></div>
+          <div class="code"><pre>git clone https://github.com/OpenVibes/katori
+cd katori/server
+cp .env.example .env
+docker compose up -d --build</pre><button type="button" class="copy" aria-label="Copy the server commands">Copy</button></div></li>
+        <li><div><h3>Make your account</h3><p>Open it in a browser. The first account closes the door behind it: one person per server.</p></div>
+          <div class="code"><pre>http://&lt;server&gt;:8670/app/</pre><button type="button" class="copy" aria-label="Copy the address">Copy</button></div></li>
+        <li><div><h3>Hand the photos to someone</h3><p>Make a key under Settings, AI access. This line is for Claude Code. Or point Katori at Ollama and a model that can see, and skip the agent.</p></div>
+          <div class="code"><pre>claude mcp add --transport http katori http://&lt;server&gt;:8670/mcp <span>--header</span> "Authorization: Bearer &lt;key&gt;"</pre><button type="button" class="copy" aria-label="Copy the Claude Code command">Copy</button></div></li>
+        <li><div><h3>Take it to the table</h3><p>The Android app opens on the camera. It talks to your server and to nothing else. Android 10 or newer.</p></div>
+          <div class="apk"><a class="btn" href="https://github.com/OpenVibes/katori/releases/latest/download/Katori-android.apk">Download the APK</a></div></li>
+      </ol>
+    </section>
+
+    <section class="facts" aria-labelledby="facts-title">
+      <h2 id="facts-title">Read the label first.</h2>
+      <dl>
+        <div><dt>What it needs</dt><dd>Docker, and a private network such as Tailscale. It speaks plain HTTP, so keep it off the open internet.</dd></div>
+        <div><dt>What isn’t there</dt><dd>No iPhone app; the web app works in a phone’s browser. No exercise log, no second person, no sharing.</dd></div>
+        <div><dt>What leaves the house</dt><dd>The photo, to your agent’s provider, unless you choose “Only my server”. A barcode’s digits, to Open Food Facts. No telemetry.</dd></div>
+        <div><dt>Where the numbers come from</dt><dd>USDA FoodData Central and about 200 recipes of our own. Packets come from Open Food Facts.</dd></div>
+      </dl>
+      <p class="fine">These are estimates, not medical advice.</p>
+    </section>
+
+    <section class="end" aria-labelledby="end-title">
+      <div class="end-stage"><img src="assets/still/end.webp" width="1600" height="1100" loading="lazy" alt="The empty steel plate, shining, with the day’s protein still marked on its rim."></div>
+      <div class="end-words"><h2 id="end-title">So, what’s for dinner?</h2><div class="go"><a class="btn" href="#install">Install it</a><a class="quiet" href="https://github.com/OpenVibes/katori">Source on GitHub</a></div></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Katori is MIT licensed and part of <a href="https://github.com/OpenVibes">OpenVibes</a>. It is not affiliated with the companies behind Claude or Tailscale, nor with USDA or Open Food Facts.</p>
+    <p>Photos in the screenshots, from Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Darjeeling,_India,_Indian_Thali_meal.jpg">Indian Thali meal</a> by Vyacheslav Argenberg, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Durvillaea_poha-2.jpg">Durvillaea poha</a> by John Barkla, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Chai_and_Poha_(49790581431).jpg">Chai and Poha</a> by Ajay Suresh, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>. All made smaller. Packet data: <a href="https://world.openfoodfacts.org">Open Food Facts</a>, Open Database License.</p>
+  </footer>
+
+  <dialog class="sheet" aria-labelledby="sheet-title">
+    <div class="cover" aria-hidden="true"></div>
+    <div class="inside"><header><h3 id="sheet-title" tabindex="-1"></h3><div class="turn"><button type="button" data-prev aria-label="Bowl before">←</button><button type="button" data-following aria-label="Next bowl">→</button><button type="button" data-close aria-label="Close">×</button></div></header><div class="body"></div></div>
+  </dialog>
+</body>
+</html>

@@ -19,6 +19,7 @@ from PIL import Image
 
 from katori import cli, routes, words
 from katori.config import REPO_DATA
+from katori.db import DB
 from katori.nutrients import mentions_amount
 from katori.tables import read
 from katori.worker import Workers
@@ -319,3 +320,10 @@ def test_a_stream_ends_with_its_token(live, monkeypatch, how):
     if how != "quiet":
         httpx.post(f"{api}/water", headers=s.session, json={"ml": 250})
     assert ended.wait(5) and len(got) == 1 and "hello" in got[0]
+
+
+def test_only_the_owner_of_the_folder_can_read_the_database(tmp_path):
+    path = tmp_path / "katori.sqlite"
+    path.touch(0o644)                   # as the first version left it
+    DB(path).x("INSERT INTO meta(key,value) VALUES('x','1')")
+    assert {f.stat().st_mode & 0o777 for f in tmp_path.glob("katori.sqlite*")} == {0o600}

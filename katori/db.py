@@ -4,9 +4,10 @@
 from __future__ import annotations
 
 import json
+import os
 import sqlite3
 import threading
-from contextlib import contextmanager
+from contextlib import contextmanager, suppress
 from pathlib import Path
 from typing import Any, Callable, Iterator
 
@@ -202,6 +203,8 @@ class DB:
         self._local = threading.local()
         self.rollbacks = 0                          # a cache keyed by the change counter must also watch this
         c = sqlite3.connect(self.path, timeout=30)
+        with suppress(OSError):                     # some mounts know no owners
+            os.chmod(self.path, 0o600)              # it holds password hashes; the files beside it copy this
         c.execute("PRAGMA journal_mode=WAL")
         c.executescript(SCHEMA)
         c.executescript(OUTBOX_SCHEMA)
