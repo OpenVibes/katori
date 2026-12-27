@@ -8,10 +8,11 @@ from datetime import date, datetime, timedelta
 from typing import Callable
 from zoneinfo import ZoneInfo
 
+from . import timewords
 from .db import Invalid
 
 DAY = 86400
-PHRASES = "today, yesterday, last 7 days, this week, this month"
+PHRASES = "today, yesterday, last 7 days, last 24 hours, this week, last week, this month, last month"
 
 
 class Clock:
@@ -63,37 +64,39 @@ class Clock:
         except ValueError:
             raise Invalid(f"'{value}' isn't a date like 2026-12-25.") from None
 
-    def _phrase(self, value: str) -> tuple[date, date] | None:
-        t, v = self.today(), re.sub(r"[\s_]+", " ", value.strip().lower())
-        return {"today": (t, t), "yesterday": (t - timedelta(days=1),) * 2, "last 7 days": (t - timedelta(days=6), t),
-                "this week": (t - timedelta(days=t.weekday()), t), "this month": (t.replace(day=1), t)}.get(v)
+    def _katori_phrase(self, value: str | None) -> tuple[date, date] | None:
+        if not value or not str(value).strip():
+            return None
+        t, v = self.today(), re.sub(r"[\s_]+", " ", str(value).strip().lower())
+        return {"this week": (t - timedelta(days=t.weekday()), t), "this month": (t.replace(day=1), t)}.get(v)
+
+    def _tw(self, start: str | None, end: str | None) -> tuple[float | None, float | None]:
+        try:
+            return timewords.span(start, end, self.tz, self.now())
+        except timewords.BadTime as e:
+            if "after" in str(e):
+                raise Invalid(str(e)) from None
+            raise Invalid(f"That isn't a date or time: {e}") from None
 
     def span(self, start: str | None, end: str | None) -> tuple[float | None, float | None]:
         """`from` and `to` as UTC seconds, the end not included. A phrase in `from` alone sets both ends."""
+        pa, pb = self._katori_phrase(start), self._katori_phrase(end)
+        if pa is None and pb is None:
+            return self._tw(start, end)
         a = b = None
-        if start:
-            p = self._phrase(start)
-            a = self.start_of(p[0]) if p else self._edge(start, False)
-            if p and not end:
-                b = self.start_of(p[1] + timedelta(days=1))
-        if end:
-            p = self._phrase(end)
-            b = self.start_of(p[1] + timedelta(days=1)) if p else self._edge(end, True)
-        if a is not None and b is not None and a > b:
+        if pa is not None:
+            a = self.start_of(pa[0])
+            if not (end and str(end).strip()):
+                b = self.start_of(pa[1] + timedelta(days=1))
+        elif start and str(start).strip():
+            a, _ = self._tw(start, None)
+        if pb is not None:
+            b = self.start_of(pb[1] + timedelta(days=1))
+        elif end and str(end).strip():
+            _, b = self._tw(None, end)
+        if a is not None and b is not None and a >= b:
             raise Invalid("`from` is after `to`.")
         return a, b
-
-    def _edge(self, value: str, end: bool) -> float:
-        try:
-            d = date.fromisoformat(value.strip())
-            self._likely(d)
-            return self.start_of(d + timedelta(days=1)) if end else self.start_of(d)
-        except ValueError:
-            pass
-        try:
-            return self.parse(value) + (1 if end else 0)
-        except Invalid:
-            raise Invalid(f"'{value}' isn't a date, a time or one of: {PHRASES}.") from None
 
     def days(self, start: str | None, end: str | None, longest: int = 366) -> tuple[date, date]:
         """Whole days, both included; nothing given = the last 7 days."""

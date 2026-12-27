@@ -69,7 +69,7 @@ class Log:
                 "actor": {"type": a["type"], "name": a["name"], "via": a["via"]}, "summary": a["summary"],
                 "can_undo": self._blocked(self._members(a)) is None, "undone": a["undone_by"] is not None}
 
-    def list(self, start: str | None = None, end: str | None = None, kinds: str | None = None, actor: str | None = None,
+    def list(self, start: str | None = None, end: str | None = None, kinds: str | list[str] | None = None, actor: str | None = None,
              limit: int = 50, cursor: str | None = None) -> dict[str, Any]:
         a, b = self.core.clock.span(start, end)
         sql, args = "SELECT * FROM activity WHERE 1=1", []
@@ -78,9 +78,11 @@ class Log:
         if b is not None:
             sql, args = sql + " AND at<?", args + [b]
         if kinds:
-            names = [k if k.startswith("katori.") else f"katori.{k}" for k in (x.strip() for x in kinds.split(",")) if k]
-            sql += " AND (" + " OR ".join(["kind=? OR kind LIKE ?"] * len(names)) + ")"
-            args += [x for k in names for x in (k, k + ".%")]
+            raw = kinds.split(",") if isinstance(kinds, str) else kinds
+            names = [k if k.startswith("katori.") else f"katori.{k}" for k in (x.strip() for x in raw) if k]
+            if names:
+                sql += " AND (" + " OR ".join(["kind=? OR kind LIKE ?"] * len(names)) + ")"
+                args += [x for k in names for x in (k, k + ".%")]
         if actor:
             sql, args = sql + " AND (type=? OR name=? COLLATE NOCASE)", args + [actor, actor]
         page = self.core.page(sql, args, "at", limit, cursor)

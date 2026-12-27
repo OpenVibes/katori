@@ -89,6 +89,8 @@ claude mcp add --transport http katori http://<server>:8670/mcp --header "Author
 
 An answer is food and amounts. One with calories in it is refused: "Nutrient numbers aren't accepted. Send food and grams."
 
+Time ranges (`from`, `to`, `by`) and the `changes` feed follow [`docs/CHANGES.md`](docs/CHANGES.md), supporting dates, date-times, and words such as `yesterday`, `last 7 days`, `last 24 hours`, `last week` and `last month` over both REST and MCP (with `limit` up to 200).
+
 To have an agent start by itself for every photo, set `KATORI_AGENT_HOOK_URL`. Section 9 of [`CONTRACT.md`](CONTRACT.md) has the task for PingBuddy.
 
 No agent? Point `KATORI_OLLAMA_URL` at [Ollama](https://ollama.com) with a model that can read images. With neither, typing and barcodes still work.
