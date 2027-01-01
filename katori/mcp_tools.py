@@ -231,10 +231,11 @@ class McpAuth:
     async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
         headers = {k.decode("latin1").lower(): v.decode("latin1") for k, v in scope.get("headers", [])}
         h = headers.get("authorization", "")
-        token = self.auth.check(h[7:].strip()) if h.lower().startswith("bearer ") else None
-        if not token or token["kind"] != "key":
+        got = self.auth.check(h[7:].strip()) if h.lower().startswith("bearer ") else None
+        if not got or got[1]["kind"] != "key":
             await JSONResponse({"detail": "Send a ktk_ key as a bearer token."}, status_code=401)(scope, receive, send)
             return
+        token = got[1]
         base = self.core.settings.public_url or f"{scope.get('scheme', 'http')}://{headers.get('host', 'localhost')}"
         reset = _caller.set((who_of(token, "mcp"), base))
         try:

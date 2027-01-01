@@ -1,8 +1,8 @@
 // Katori web app shell: auth, onboarding, top bar + mobile bottom bar, global photo drop, SSE stream, and shortcuts.
 
-import { get, post, live, setApiHooks } from "./api.js";
-import { h, btn, icon, clear, menu, $, debounce } from "./ui.js";
-import { state, loadBasics, setOnline, emit } from "./state.js";
+import { post, live, setApiHooks } from "./api.js";
+import { h, btn, icon, clear, menu, $ , debounce } from "./ui.js";
+import { state, loadBasics, setOnline, emit, may } from "./state.js";
 import { todayPage } from "./today.js";
 import { mealPage } from "./meal.js";
 import { weekPage } from "./week.js";
@@ -11,6 +11,7 @@ import { profilePage, onboardingPage } from "./profile.js";
 import { settingsPage } from "./settings.js";
 import { openAddMeal } from "./add_meal.js";
 import { openPalette } from "./palette.js";
+import { signIn, noAccess } from "./signin.js";
 
 const appRoot = document.getElementById("app");
 const NAV_ITEMS = [
@@ -37,76 +38,21 @@ setApiHooks({
   reachable: (ok) => setOnline(ok),
 });
 
-async function authPage() {
+const signOut = async () => {
+  await post("/auth/logout", {}).catch(() => {});
+  state.me = null;
+  live.stop();
+  location.hash = "#/login";
+};
+
+function authPage(wanted = "") {
   cleanup?.();
   cleanup = null;
   live.stop();
-
-  let needsOwner = false;
-  try {
-    const st = await get("/auth/state");
-    needsOwner = Boolean(st.needs_owner);
-  } catch {
-    needsOwner = false;
-  }
-
-  const nameInp = h("input.input", { type: "text", autocomplete: "name", placeholder: "Your name" });
-  const emailInp = h("input.input", { type: "email", autocomplete: "username", required: true, placeholder: "you@example.com" });
-  const passInp = h("input.input", {
-    type: "password",
-    autocomplete: needsOwner ? "new-password" : "current-password",
-    required: true,
-    minlength: 10,
-    placeholder: needsOwner ? "At least 10 characters" : "Password",
+  return signIn(appRoot, wanted, () => {
+    location.hash = "#/today";
+    return route();
   });
-  const errEl = h("p.err-text", { role: "alert" });
-  const submitBtn = h("button.btn.primary.wide", { type: "submit" }, needsOwner ? "Make account" : "Sign in");
-
-  const form = h("form.stack", {
-    onsubmit: async (e) => {
-      e.preventDefault();
-      errEl.textContent = "";
-      if (needsOwner && passInp.value.length < 10) {
-        errEl.textContent = "At least 10 characters.";
-        return;
-      }
-      submitBtn.disabled = true;
-      try {
-        const body = needsOwner
-          ? { email: emailInp.value.trim(), password: passInp.value, name: nameInp.value.trim(), client: "web" }
-          : { email: emailInp.value.trim(), password: passInp.value, client: "web" };
-        await post(needsOwner ? "/auth/register" : "/auth/login", body);
-        state.me = null;
-        location.hash = "#/today";
-        route();
-      } catch (err) {
-        errEl.textContent = err.status === 401 ? "Email or password is wrong." : err.message;
-      } finally {
-        submitBtn.disabled = false;
-      }
-    },
-  },
-    needsOwner ? h("label.field", h("span", "Name"), nameInp) : null,
-    h("label.field", h("span", "Email"), emailInp),
-    h("label.field", h("span", "Password"), passInp),
-    needsOwner ? h("p.hint", "At least 10 characters.") : null,
-    errEl,
-    submitBtn,
-  );
-
-  clear(appRoot).append(
-    h("div.auth-wrap",
-      h("div.auth-card",
-        h("div.auth-head",
-          h("img", { src: "/app/icon.svg", alt: "" }),
-          h("h1", needsOwner ? "Make your account" : "Sign in"),
-          h("p", "Snap the plate, see what's left."),
-        ),
-        form,
-      ),
-    )
-  );
-  setTimeout(() => (needsOwner ? nameInp : emailInp).focus(), 20);
 }
 
 function buildShell() {
@@ -117,22 +63,16 @@ function buildShell() {
     title: state.me?.email || "Account",
     onclick: () => menu(avBtn, [
       { label: "Profile", icon: "user", fn: () => go("#/profile") },
+      may("agents") && { label: "Agents", icon: "key", fn: () => go("#/settings/agents") },
+      state.me?.admin && { label: "People", icon: "user", fn: () => go("#/settings/people") },
+      { label: "Account", icon: "gear", fn: () => go("#/settings/account") },
       { label: "Settings", icon: "gear", fn: () => go("#/settings") },
       "-",
-      {
-        label: "Sign out",
-        icon: "out",
-        fn: async () => {
-          await post("/auth/logout", {}).catch(() => {});
-          state.me = null;
-          live.stop();
-          location.hash = "#/login";
-        },
-      },
-    ]),
+      { label: "Sign out", icon: "out", fn: signOut },
+    ].filter(Boolean)),
   }, initial);
 
-  const addBtn = btn("Add meal", () => openAddMeal(), "primary sm", "plus");
+  const addBtn = may("log") ? btn("Add meal", () => openAddMeal(), "primary sm", "plus") : null;
 
   const topbar = h("header#topbar",
     h("div.topbar-in",
@@ -179,6 +119,10 @@ async function boot() {
       );
       return;
     }
+    if (!may("see")) {
+      noAccess(appRoot, signOut);
+      return;
+    }
     buildShell();
     live.start();
     route();
@@ -189,11 +133,12 @@ async function boot() {
 async function route() {
   const rawHash = location.hash.replace(/^#/, "") || "/today";
   const [pathPart, queryPart = ""] = rawHash.split("?");
-  if (pathPart === "/login") return authPage();
+  if (pathPart.startsWith("/login")) return authPage(pathPart.split("/")[2] || "");
   if (!state.me || !$("#main")) return boot();
+  if (!may("see")) return noAccess(appRoot, signOut);
 
-  // First start onboarding when note_seen is false
-  if (state.settings && state.settings.note_seen === false && pathPart !== "/onboarding") {
+  // First start onboarding when note_seen is false (admin only, since saving note_seen is a server setting)
+  if (state.me.admin && state.settings && state.settings.note_seen === false && pathPart !== "/onboarding") {
     location.hash = "#/onboarding";
     return;
   }
@@ -225,7 +170,7 @@ async function route() {
     else if (view === "foods") teardown = await foodsPage(main, go);
     else if (view === "profile") teardown = await profilePage(main, go);
     else if (view === "onboarding") teardown = await onboardingPage(main, go);
-    else if (view === "settings") teardown = await settingsPage(main, go);
+    else if (view === "settings") teardown = await settingsPage(main, go, arg);
     else {
       clear(main).append(
         h("div.empty-box",
@@ -280,7 +225,7 @@ function hideOverlay() {
 }
 
 window.addEventListener("dragenter", (e) => {
-  if (!state.me || !e.dataTransfer?.types?.includes("Files")) return;
+  if (!state.me || !may("log") || !e.dataTransfer?.types?.includes("Files")) return;
   dragDepth++;
   if (!dropOverlay) {
     dropOverlay = h("div.drop-overlay", h("div.drop-overlay-box", "Drop a photo of your plate to add a meal"));
@@ -288,7 +233,7 @@ window.addEventListener("dragenter", (e) => {
   }
 });
 window.addEventListener("dragover", (e) => {
-  if (!state.me || !e.dataTransfer?.types?.includes("Files")) return;
+  if (!state.me || !may("log") || !e.dataTransfer?.types?.includes("Files")) return;
   e.preventDefault();
 });
 window.addEventListener("dragleave", () => {
@@ -297,7 +242,7 @@ window.addEventListener("dragleave", () => {
   if (dragDepth === 0) hideOverlay();
 });
 window.addEventListener("drop", (e) => {
-  if (!state.me || !e.dataTransfer?.files?.length) return;
+  if (!state.me || !may("log") || !e.dataTransfer?.files?.length) return;
   e.preventDefault();
   hideOverlay();
   const file = e.dataTransfer.files[0];
@@ -306,7 +251,7 @@ window.addEventListener("drop", (e) => {
 
 // ---- Global keyboard shortcuts (PRODUCT.md: A add meal, Cmd+K / Ctrl+K jump)
 window.addEventListener("keydown", (e) => {
-  if (!state.me) return;
+  if (!state.me || !may("see")) return;
   if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
     e.preventDefault();
     if (!document.querySelector("dialog[open]")) openPalette(go);
@@ -314,7 +259,7 @@ window.addEventListener("keydown", (e) => {
   }
   if (e.metaKey || e.ctrlKey || e.altKey) return;
   if (e.target.closest?.("input,textarea,select,[contenteditable]") || document.querySelector("dialog[open]")) return;
-  if (e.key.toLowerCase() === "a") {
+  if (e.key.toLowerCase() === "a" && may("log")) {
     e.preventDefault();
     openAddMeal();
   }

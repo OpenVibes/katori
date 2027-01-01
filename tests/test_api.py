@@ -14,10 +14,12 @@ from .conftest import DAL, EMAIL, MAN, PASSWORD, ROTI, jpeg
 
 def test_one_account_and_scopes(make):
     s = make(register=False)
-    assert s.get("/auth/state") == {"needs_owner": True}
+    st = s.get("/auth/state")
+    assert st["needs_owner"] is True and st["registration_open"] is True
     assert "10 characters" in s.post("/auth/register", {"email": EMAIL, "password": "short"}, status=400)["detail"]
     s.post("/auth/register", {"email": EMAIL, "password": PASSWORD, "client": "phone"})
-    s.post("/auth/register", {"email": "b@example.com", "password": PASSWORD}, status=403)
+    second = s.post("/auth/register", {"email": "b@example.com", "password": PASSWORD})
+    assert second["user"]["admin"] is False and second["user"]["features"] == []
     s.c.cookies.clear()
     s.get("/day", status=401)
     s.post("/auth/login", {"email": EMAIL, "password": PASSWORD})
@@ -217,7 +219,7 @@ def test_settings(s):
 
 
 def test_pages_and_health(s):
-    assert s.get("/health") == {"app": "katori", "version": "0.1.2", "ok": True}
+    assert s.get("/health") == {"app": "katori", "version": "0.2.0", "ok": True}
     assert s.c.get("/app/").status_code == 200 and s.c.get("/").status_code == 200 and s.c.get("/api/docs").status_code == 200
 
 

@@ -12,7 +12,7 @@ Notation: s = string, i = integer, n = number, b = boolean, ts = time, date = `2
 3. **The person's word wins.** What a person changed or confirmed, no analyser changes unless the person asks for a new analysis.
 4. **One photo, one analysis.** Only the holder of the meal's current claim can answer (section 9).
 
-One person per server: the first account closes sign-up. A second person runs a second copy with its own port and data folder.
+One shared diary per server: the first account owns the server. Anyone else can create an account too (unless `KATORI_REGISTRATION=closed`) and never gets admin rights by itself; new accounts start with nothing switched on until an admin enables `see`, `log` or `agents` under Settings → People.
 
 ## 2. Settings (environment)
 | Variable | Default | |
@@ -24,6 +24,8 @@ One person per server: the first account closes sign-up. A second person runs a 
 | `KATORI_TZ` | `UTC` | decides which day a meal belongs to |
 | `KATORI_PUBLIC_URL` | empty | used in photo links for agents; empty = the address the agent called |
 | `KATORI_SESSION_DAYS` | `30` | sliding |
+| `KATORI_REGISTRATION` | `open` | `closed` stops new accounts, also by single sign-on |
+| `SSO_URL` · `SSO_CLIENT_ID` · `SSO_CLIENT_SECRET` · `SSO_NAME` | empty · `katori` · empty · `single sign-on` | optional OpenID Connect single sign-on |
 | `KATORI_OLLAMA_URL` | `http://127.0.0.1:11434` | empty = no local model |
 | `KATORI_LOCAL_MODEL` | `qwen3.5:9b` | must read images |
 | `KATORI_LOCAL_TIMEOUT_S` | `180` | one try, loading the model included |
@@ -36,15 +38,17 @@ One person per server: the first account closes sign-up. A second person runs a 
 | `KATORI_FAKE_ANALYSER` | `off` | demo and tests only (section 14) |
 
 ## 3. Signing in
-`Authorization: Bearer <token>`. A **session** `kts_…` comes from login or register. A browser gets it as the HttpOnly, SameSite=Strict cookie `kts` and sends `X-Katori: 1` with every change (login and register work without it); only a `Bearer` token makes the header unnecessary. A **key** `ktk_…` is made by a signed-in person and shown once. Only hashes are stored; passwords use scrypt, **at least 10 characters** (every client shows this number).
+`Authorization: Bearer <token>`. A **session** `kts_…` comes from login, register or single sign-on. A browser gets it as the HttpOnly, SameSite=Strict cookie `kts` and sends `X-Katori: 1` with every change (login, register, `/auth/sso/connect` and `/auth/sso/finish` work without it); only a `Bearer` token makes the header unnecessary. A **key** `ktk_…` is made by a signed-in person and shown once. Only hashes are stored; passwords use scrypt, **at least 10 characters** (every client shows this number).
+
+`GET /auth/state` returns `needs_owner`, `registration_open`, `approval` and `sso`. Each user object includes `role`, `admin`, `status`, `features`, `sso` and `has_password`. Admins manage accounts through `/users/**` and `PUT /signup`; server-wide `PATCH /settings` requires an admin. Users without `see` get 403 on diary routes and photo reads without a valid signed link; users without `log` get 403 on writes; users without `agents` get 403 on `/keys/**` and their agent keys stop working.
 
 | Mark | Who | Can |
 |---|---|---|
 | P | anyone | public |
-| R | `read` keys and up | read everything, except photos in local mode (section 9) |
-| A | `analyse` keys and up | also take meals, answer them, add suggestions, undo its own changes |
-| F | `full` keys and the person | also log, correct, delete, weight, profile, undo anything |
-| S | the person's session only | settings, keys, password, own nutrient numbers, delete forever |
+| R | `read` keys and up (with `see`) | read everything, except photos in local mode (section 9) |
+| A | `analyse` keys and up (with `log`) | also take meals, answer them, add suggestions, undo its own changes |
+| F | `full` keys and the person (with `log`) | also log, correct, delete, weight, profile, undo anything |
+| S | the person's session only | keys, password, own SSO disconnect, delete forever (plus admin for `PATCH /settings`, `/users/**`, `PUT /signup`) |
 
 Errors are `{"detail": "a sentence for a person"}`, sometimes with `"code"` (listed where it matters): 400 bad value, 401 not signed in, 403 wrong scope or missing `X-Katori`, 404 not found, 409 not possible in this state, 413 too large, 415 wrong file type or not a readable picture, 422 wrong shape, 429 too many (`Retry-After` in seconds), 503 an outside service didn't answer.
 
@@ -54,7 +58,7 @@ Every answer to a change that can be undone carries the header `X-Change-Id`, th
 
  `?dry=1` on `PATCH /profile` and `POST /foods` answers with the result and saves nothing (for live previews).
 
-Limits: 10 failed logins per 15 minutes from one address (one account per server, so nobody else's tries lock the owner out); 60 new meals an hour per token; JSON bodies 256 KB; photo 15 MB and 40 megapixels (read from the header, before decoding: 413).
+Limits: 10 failed logins per 15 minutes from one address and email; 60 new meals an hour per token; JSON bodies 256 KB; photo 15 MB and 40 megapixels (read from the header, before decoding: 413).
 
 ## 4. Times, lists and changes
 - Stored in UTC, sent as ISO 8601 with the offset of `KATORI_TZ`: `2026-12-25T13:05:00+05:30`. A time sent without an offset is in `KATORI_TZ`. Years before 1900 and after 2200 are a 400. A meal's `day` is the local date of `eaten_at`; days run from midnight to midnight.

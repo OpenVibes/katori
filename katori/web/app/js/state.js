@@ -43,14 +43,17 @@ export function storageKey(suffix) {
   return `katori:${state.instanceId}:${state.me.id}:${suffix}`;
 }
 
+export const may = (feature) => Boolean(state.me?.admin || state.me?.features?.includes(feature));
+
 export async function loadBasics() {
-  const [meRes, settingsRes, profRes] = await Promise.all([
-    get("/auth/me"),
+  const meRes = await get("/auth/me");
+  state.me = meRes.user;
+  state.instanceId = meRes.instance_id || null;
+  if (!may("see")) return state;
+  const [settingsRes, profRes] = await Promise.all([
     get("/settings"),
     get("/profile"),
   ]);
-  state.me = meRes.user;
-  state.instanceId = meRes.instance_id || null;
   state.settings = settingsRes;
   state.profile = profRes.profile;
   state.targets = profRes.targets || [];

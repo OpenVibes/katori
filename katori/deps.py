@@ -21,9 +21,10 @@ def raw_token(request: Request) -> str | None:
 def caller(request: Request) -> Who | None:
     cached = getattr(request.state, "who", None)
     if cached is None:
-        token = request.app.state.auth.check(raw_token(request))
-        request.state.token = token
-        cached = request.state.who = who_of(token) if token else None
+        got = request.app.state.auth.check(raw_token(request))
+        request.state.user = got[0] if got else None
+        request.state.token = got[1] if got else None
+        cached = request.state.who = who_of(got[1]) if got else None
     return cached
 
 

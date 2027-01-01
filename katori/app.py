@@ -15,15 +15,17 @@ from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException as StarletteHTTPException
 from starlette.routing import Mount, Route
 
-from . import __version__
+from . import __version__, access, people_routes
 from .auth import Auth
 from .config import Settings
 from .core import Core
 from .db import DB, AppError
+from .deps import COOKIE
+from .gate import Gate
 from .guard import Guard
 from .mcp_tools import create_mcp
 from .routes import router
-from .routes_auth import router as auth_router
+from .routes_auth import person, router as auth_router, single_sign_on
 from .routes_meals import router as meals_router
 from .shapes import sentence
 from .tables import FoodFileError, load
@@ -71,7 +73,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     db = DB(settings.data / "katori.sqlite")
     core = Core(settings, db)
     _load_foods(core)
-    auth = Auth(db, settings.session_days, core.clock.iso, core.new_links)
+    auth = Auth(db, settings.session_days, core.clock.iso, core.new_links, settings.registration)
     managers, mcp_asgi = create_mcp(core, auth)
 
     @asynccontextmanager
@@ -90,8 +92,12 @@ def create_app(settings: Settings | None = None) -> FastAPI:
 
     app = FastAPI(title="Katori", version=__version__, docs_url="/api/docs", redoc_url=None,
                   openapi_url="/api/openapi.json", lifespan=lifespan)
-    app.state.settings, app.state.core, app.state.auth = settings, core, auth
+    app.state.settings, app.state.core, app.state.auth, app.state.db = settings, core, auth, db
+    people = app.state.people = auth.people
+    app.state.sso = single_sign_on(app)
     app.include_router(auth_router)
+    app.include_router(people_routes.router(people, person, auth.set_password))
+    app.include_router(app.state.sso.router())
     app.include_router(meals_router)
     app.include_router(router)
 
@@ -118,6 +124,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                             headers=getattr(e, "headers", None))
 
     app.add_middleware(Guard, fastapi_app=app)
+    app.add_middleware(Gate, people=people, check=app.state.auth.check, cookie=COOKIE, rules=access.RULES, tools=access.TOOLS, streams=access.STREAMS)
 
     @app.middleware("http")
     async def _headers(request: Request, call_next):  # type: ignore[no-untyped-def]

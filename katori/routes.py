@@ -125,9 +125,27 @@ def suggest(body: SuggestionIn, who: Analyser, core: C) -> dict[str, Any]:
     return core.journal.suggest(who, body.text, [f.model_dump() for f in body.foods], body.day)
 
 
-@router.delete("/{table}/{rid}")
-def delete_entry(table: Literal["weights", "water", "favourites", "suggestions"], rid: int, who: Full, core: C) -> dict[str, Any]:
-    core.journal.delete(who, {"weights": "weight", "water": "water", "favourites": "favourite", "suggestions": "suggestion"}[table], rid)
+@router.delete("/weights/{rid}")
+def delete_weight(rid: int, who: Full, core: C) -> dict[str, Any]:
+    core.journal.delete(who, "weight", rid)
+    return {"ok": True}
+
+
+@router.delete("/water/{rid}")
+def delete_water(rid: int, who: Full, core: C) -> dict[str, Any]:
+    core.journal.delete(who, "water", rid)
+    return {"ok": True}
+
+
+@router.delete("/favourites/{rid}")
+def delete_favourite(rid: int, who: Full, core: C) -> dict[str, Any]:
+    core.journal.delete(who, "favourite", rid)
+    return {"ok": True}
+
+
+@router.delete("/suggestions/{rid}")
+def delete_suggestion(rid: int, who: Full, core: C) -> dict[str, Any]:
+    core.journal.delete(who, "suggestion", rid)
     return {"ok": True}
 
 

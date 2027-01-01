@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "katori"
-version = "0.1.2"
+version = "0.2.0"
 description = "Katori: snap the plate, see what's left. A self-hosted food diary for you and your agents."
 readme = "README.md"
 license = { text = "MIT" }
@@ -35,3 +35,4 @@ katori = ["web/*", "web/**/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["tests"]

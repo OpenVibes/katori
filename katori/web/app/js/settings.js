@@ -3,7 +3,8 @@
 import { get, post, patch, del } from "./api.js";
 import { h, btn, icon, dialog, confirmBox, clear, toast, fail, copy } from "./ui.js";
 import { scopeLabel, actorLabel, dayLabel, clockTime, SLOT_LABEL } from "./fmt.js";
-import { state, refreshSettings, undoChange, notifyChange, emit } from "./state.js";
+import { state, refreshSettings, undoChange, notifyChange, emit, may } from "./state.js";
+import { acc } from "./signin.js";
 
 const ANALYSIS_MODES = [
   ["agent_then_local", "An agent, then my server", "Asks your agent first, then falls back to the model on this server."],
@@ -11,7 +12,7 @@ const ANALYSIS_MODES = [
   ["local", "Only my server", "Uses the local model only. No photo leaves this server."],
 ];
 
-export async function settingsPage(main, go) {
+export async function settingsPage(main, go, requestedTab = "") {
   let alive = true;
   let keys = [];
   let changes = [];
@@ -20,12 +21,20 @@ export async function settingsPage(main, go) {
   let activityTab = "changes";
   let kindFilter = "";
 
+  const tabs = [
+    ["diary", "Diary"],
+    may("agents") && ["agents", "Agents"],
+    ["account", "Account"],
+    state.me?.admin && ["people", "People"],
+  ].filter(Boolean);
+  const tab = tabs.some(([k]) => k === requestedTab) ? requestedTab : "diary";
+
   async function loadAll() {
     const [kRes, cRes, tRes] = await Promise.all([
-      get("/keys").catch(() => ({ keys: [] })),
-      get(`/changes?limit=12${kindFilter ? "&kinds=" + encodeURIComponent(kindFilter) : ""}`).catch(() => ({ changes: [], next_cursor: null })),
-      get("/meals?deleted=1&limit=50").catch(() => ({ meals: [] })),
-      refreshSettings().catch(() => state.settings),
+      may("agents") ? get("/keys").catch(() => ({ keys: [] })) : { keys: [] },
+      may("see") ? get(`/changes?limit=12${kindFilter ? "&kinds=" + encodeURIComponent(kindFilter) : ""}`).catch(() => ({ changes: [], next_cursor: null })) : { changes: [], next_cursor: null },
+      may("log") ? get("/meals?deleted=1&limit=50").catch(() => ({ meals: [] })) : { meals: [] },
+      may("see") ? refreshSettings().catch(() => state.settings) : state.settings,
     ]);
     if (!alive) return;
     keys = kRes.keys || [];
@@ -271,7 +280,7 @@ export async function settingsPage(main, go) {
                     h("strong", c.title || c.object),
                     h("div.hint", `${c.summary || c.kind} · ${actorLabel(c.actor)} · ${clockTime(c.at, tz)}${c.undone ? " · undone" : ""}`),
                   ),
-                  c.can_undo && !c.undone
+                  c.can_undo && !c.undone && may("log")
                     ? btn("Undo", async () => { await undoChange(c.id); loadAll(); }, "ghost sm", "undo")
                     : null,
                 )
@@ -321,11 +330,11 @@ export async function settingsPage(main, go) {
             "aria-pressed": String(activityTab === "changes"),
             onclick: () => { activityTab = "changes"; draw(); },
           }, "What changed"),
-          h("button.seg-btn", {
+          may("log") ? h("button.seg-btn", {
             type: "button",
             "aria-pressed": String(activityTab === "trash"),
             onclick: () => { activityTab = "trash"; draw(); },
-          }, `Trash${trash.length ? ` (${trash.length})` : ""}`),
+          }, `Trash${trash.length ? ` (${trash.length})` : ""}`) : null,
         ),
         activityTab === "changes" ? filterSel : null,
       ),
@@ -335,11 +344,18 @@ export async function settingsPage(main, go) {
 
   function renderAccountSection() {
     const nameInp = h("input.input", { type: "text", value: state.me?.name || "", required: true });
-    const curPass = h("input.input", { type: "password", autocomplete: "current-password", required: true });
+    const hasPw = state.me?.has_password !== false;
+    const curPass = h("input.input", { type: "password", autocomplete: "current-password", required: hasPw });
     const newPass = h("input.input", { type: "password", autocomplete: "new-password", required: true, minlength: 10 });
-
-    return h("section.panel.stack",
+    const ssoBox = h("div");
+    const reloadAccount = async () => {
+      const r = await get("/auth/me");
+      state.me = r.user;
+      draw();
+    };
+    const panel = h("section.panel.stack",
       h("h2.sec-title", "Account"),
+      h("p.hint", (state.me?.email || "") + (state.me?.admin ? " · you may do everything on this server" : "")),
       h("form.row-wrap", {
         onsubmit: async (e) => {
           e.preventDefault();
@@ -354,25 +370,32 @@ export async function settingsPage(main, go) {
         h("label.field.grow", h("span", "Name"), nameInp),
         h("button.btn", { type: "submit", style: { alignSelf: "flex-end" } }, "Save"),
       ),
+      ssoBox,
       h("form.stack-sm", {
         onsubmit: async (e) => {
           e.preventDefault();
           if (newPass.value.length < 10) { toast("At least 10 characters.", { bad: true }); return; }
           try {
-            await post("/auth/password", { current: curPass.value, new: newPass.value });
+            await post("/auth/password", { current: hasPw ? curPass.value : "", new: newPass.value });
             curPass.value = "";
             newPass.value = "";
-            toast("Password updated. Other sessions signed out.");
+            toast(hasPw ? "Password updated. Other sessions signed out." : "Password saved. You can sign in with your email now.");
+            await reloadAccount();
           } catch (err) { fail(err); }
         },
       },
-        h("strong", "Change password"),
-        h("div.form-grid",
-          h("label.field", h("span", "Current password"), curPass),
-          h("label.field", h("span", "New password"), newPass),
-        ),
+        h("strong", hasPw ? "Change password" : "Set a password"),
+        hasPw
+          ? h("div.form-grid",
+              h("label.field", h("span", "Current password"), curPass),
+              h("label.field", h("span", "New password"), newPass),
+            )
+          : h("div.stack-sm",
+              h("p.hint", "None yet: you sign in with single sign-on. Set one to sign in with your email too."),
+              h("label.field", h("span", "New password"), newPass),
+            ),
         h("p.hint", "At least 10 characters."),
-        h("div", h("button.btn", { type: "submit" }, "Change password")),
+        h("div", h("button.btn", { type: "submit" }, hasPw ? "Change password" : "Set a password")),
       ),
       h("div.between", { style: { paddingTop: "12px", borderTop: "1px solid var(--line)", flexWrap: "wrap" } },
         h("div",
@@ -390,19 +413,46 @@ export async function settingsPage(main, go) {
         }, "danger-outline sm"),
       ),
     );
+    (async () => {
+      const st = await get("/auth/state").catch(() => ({}));
+      if (!alive || (!st.sso && !state.me?.sso)) return;
+      const inner = h("div");
+      ssoBox.append(h("div.stack-sm", h("strong", "Single sign-on"), inner));
+      await acc.signOn(inner, state.me, { back: "/app/#/settings/account", changed: reloadAccount });
+    })();
+    return panel;
+  }
+
+  function renderPeopleSection() {
+    const inner = h("div");
+    acc.people(inner, state.me).catch((err) => { inner.replaceChildren(h("p.err-text", err.message)); });
+    return h("section.panel.stack", h("h2.sec-title", "People"), inner);
   }
 
   function draw() {
     if (!alive) return;
+    const nav = h("nav.tabs", { role: "tablist", "aria-label": "Settings" }, tabs.map(([k, label]) =>
+      h("a.tab", {
+        href: k === "diary" ? "#/settings" : `#/settings/${k}`,
+        role: "tab",
+        "aria-selected": String(k === tab),
+      }, label)
+    ));
+    let body;
+    if (tab === "agents") body = renderKeysSection();
+    else if (tab === "account") body = renderAccountSection();
+    else if (tab === "people") body = renderPeopleSection();
+    else body = h("div.stack",
+      state.me?.admin ? renderPhotoSection() : null,
+      state.me?.admin ? renderRemindersSection() : null,
+      renderActivitySection(),
+    );
     clear(main).append(
       h("div.onboard-wrap.stack",
         !state.online ? h("div.offline-bar", icon("wifiOff"), "Can't reach the server. Trying again…") : null,
         h("h1.page-title", "Settings"),
-        renderPhotoSection(),
-        renderKeysSection(),
-        renderRemindersSection(),
-        renderActivitySection(),
-        renderAccountSection(),
+        nav,
+        body,
       )
     );
   }
@@ -413,6 +463,10 @@ export async function settingsPage(main, go) {
       h("div.panel", h("div.skel", { style: { height: "160px", width: "100%" } })),
     )
   );
-  await loadAll();
+  if (tab === "people" || tab === "account") {
+    draw();
+  } else {
+    await loadAll();
+  }
   return () => { alive = false; };
 }

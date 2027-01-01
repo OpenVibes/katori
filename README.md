@@ -66,13 +66,27 @@ Open `http://127.0.0.1:8671/app/` and sign in with the name and password it prin
    ```bash
    docker compose up -d --build
    ```
-3. Open `http://<server>:8670/app/` and make your account. That closes sign-up: one person per server.
+3. Open `http://<server>:8670/app/` and make your account. **The first account is the admin's.** Anyone else can make an account too; new accounts start with nothing switched on until an admin lets them in under Settings → People.
 
-The database and the photos live in the volume `katori_data`. `katori create-key --scope analyse` and `katori reset-password` work inside the container.
+The database and the photos live in the volume `katori_data`. `katori admin`, `katori create-key --scope analyse` and `katori reset-password` work inside the container.
 
 **From another computer:** `server/deploy.sh my-server` copies the project over SSH, builds, runs the tests in the image and only then restarts. It sends your `server/.env` along.
 
 **Without Docker:** `KATORI_DATA=~/katori-data .venv/bin/katori serve`. `KATORI_DATA` is needed there, because the default is `/data`.
+
+## Accounts
+
+- The first account is the admin (owner). Sign in and Create account both stay on the front page, and a new account never gets admin rights by itself.
+- Katori holds one shared diary. Because it is health data, new people start with **nothing** switched on. Under **Settings → People** an admin chooses what each person may use (**See the diary**, **Write in the diary**, **Agent keys**), makes somebody an admin, gives out a new password, or switches an account off. The server refuses what is switched off, in the web app and for that person's agent keys.
+- **Single sign-on** works with any OpenID Connect server such as Latchwell. People are recognised by that server's own id for them, never by their email alone: if an account with the same email already exists here, its password is asked once to connect the two. Passwords keep working beside it. The callback address is `http://<server>:8670/api/v1/auth/sso/callback`.
+
+From the server:
+
+```bash
+docker compose -f server/docker-compose.yml exec api katori admin list
+docker compose -f server/docker-compose.yml exec api katori admin give mira@example.com
+docker compose -f server/docker-compose.yml exec api katori admin password mira@example.com
+```
 
 ## Connect an agent
 
@@ -110,6 +124,9 @@ All optional, in `server/.env`. The full list is in section 2 of [`CONTRACT.md`]
 | `KATORI_AGENT_HOOK_URL`, `KATORI_AGENT_HOOK_TOKEN` | empty | called for each new photo |
 | `KATORI_AGENT_WAIT_S` | `90` | how long an agent has before the local model takes over |
 | `KATORI_BARCODES` | `on` | look packets up at Open Food Facts |
+| `KATORI_REGISTRATION` | `open` | `closed` stops new accounts, including by single sign-on |
+| `SSO_URL` | empty | OpenID Connect server address; shows "Continue with single sign-on" |
+| `SSO_CLIENT_ID`, `SSO_CLIENT_SECRET`, `SSO_NAME` | `katori`, empty, `single sign-on` | client settings and button label for single sign-on |
 | `NOTIFY_URL`, `NOTIFY_KEY` | empty | alerts to Pingdesk; both are needed |
 
 ## How a meal is analysed

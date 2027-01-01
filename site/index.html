@@ -212,7 +212,7 @@
 cd katori/server
 cp .env.example .env
 docker compose up -d --build</pre><button type="button" class="copy" aria-label="Copy the server commands">Copy</button></div></li>
-        <li><div><h3>Make your account</h3><p>Open it in a browser. The first account closes the door behind it: one person per server.</p></div>
+        <li><div><h3>Make your account</h3><p>Open it in a browser. The first account owns the server; anyone else starts with nothing until you let them in under Settings, People.</p></div>
           <div class="code"><pre>http://&lt;server&gt;:8670/app/</pre><button type="button" class="copy" aria-label="Copy the address">Copy</button></div></li>
         <li><div><h3>Hand the photos to someone</h3><p>Make a key under Settings, AI access. This line is for Claude Code. Or point Katori at Ollama and a model that can see, and skip the agent.</p></div>
           <div class="code"><pre>claude mcp add --transport http katori http://&lt;server&gt;:8670/mcp <span>--header</span> "Authorization: Bearer &lt;key&gt;"</pre><button type="button" class="copy" aria-label="Copy the Claude Code command">Copy</button></div></li>

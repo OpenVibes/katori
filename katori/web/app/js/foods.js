@@ -3,7 +3,7 @@
 import { get, post, put, del } from "./api.js";
 import { h, btn, icon, dialog, confirmBox, clear, fail, debounce, uuid } from "./ui.js";
 import { NUTRIENTS, ALL_UNITS, num, formatNutrient, kcalText, proteinText } from "./fmt.js";
-import { state, notifyChange, emit, onState } from "./state.js";
+import { state, notifyChange, emit, onState, may } from "./state.js";
 import { openNewFoodModal, openMakeVersionModal } from "./food_form.js";
 
 function openPortionEditor(portion, onSaved) {
@@ -76,10 +76,10 @@ export async function foodsPage(main, go) {
         contentWrap.replaceChildren(
           h("div.empty-box",
             h("p", `No food called '${query}'.`),
-            btn("Make it a food", () => openNewFoodModal({
+            may("log") ? btn("Make it a food", () => openNewFoodModal({
               initialName: query,
               onCreated: (created) => go(`#/foods/${encodeURIComponent(created.id)}`),
-            }), "primary"),
+            }), "primary") : null,
           )
         );
         return;
@@ -111,16 +111,16 @@ export async function foodsPage(main, go) {
               h("button.btn.subtle.grow", {
                 type: "button",
                 style: { justifyContent: "flex-start", paddingLeft: "4px", color: "var(--text)" },
-                disabled: !state.online,
+                disabled: !state.online || !may("log"),
                 onclick: () => openPortionEditor(p, load),
               }, `${p.name}, ${p.unit}: ${num(p.grams)} g`),
-              btn("Forget", async () => {
+              may("log") ? btn("Forget", async () => {
                 try {
                   const res = await del(`/portions/${p.id}`);
                   notifyChange(`Forgot portion for ${p.name}.`, res.changeId);
                   load();
                 } catch (err) { fail(err); }
-              }, "subtle sm"),
+              }, "subtle sm") : null,
             )
           ))
         : h("div.panel", h("p.hint", { style: { margin: 0 } }, "Correct a weight once and it shows up here.")),
@@ -155,7 +155,7 @@ export async function foodsPage(main, go) {
                   `${fav.kcal != null ? Math.round(fav.kcal) + " kcal" : "kcal unknown"} · ${fav.protein_g != null ? num(fav.protein_g) + " g protein" : "protein unknown"}`
                 ),
               ),
-              h("div.row", { style: { gap: "8px" } },
+              may("log") ? h("div.row", { style: { gap: "8px" } },
                 btn("Log now", async () => {
                   try {
                     const res = await post("/meals", { favourite_id: fav.id, client_id: uuid() });
@@ -171,7 +171,7 @@ export async function foodsPage(main, go) {
                     load();
                   } catch (err) { fail(err); }
                 }, "danger-outline sm"),
-              ),
+              ) : null,
             )
           ))
         : h("div.panel", h("p.hint", { style: { margin: 0 } }, "Save any meal as a favourite from its menu to log it in one tap.")),
@@ -209,9 +209,9 @@ export async function foodsPage(main, go) {
       !state.online ? h("div.offline-bar", icon("wifiOff"), "Can't reach the server. Trying again…") : null,
       h("div.between", { style: { flexWrap: "wrap" } },
         h("h1.page-title", "Foods"),
-        btn("New food from a label", () => openNewFoodModal({
+        may("log") ? btn("New food from a label", () => openNewFoodModal({
           onCreated: (created) => go(`#/foods/${encodeURIComponent(created.id)}`),
-        }), "primary sm", "plus"),
+        }), "primary sm", "plus") : null,
       ),
       searchInput,
       contentWrap,
@@ -288,7 +288,7 @@ export async function foodDetailPage(main, foodId, go) {
       h("div.meal-detail-wrap.stack",
         h("div.between", { style: { flexWrap: "wrap" } },
           btn("Foods", () => go("#/foods"), "subtle", "left"),
-          h("div.row", { style: { gap: "8px" } },
+          may("log") ? h("div.row", { style: { gap: "8px" } },
             btn("Make my version", () => openMakeVersionModal(food, {
               onCreated: (created) => go(`#/foods/${encodeURIComponent(created.id)}`),
             }), "primary sm"),
@@ -304,7 +304,7 @@ export async function foodDetailPage(main, foodId, go) {
                   } catch (err) { fail(err); }
                 }, "danger-outline sm")
               : null,
-          ),
+          ) : null,
         ),
         h("div.stack-sm",
           h("h1.page-title", food.name),

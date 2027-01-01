@@ -168,7 +168,9 @@ def photo(pid: int, size: str, request: Request, core: C, exp: str = "", sig: st
         core.photos.check_link(pid, size, exp, sig)
     elif who is None:
         raise Unauthorized("Sign in first.")
-    if core.mode == "local" and not (who and who.me):
+    else:
+        request.app.state.people.need(request.state.user, "see")
+    if core.mode == "local" and not (who and who.me and request.app.state.people.can(request.state.user, "see")):
         raise Forbidden("Photos stay on this server: only you can see them, signed in.", "local_only")
     return Response(core.photos.read(pid, size), media_type="image/jpeg",
                     headers={"Cache-Control": "private, max-age=31536000, immutable"})

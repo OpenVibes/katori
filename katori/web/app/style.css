@@ -28,6 +28,15 @@
   --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
   --top-h: 60px;
   --bottom-h: 64px;
+  --acc-ink: var(--text);
+  --acc-muted: var(--quiet);
+  --acc-line: var(--line);
+  --acc-field: var(--ground);
+  --acc-panel: var(--panel);
+  --acc-main: var(--beet);
+  --acc-on-main: var(--on-beet);
+  --acc-bad: var(--bad);
+  --acc-r: 8px;
 }
 
 @media (prefers-color-scheme: light) {

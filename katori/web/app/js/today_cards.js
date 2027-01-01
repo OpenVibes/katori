@@ -6,10 +6,11 @@ import {
   SLOT_LABEL, clockTime, num, wholeNum, pluralizeUnit, pluralizeFoodName,
   mealFoodsSummary, mealNutrientsSummary, mealStatusInfo, analysingMessage, failedReasonCopy,
 } from "./fmt.js";
-import { state, notifyChange } from "./state.js";
+import { state, notifyChange, may } from "./state.js";
 import { openNewFoodModal } from "./food_form.js";
 
 export function failedActionsForMeal(meal, { onType, onAfter, onDeleted }) {
+  if (!may("log")) return [];
   const reason = meal.analysis?.reason;
   const works = state.settings.works_now || {};
   const mode = state.settings.analysis || "agent_then_local";
@@ -189,7 +190,7 @@ export function renderGapAndSuggestions(day, reload) {
           }
           return h("button.gap-row", {
             type: "button",
-            disabled: !state.online,
+            disabled: !state.online || !may("log"),
             onclick: () => openGapAdd(opt),
           },
             h("span.gap-row-name", amt),
@@ -204,19 +205,19 @@ export function renderGapAndSuggestions(day, reload) {
         h("div.sug-card",
           h("div.between",
             h("p.sug-text", `${sug.by}: ${sug.text}`),
-            btn("Dismiss", async () => {
+            may("log") ? btn("Dismiss", async () => {
               try {
                 const res = await del(`/suggestions/${sug.id}`);
                 notifyChange("Suggestion dismissed.", res.changeId);
                 reload();
               } catch (err) { fail(err); }
-            }, "subtle sm"),
+            }, "subtle sm") : null,
           ),
           sug.foods?.length
             ? h("div.chips", sug.foods.map((f) =>
                 h("button.chip", {
                   type: "button",
-                  disabled: !state.online,
+                  disabled: !state.online || !may("log"),
                   onclick: () => openGapAdd({
                     food: f.food,
                     name: f.name,
@@ -299,6 +300,6 @@ export function renderWaterBar(day, reload) {
         ? h("span.hint.tnum", `${Math.round(day.totals.water_g)} ml total with food`)
         : null,
     ),
-    h("div.row", { style: { gap: "6px" } }, plusGlass, moreWater),
+    may("log") ? h("div.row", { style: { gap: "6px" } }, plusGlass, moreWater) : null,
   );
 }

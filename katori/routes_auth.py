@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import Annotated, Any, Literal
 
-from fastapi import APIRouter, Depends, Request, Response
+from fastapi import APIRouter, Depends, FastAPI, Request, Response
 from pydantic import BaseModel
 
 from .auth import Auth
@@ -12,6 +12,7 @@ from .core import Core
 from .db import NotFound
 from .deps import COOKIE, reader, session
 from .shapes import SettingsIn, Strict
+from .sso import Hooks, Look, Sso
 from .who import Who
 
 router = APIRouter(prefix="/api/v1")
@@ -35,7 +36,7 @@ class NameIn(Strict):
 
 
 class PasswordIn(Strict):
-    current: str
+    current: str = ""
     new: str
 
 
@@ -60,9 +61,16 @@ def _sign_in(request: Request, response: Response, user_id: int, client: str, de
     return raw
 
 
+def _sso_session(request: Request, response: Response, user: dict[str, Any], device: str = "") -> dict[str, Any]:
+    raw = _sign_in(request, response, user["id"], "web", device)
+    return {"token": raw, "user": _auth(request).user_out(user)}
+
+
 @router.get("/auth/state")
 def state(request: Request) -> dict[str, Any]:
-    return {"needs_owner": not _auth(request).has_users()}
+    a = _auth(request)
+    return {"needs_owner": not a.has_users(), "registration_open": a.registration_open(),
+            "approval": a.people.signup["approve"], "sso": request.app.state.sso.state()}
 
 
 @router.post("/auth/register")
@@ -81,14 +89,14 @@ def login(body: Login, request: Request, response: Response) -> dict[str, Any]:
 
 @router.post("/auth/logout")
 def logout(request: Request, response: Response, who: Session) -> dict[str, Any]:
-    _auth(request).revoke(who.token_id or 0, "session")
+    _auth(request).revoke(who.token_id or 0, "session", request.state.token["user_id"])
     response.delete_cookie(COOKIE, path="/")
     return {"ok": True}
 
 
 @router.post("/auth/logout-all")
 def logout_all(request: Request, response: Response, _: Session) -> dict[str, Any]:
-    _auth(request).revoke_all()
+    _auth(request).revoke_all(request.state.token["user_id"])
     response.delete_cookie(COOKIE, path="/")
     return {"ok": True}
 
@@ -116,7 +124,7 @@ def password(body: PasswordIn, request: Request, response: Response, who: Sessio
 @router.get("/keys")
 def keys(request: Request, _: Session) -> dict[str, Any]:
     a = _auth(request)
-    return {"keys": [a.key_out(k) for k in a.keys()]}
+    return {"keys": [a.key_out(k) for k in a.keys(request.state.token["user_id"])]}
 
 
 @router.post("/keys")
@@ -128,7 +136,7 @@ def make_key(body: KeyIn, request: Request, _: Session) -> dict[str, Any]:
 
 @router.delete("/keys/{key_id}")
 def delete_key(key_id: int, request: Request, _: Session) -> dict[str, Any]:
-    if not _auth(request).revoke(key_id, "key"):
+    if not _auth(request).revoke(key_id, "key", request.state.token["user_id"]):
         raise NotFound("There is no such key.")
     return {"ok": True}
 
@@ -142,3 +150,23 @@ def settings(request: Request, _: Reader) -> dict[str, Any]:
 def change_settings(body: SettingsIn, request: Request, _: Session) -> dict[str, Any]:
     nudges = {k: {a: b for a, b in v.items() if b is not None} for k, v in body.nudges.model_dump(exclude_none=True).items()} if body.nudges else None
     return _core(request).change_settings(body.analysis, nudges, body.note_seen)
+
+
+def single_sign_on(app: FastAPI) -> Sso:
+    a: Auth = app.state.auth
+
+    def who(request: Request) -> dict[str, Any] | None:
+        got = a.check(request.cookies.get(COOKIE))
+        return got[0] if got else None
+
+    hooks = Hooks(a.people.linked, a.people.link, a.find_user, a.join, lambda email, password, _: a.login(email, password),
+                  _sso_session, who, a.people.blocked)
+    return Sso(app.state.settings.sso, hooks,
+               Look("Katori", "#131718", "#1B2021", "#EEF2F1", "#E8588A", "#1A0A11", "/app/icon-256.png"),
+               COOKIE, ("com.openvibes.katori",))
+
+
+def person(request: Request) -> dict[str, Any]:
+    """The signed-in person, for the People routes. The guard has already asked for our header."""
+    session(request)
+    return request.state.user

@@ -8,6 +8,8 @@ import sys
 import tempfile
 from pathlib import Path
 
+from . import people as accounts
+
 
 def unusable(folder: Path) -> str | None:
     """Why Katori can't keep its data there, or None."""
@@ -32,6 +34,7 @@ def main(argv: list[str] | None = None) -> int:
     d = sub.add_parser("demo", help="a throwaway server with made-up meals")
     d.add_argument("--port", type=int, default=8671)
     d.add_argument("--host", default="127.0.0.1")
+    accounts.add_command(sub)
     a = p.parse_args(argv)
 
     from .config import Settings
@@ -60,7 +63,9 @@ def main(argv: list[str] | None = None) -> int:
     from .db import DB
 
     core = Core(st, DB(st.data / "katori.sqlite"))
-    auth = Auth(core.db, st.session_days, core.clock.iso, core.new_links)
+    auth = Auth(core.db, st.session_days, core.clock.iso, core.new_links, st.registration)
+    if a.cmd == "admin":
+        return accounts.run_command(a, auth.people, auth.set_password)
     user = core.db.one("SELECT * FROM users ORDER BY id LIMIT 1")
     if not user:
         print("There is no account yet. Open the app to make it.", file=sys.stderr)

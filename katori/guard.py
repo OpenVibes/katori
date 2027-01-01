@@ -11,7 +11,7 @@ from .deps import CSRF_HEADER, raw_token
 
 KB, MB = 1 << 10, 1 << 20
 PHOTO_CAP = 15 * MB
-OPEN = ("/api/v1/auth/login", "/api/v1/auth/register")
+OPEN = ("/api/v1/auth/login", "/api/v1/auth/register", "/api/v1/auth/sso/connect", "/api/v1/auth/sso/finish")
 WRITES = ("POST", "PUT", "PATCH", "DELETE")
 
 

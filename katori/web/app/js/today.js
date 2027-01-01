@@ -6,7 +6,7 @@ import {
   NUTRIENT_MAP, todayIso, shiftDate, dayLabel, wholeNum, kcalText, proteinText,
   formatNutrient, analysingMessage, ringSvg,
 } from "./fmt.js";
-import { state, targetMap, hasTargets, onState } from "./state.js";
+import { state, targetMap, hasTargets, onState, may } from "./state.js";
 import { openAddMeal } from "./add_meal.js";
 import { openNutrientsSheet } from "./food_form.js";
 import { renderMealCard, renderGapAndSuggestions, renderWaterBar } from "./today_cards.js";
@@ -57,7 +57,7 @@ function renderHero(day, go) {
           ? h("span.hint.tnum", `Eaten: ${kcalText(day.totals?.kcal, day.unknown?.kcal)} · ${proteinText(day.totals?.protein_g, day.unknown?.protein_g, { whole: true })}`)
           : null,
       ),
-      btn("Set targets", () => go("#/profile"), "primary"),
+      may("log") ? btn("Set targets", () => go("#/profile"), "primary") : null,
     );
   }
 
@@ -231,9 +231,11 @@ export async function todayPage(main, dateArg, go) {
         )
       : h("section.empty-box",
           h("p", isToday ? "Nothing yet today." : "Nothing logged on this day."),
-          isToday
-            ? btn("Add meal", () => openAddMeal({ targetDay: dateIso, onAdded: () => load() }), "primary")
-            : btn("Add meal to this day", () => openAddMeal({ targetDay: dateIso, onAdded: () => load() }), "ghost"),
+          may("log")
+            ? (isToday
+                ? btn("Add meal", () => openAddMeal({ targetDay: dateIso, onAdded: () => load() }), "primary")
+                : btn("Add meal to this day", () => openAddMeal({ targetDay: dateIso, onAdded: () => load() }), "ghost"))
+            : null,
         );
 
     clear(main).append(

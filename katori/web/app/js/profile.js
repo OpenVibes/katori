@@ -3,7 +3,7 @@
 import { patch } from "./api.js";
 import { h, btn, dialog, clear, setChildren, toast, fail, debounce } from "./ui.js";
 import { NUTRIENTS, NUTRIENT_MAP, num, amountWithUnit } from "./fmt.js";
-import { state, refreshProfile, refreshSettings, emit } from "./state.js";
+import { state, refreshProfile, refreshSettings, emit, may } from "./state.js";
 
 const ACTIVITIES = [
   ["sitting", "Mostly sitting"],
@@ -294,7 +294,7 @@ export async function profilePage(main) {
     const protValEl = h("strong.tnum", `${num(p.protein_per_kg)} g / kg`);
     const protSlider = h("input.range-input", {
       type: "range", min: "0.6", max: "3", step: "0.1", value: String(p.protein_per_kg ?? 1.2),
-      "aria-label": "Protein per kg",
+      "aria-label": "Protein per kg", disabled: !may("log"),
       oninput: () => { protValEl.textContent = `${num(protSlider.value)} g / kg`; },
       onchange: async () => {
         try {
@@ -309,7 +309,7 @@ export async function profilePage(main) {
     const carbsValEl = h("strong.tnum", `${p.carbs_share ?? 60}% carbs / ${100 - (p.carbs_share ?? 60)}% fat`);
     const carbsSlider = h("input.range-input", {
       type: "range", min: "0", max: "100", step: "5", value: String(p.carbs_share ?? 60),
-      "aria-label": "Carbs and fat split",
+      "aria-label": "Carbs and fat split", disabled: !may("log"),
       oninput: () => {
         const c = Number(carbsSlider.value);
         carbsValEl.textContent = `${c}% carbs / ${100 - c}% fat`;
@@ -351,6 +351,7 @@ export async function profilePage(main) {
         const how = t ? (isOwn ? "your own number" : t.how) : "No target set";
         return h("button.list-row-btn", {
           type: "button",
+          disabled: !may("log"),
           onclick: () => openOwnEditor(meta.key, t),
         },
           h("div.grow",
@@ -359,7 +360,7 @@ export async function profilePage(main) {
           ),
           h("div.row", { style: { gap: "10px" } },
             h("strong.tnum", t ? amountWithUnit(meta.key, t.value) : "—"),
-            h("span.hint", isOwn ? "Edit" : "Use my own number"),
+            may("log") ? h("span.hint", isOwn ? "Edit" : "Use my own number") : null,
           ),
         );
       });
@@ -387,7 +388,7 @@ export async function profilePage(main) {
         h("h1.page-title", "Profile"),
         h("section.panel.stack",
           h("h2.sec-title", "About you"),
-          buildAboutFields(draft, saveDraft),
+          may("log") ? buildAboutFields(draft, saveDraft) : h("fieldset", { disabled: true, style: { border: "0", padding: "0", margin: "0", minWidth: "0" } }, buildAboutFields(draft, () => {})),
         ),
         h("section.panel.stack",
           h("h2.sec-title", "Macro split"),

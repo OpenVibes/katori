@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
+
+from .sso import SsoSettings
 
 REPO_DATA = Path(__file__).resolve().parent.parent / "data"
 
@@ -18,6 +20,7 @@ class Settings:
     port: int = 8670
     tz: str = "UTC"
     public_url: str = ""
+    registration: str = "open"                      # closed: nobody new, not even by single sign-on
     session_days: int = 30
     ollama_url: str = "http://127.0.0.1:11434"
     local_model: str = "qwen3.5:9b"
@@ -29,6 +32,7 @@ class Settings:
     give_up_s: float = 1800
     notify_url: str = ""
     notify_key: str = ""
+    sso: SsoSettings = field(default_factory=SsoSettings)
     barcodes: bool = True
     off_url: str = "https://world.openfoodfacts.org"
     fake: bool = False
@@ -55,6 +59,7 @@ class Settings:
             port=int(e("KATORI_PORT", "8670")),
             tz=e("KATORI_TZ", "UTC").strip() or "UTC",
             public_url=e("KATORI_PUBLIC_URL", "").strip().rstrip("/"),
+            registration=e("KATORI_REGISTRATION", "open").strip().lower(),
             session_days=int(e("KATORI_SESSION_DAYS", "30")),
             ollama_url=e("KATORI_OLLAMA_URL", cls.ollama_url).strip().rstrip("/"),
             local_model=e("KATORI_LOCAL_MODEL", cls.local_model).strip(),
@@ -66,6 +71,7 @@ class Settings:
             give_up_s=float(e("KATORI_GIVE_UP_S", "1800")),
             notify_url=e("NOTIFY_URL", "").strip(),
             notify_key=e("NOTIFY_KEY", "").strip(),
+            sso=SsoSettings.from_env("KATORI", "katori"),
             barcodes=on("KATORI_BARCODES", "on"),
             fake=on("KATORI_FAKE_ANALYSER", "off"),
         )

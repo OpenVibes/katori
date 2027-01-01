@@ -6,7 +6,7 @@ import {
   NUTRIENT_MAP, SLOTS, formatNutrient, mealWhenLabel, mealStatusInfo,
   analysingMessage, failedReasonCopy, toLocalDateTimeInput, dayLabel,
 } from "./fmt.js";
-import { state, notifyChange, emit, onState } from "./state.js";
+import { state, notifyChange, emit, onState, may } from "./state.js";
 import { openNutrientsSheet } from "./food_form.js";
 import { failedActionsForMeal } from "./today_cards.js";
 import { renderFoodItemRow, renderAddFoodBox } from "./meal_items.js";
@@ -193,7 +193,7 @@ export async function mealPage(main, mealId, go, opts = {}) {
     const cardSrc = photoUrl(meal.photo, "card");
     const backHref = meal.day ? `#/today/${meal.day}` : "#/today";
     const backLabel = meal.day ? dayLabel(meal.day, tz) : "Today";
-    const moreBtn = ibtn("more", "Meal options", () => openMealMenu(moreBtn));
+    const moreBtn = may("log") ? ibtn("more", "Meal options", () => openMealMenu(moreBtn)) : h("span");
 
     const unknownExtras = Object.entries(meal.unknown || {})
       .filter(([, cnt]) => cnt > 0)
@@ -213,7 +213,7 @@ export async function mealPage(main, mealId, go, opts = {}) {
       tickTimer = setInterval(() => { msgEl.textContent = analysingMessage(meal, tz); }, 5000);
       analysingBanner = h("section.panel.between", { style: { flexWrap: "wrap" } },
         msgEl,
-        btn("Type it instead", () => addSearchInput?.focus(), "ghost sm"),
+        may("log") ? btn("Type it instead", () => addSearchInput?.focus(), "ghost sm") : null,
       );
     }
 
@@ -237,10 +237,10 @@ export async function mealPage(main, mealId, go, opts = {}) {
       );
     });
 
-    const addBox = renderAddFoodBox(meal, handleMealChange);
+    const addBox = may("log") ? renderAddFoodBox(meal, handleMealChange) : { el: null, input: null };
     addSearchInput = addBox.input;
 
-    const looksRightBtn = meal.status === "estimate" && meal.items?.length
+    const looksRightBtn = may("log") && meal.status === "estimate" && meal.items?.length
       ? btn("Looks right", confirmMeal, "primary wide", "check")
       : null;
     if (looksRightBtn) looksRightBtn.disabled = !state.online;
@@ -260,7 +260,7 @@ export async function mealPage(main, mealId, go, opts = {}) {
           h("button.btn.subtle", {
             type: "button",
             style: { paddingLeft: "6px", fontSize: "19px", fontWeight: "600", color: "var(--text)" },
-            disabled: !state.online,
+            disabled: !state.online || !may("log"),
             onclick: openWhenEditor,
           }, mealWhenLabel(meal, tz)),
           h("span.status-tag." + st.cls, meal.status === "confirmed" ? icon("check") : null, st.label),

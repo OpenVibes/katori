@@ -5,7 +5,7 @@ import { h, btn, ibtn, icon, dialog, clear, fail, uuid } from "./ui.js";
 import {
   NUTRIENT_MAP, todayIso, shiftDate, shortDayTick, shortDate, num, formatNutrient, amountWithUnit,
 } from "./fmt.js";
-import { state, targetMap, refreshProfile, notifyChange, onState } from "./state.js";
+import { state, targetMap, refreshProfile, notifyChange, onState, may } from "./state.js";
 
 const CHART_NUTRIENTS = [
   { key: "protein_g", label: "Protein", unit: "g", beet: true },
@@ -323,7 +323,7 @@ export async function weekPage(main, go) {
             ? h("p.hint.tnum", `${Number(latestWeight.kg).toFixed(1)} kg · 7-day average ${Number(latestWeight.average_7d).toFixed(1)} kg`)
             : h("p.hint", "No weight entries in this period."),
         ),
-        btn("Add weight", openAddWeight, "primary sm", "plus"),
+        may("log") ? btn("Add weight", openAddWeight, "primary sm", "plus") : null,
       ),
       renderWeightChart(r.weights),
     );

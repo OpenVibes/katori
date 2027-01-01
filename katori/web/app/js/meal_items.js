@@ -5,7 +5,7 @@ import { h, btn, ibtn, dialog, menu, toast, fail, debounce } from "./ui.js";
 import {
   HALF_STEP_UNITS, num, pluralizeUnit, itemSubtitle, confidenceDot, kcalText, proteinText,
 } from "./fmt.js";
-import { state, notifyChange, undoChange, emit } from "./state.js";
+import { state, notifyChange, undoChange, emit, may } from "./state.js";
 import { openNutrientsSheet, openNewFoodModal, unitOptionsForFood } from "./food_form.js";
 
 function showLearnedToast(learned, changeId) {
@@ -121,7 +121,7 @@ export function renderFoodItemRow(meal, item, { isOpen, onToggle, onMealChange, 
   const headBtn = h("button.food-item-head", {
     type: "button",
     "aria-expanded": String(isOpen),
-    onclick: onToggle,
+    onclick: () => { if (may("log")) onToggle(); },
   },
     confidenceDot(item.confidence),
     h("div.food-item-main", h("div.food-item-name", item.name), headSub),
