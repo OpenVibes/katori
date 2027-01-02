@@ -44,7 +44,7 @@ class Notifier(private val app: KatoriApp) {
     /** One per meal: a new analysis replaces the old line. */
     fun meal(m: Meal, notice: Notices.Notice) {
         val built = build(MEALS, notice, "meal:${m.id}").setSilent(true)
-        if (m.estimate) built.addAction(0, "Looks right", PendingIntent.getBroadcast(
+        if (m.estimate && app.store.user.value.may("log")) built.addAction(0, "Looks right", PendingIntent.getBroadcast(
             app, 0, Intent(app, ConfirmReceiver::class.java).putExtra(ConfirmReceiver.MEAL, m.id).putExtra(ConfirmReceiver.SEEN, m.updatedAt)
                 .setData(Uri.parse("katori:confirm/${m.id}")), FLAGS,
         ))

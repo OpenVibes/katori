@@ -37,7 +37,8 @@ fun WaitingPage(model: Model) {
         item { Header("Waiting to send", model::back) }
         item { StateLine(model) }
         if (out.isEmpty()) item { Panel { Text("Nothing waits. Everything is on your server.", style = Type.body, color = Skin.quiet) } }
-        else item { Btn("Send now", { model.app.send() }, Modifier.fillMaxWidth(), Look.Primary) }
+        else if (model.writes) item { Btn("Send now", { model.app.send() }, Modifier.fillMaxWidth(), Look.Primary) }
+        else item { Panel { Text("Writing in the diary isn't switched on for your account. These stay on the phone.", style = Type.body, color = Skin.quiet) } }
         items(out, key = { it.id }) { op ->
             Panel(gap = 8.dp, inset = 12.dp) {
                 Row {
@@ -53,7 +54,7 @@ fun WaitingPage(model: Model) {
                     }
                 }
                 Buttons {
-                    if (op.refused != null) Btn("Try again", { model.app.book.update(op.id) { it.copy(refused = null) }; model.app.send() }, look = Look.Primary)
+                    if (op.refused != null && model.writes) Btn("Try again", { model.app.book.update(op.id) { it.copy(refused = null) }; model.app.send() }, look = Look.Primary)
                     Btn("Delete", { asking = op }, look = Look.Danger)
                 }
             }

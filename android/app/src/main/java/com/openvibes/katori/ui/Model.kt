@@ -13,11 +13,14 @@ import androidx.lifecycle.viewModelScope
 import com.openvibes.katori.KatoriApp
 import com.openvibes.katori.data.Api
 import com.openvibes.katori.data.ApiError
+import com.openvibes.katori.data.AuthState
 import com.openvibes.katori.data.KatoriJson
 import com.openvibes.katori.data.Meal
 import com.openvibes.katori.data.Op
 import com.openvibes.katori.data.Pictures
 import com.openvibes.katori.data.Range
+import com.openvibes.katori.data.Session
+import com.openvibes.katori.data.Sso
 import com.openvibes.katori.logic.Plates
 import com.openvibes.katori.logic.Times
 import kotlinx.coroutines.CancellationException
@@ -75,6 +78,29 @@ class Model(application: Application, private val saved: SavedStateHandle) : And
     private var again by mutableStateOf(false)
     private var left: Instant? = null
 
+    /** What this account may use: the screens show only that. */
+    var me by mutableStateOf(app.store.user.value)
+        private set
+    val writes get() = me.may("log")
+    /** Where the app starts and where "back" ends: the camera, or Today for somebody who can't log. */
+    val first get() = if (writes) Tab.Camera else Tab.Today
+    var signingIn by mutableStateOf(false)
+        private set
+    var signInError by mutableStateOf("")
+
+    init {
+        viewModelScope.launch { app.store.user.collect { me = it; fit() } }
+    }
+
+    /** Nobody stays where they may not be: without "log" there is no camera, typing or scanning. */
+    private fun fit() {
+        if (writes) return
+        if (typing) type(false)
+        offerNotify = false
+        pages.removeAll { it == Page.Scan }
+        if (tab == Tab.Camera) tab = Tab.Today
+    }
+
     val zone: ZoneId get() = Times.zone(book.value.settings.tz)
     fun now(): LocalDateTime = LocalDateTime.ofInstant(app.now(), zone)
     fun today(): LocalDate = now().toLocalDate()
@@ -113,6 +139,7 @@ class Model(application: Application, private val saved: SavedStateHandle) : And
         pages.clear()
         day = null
         tab = Tab.Camera
+        fit()
     }
 
     fun open(page: Page) { if (pages.lastOrNull() != page) pages += page }
@@ -140,6 +167,7 @@ class Model(application: Application, private val saved: SavedStateHandle) : And
                 where.removePrefix("meal:").toLongOrNull()?.let { open(Page.OfMeal(it)) }
             }
         }
+        fit()
     }
 
     /** Runs while the app is on the screen. */
@@ -162,24 +190,54 @@ class Model(application: Application, private val saved: SavedStateHandle) : And
 
     // ---- signing in
 
-    /** Whether the server has no account yet. Throws with the sentence to show. */
-    suspend fun connect(address: String): Boolean {
-        val api = Api(address, null)
+    /** What the server at [address] offers. Throws with the sentence to show. */
+    suspend fun connect(address: String): AuthState {
+        val api = app.guest(address)
         val health = try {
             api.health()
         } catch (e: ApiError) {
             throw Say(if (e.offline) "Nothing answers at this address. Is Tailscale on?" else "Something answers there, but it isn't Katori.")
         }
         if (health.app != "katori") throw Say("Something answers there, but it isn't Katori.")
-        return api.needsOwner()
+        return api.authState()
     }
+
+    private val device get() = "${Build.MANUFACTURER} ${Build.MODEL}".trim()
 
     /** [name] null signs in, else it makes the account. */
     suspend fun signIn(server: String, email: String, password: String, name: String? = null) {
-        val device = "${Build.MANUFACTURER} ${Build.MODEL}".trim()
-        val session = Api(server, null).run { if (name == null) login(email.trim(), password, device) else register(name.trim(), email.trim(), password, device) }
+        val api = app.guest(server)
+        enter(server, if (name == null) api.login(email.trim(), password, device) else api.register(name.trim(), email.trim(), password, device))
+    }
+
+    /** Opens the browser; [backFromBrowser] goes on when the person returns. */
+    fun single(server: String): Boolean {
+        app.store.remember(server, app.store.email)      // also when Android closes the app behind the browser
+        return Sso.begin(app, server, device)
+    }
+
+    fun backFromBrowser(answer: Sso.Answer?) {
+        if (answer == null) {
+            signInError = "That sign-in is no longer valid. Try again."
+            return
+        }
+        signInError = ""
+        signingIn = true
+        viewModelScope.launch {
+            try {
+                enter(answer.server, app.guest(answer.server).finish(answer.code, answer.verifier, device))
+            } catch (e: IOException) {
+                signInError = e.message.orEmpty()
+            } finally {
+                signingIn = false
+            }
+        }
+    }
+
+    /** Where every way of signing in ends. */
+    private suspend fun enter(server: String, session: Session) {
         // Whose diary it is comes first; only then is anything shown or sent.
-        val owner = Api(server, session.token).me().let { "${it.instance}-${it.user?.id ?: session.user.id}" }
+        val owner = app.guest(server, session.token).me().let { "${it.instance}-${it.user?.id ?: session.user.id}" }
         app.store.saveSession(server, session, owner)
         withContext(Dispatchers.IO) { app.book.open(owner); app.book.load() }
         app.album.forget()
@@ -219,6 +277,7 @@ class Model(application: Application, private val saved: SavedStateHandle) : And
     /** Pictures from the gallery or another app, one after the other on the sheet. */
     fun bring(all: List<Uri>) {
         if (!app.signedIn) return say("Sign in first, then share the photo again.")
+        if (!writes) return say("Writing in the diary isn't switched on for your account.")
         tab = Tab.Camera
         pages.clear()
         app.appScope.launch {
@@ -301,6 +360,8 @@ class Model(application: Application, private val saved: SavedStateHandle) : And
         if (e is ApiError && e.signedOut) { app.store.expired = true; look() }
         if (e is ApiError && e.offline) app.reachable.value = false
         say(e.message.orEmpty())
+        // Something was switched off: look what is left, so the screens match.
+        if (e is ApiError && e.status == 403) viewModelScope.launch { refresh() }
     }
 
     fun undo(change: Long?): List<Pair<String, () -> Unit>> = if (change == null) emptyList() else listOf("Undo" to { direct { it.undo(change) } })

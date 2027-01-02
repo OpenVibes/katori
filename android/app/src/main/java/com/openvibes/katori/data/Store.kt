@@ -5,6 +5,8 @@ import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
 import android.util.Base64
 import androidx.core.content.edit
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
 import java.security.KeyStore
 import javax.crypto.Cipher
 import javax.crypto.KeyGenerator
@@ -63,6 +65,19 @@ class Store(context: Context, private val vault: Vault) {
     /** Whose diary is open: the server's `instance_id` and the user's number. */
     val owner: String get() = prefs.getString("owner", "").orEmpty()
 
+    private val heard = MutableStateFlow(prefs.getString("user", null)?.let { runCatching { KatoriJson.decodeFromString<User>(it) }.getOrNull() } ?: User(0))
+
+    /** What this account may use, as last heard. Nothing kept (signed in before the app knew) means everything. */
+    val user: StateFlow<User> = heard
+
+    fun saveUser(user: User) {
+        prefs.edit { putString("user", KatoriJson.encodeToString(User.serializer(), user)) }
+        heard.value = user
+    }
+
+    /** The server and the email only, before the browser takes over. */
+    fun remember(base: String, who: String) = prefs.edit(commit = true) { putString("server", base); putString("email", who) }
+
     // Unlocking takes a few milliseconds, and it is asked for often.
     @Volatile private var token: String? = null
 
@@ -101,6 +116,7 @@ class Store(context: Context, private val vault: Vault) {
             putString("owner", owner)
             remove("expired")
         }
+        saveUser(session.user)
     }
 
     /** A new password gives this phone a new session; the old one has ended. */
@@ -115,7 +131,8 @@ class Store(context: Context, private val vault: Vault) {
     fun clearSession() {
         token = null
         prefs.edit(commit = true) {
-            remove("token"); remove("owner"); remove("stay_connected"); remove("expired")
+            remove("token"); remove("owner"); remove("stay_connected"); remove("expired"); remove("user")
         }
+        heard.value = User(0)
     }
 }

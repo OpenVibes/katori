@@ -64,7 +64,8 @@ fun MealPage(model: Model, page: Page.OfMeal, b: Bundle) {
     val m = kept ?: fetched
     val show: (Meal) -> Unit = { fetched = it }
     val reach by model.app.reachable.collectAsState()
-    val able = reach && !model.expired
+    val writes = model.writes
+    val able = reach && !model.expired && writes
     var open by rememberSaveable { mutableStateOf<Long?>(null) }
     var adding by rememberSaveable { mutableStateOf(page.typing) }
     var menu by remember { mutableStateOf(false) }
@@ -81,7 +82,7 @@ fun MealPage(model: Model, page: Page.OfMeal, b: Bundle) {
                     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                         Btn(m?.let { Times.date(it.day) }?.let { Times.dayName(it, model.today()) } ?: "Back", model::back, look = Look.Quiet, icon = Icons.Left, edge = 6.dp)
                         Box(Modifier.weight(1f))
-                        if (m != null) IconBtn(Icons.More, "More about this meal", { menu = true }, framed = true)
+                        if (m != null && writes) IconBtn(Icons.More, "More about this meal", { menu = true }, framed = true)
                     }
                 }
                 item("state") { StateLine(model) }
@@ -105,12 +106,12 @@ fun MealPage(model: Model, page: Page.OfMeal, b: Bundle) {
                 if (m.analysing) item("progress") {
                     Panel(gap = 6.dp) {
                         Text(progress(model, m), style = Type.strong)
-                        Btn("Type it instead", { adding = true }, enabled = able)
+                        if (writes) Btn("Type it instead", { adding = true }, enabled = able)
                     }
                 }
-                if (m.failed) item("failed") { Panel(gap = 6.dp) { Failed(model, m, b) { adding = true } } }
+                if (m.failed && writes) item("failed") { Panel(gap = 6.dp) { Failed(model, m, b) { adding = true } } }
                 if (m.items.isNotEmpty()) item("totals") { Totals(m) { all = true } }
-                if (!able && !model.expired) item("offline") { Hint("Connect to change this meal.") }
+                if (writes && !able && !model.expired) item("offline") { Hint("Connect to change this meal.") }
                 if (m.items.isNotEmpty()) item("foods") { Title("Foods", Modifier.padding(top = 4.dp)) }
                 items(m.items, key = { it.id }) { i ->
                     ItemRow(model, m, i, open == i.id, able, { open = if (open == i.id) null else i.id }, show)
@@ -118,17 +119,20 @@ fun MealPage(model: Model, page: Page.OfMeal, b: Bundle) {
                 item("end") {
                     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         if (m.note.isNotEmpty()) Hint("${m.analysis.by.ifEmpty { "Katori" }}: “${m.note}”")
-                        Btn("Add a food", { adding = true }, enabled = able, icon = Icons.Add)
+                        if (writes) Btn("Add a food", { adding = true }, enabled = able, icon = Icons.Add)
                     }
                 }
             }
         }
-        if (m != null && m.estimate && m.items.isNotEmpty()) Column(Modifier.background(Skin.panel)) {
+        if (m != null && writes && m.estimate && m.items.isNotEmpty()) Column(Modifier.background(Skin.panel)) {
             Line()
             Btn("Looks right", { model.confirm(m) }, Modifier.fillMaxWidth().padding(horizontal = 14.dp, vertical = 8.dp).navigationBarsPadding(), Look.Primary, enabled = able, icon = Icons.Check)
         }
     }
-    if (m == null) return
+    if (m == null || !writes) {
+        if (large && m?.photo != null) Large(model, m.photo.id) { large = false }
+        return
+    }
 
     if (menu) MenuSheet(m.title.ifEmpty { Words.slot(m.slot) }, { menu = false }, listOf(
         MenuItem("Analyse again", Icons.History, enabled = able && (m.photo != null || m.words.isNotEmpty() || m.barcode != null)) { if (m.items.any { it.checked }) again = true else model.analyse(m) },

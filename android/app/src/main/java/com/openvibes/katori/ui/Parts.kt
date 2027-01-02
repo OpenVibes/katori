@@ -128,7 +128,7 @@ fun <T> Choice(options: List<Pair<T, String>>, value: T?, enabled: Boolean = tru
 fun Field(
     value: String, onChange: (String) -> Unit, label: String, modifier: Modifier = Modifier, hint: String? = null, password: Boolean = false,
     keyboard: KeyboardType = KeyboardType.Text, showLabel: Boolean = true, action: ImeAction = ImeAction.Default, enabled: Boolean = true, unit: String? = null,
-    icon: ImageVector? = null, trailing: (@Composable () -> Unit)? = null, onDone: (() -> Unit)? = null,
+    icon: ImageVector? = null, trailing: (@Composable () -> Unit)? = null, onDone: (() -> Unit)? = null, shown: Boolean = false,
 ) {
     Column(modifier) {
         if (showLabel) Text(label, style = Type.label, color = Skin.quiet, modifier = Modifier.padding(bottom = 5.dp))
@@ -140,7 +140,7 @@ fun Field(
             suffix = unit?.let { { Text(it, style = Type.body, color = quiet) } },
             leadingIcon = icon?.let { { Icon(it, null, Modifier.size(20.dp), tint = quiet) } },
             trailingIcon = trailing,
-            visualTransformation = if (password) PasswordVisualTransformation() else VisualTransformation.None,
+            visualTransformation = if (password && !shown) PasswordVisualTransformation() else VisualTransformation.None,
             keyboardOptions = KeyboardOptions(
                 keyboardType = if (password) KeyboardType.Password else keyboard, imeAction = action,
                 capitalization = if (keyboard == KeyboardType.Text && !password) KeyboardCapitalization.Sentences else KeyboardCapitalization.None,

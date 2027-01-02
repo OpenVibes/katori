@@ -16,6 +16,7 @@ import androidx.core.content.IntentCompat
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
+import com.openvibes.katori.data.Sso
 import com.openvibes.katori.logic.Address
 import com.openvibes.katori.ui.KatoriTheme
 import com.openvibes.katori.ui.Model
@@ -62,6 +63,7 @@ class MainActivity : ComponentActivity() {
     }
 
     private fun handle(intent: Intent) {
+        if (Sso.isAnswer(intent)) return model.backFromBrowser(Sso.answer(this, intent))
         val shared = when (intent.action) {
             Intent.ACTION_SEND -> listOfNotNull(IntentCompat.getParcelableExtra(intent, Intent.EXTRA_STREAM, Uri::class.java))
             Intent.ACTION_SEND_MULTIPLE -> IntentCompat.getParcelableArrayListExtra(intent, Intent.EXTRA_STREAM, Uri::class.java).orEmpty()

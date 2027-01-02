@@ -57,7 +57,7 @@ fun ProfilePage(model: Model, b: Bundle) {
         }
     }
     LaunchedEffect(a) {
-        if (a == saved || !a.ready) return@LaunchedEffect
+        if (!model.writes || a == saved || !a.ready) return@LaunchedEffect
         delay(700)
         val body = a.body()
         try {
@@ -73,8 +73,8 @@ fun ProfilePage(model: Model, b: Bundle) {
         PageList {
             item { Header("Profile", model::back) }
             item { StateLine(model) }
-            item { Panel(gap = 14.dp) { AboutFields(a) { if (reach) a = it else model.say("Connect to change your profile.") } } }
-            item {
+            if (model.writes) item { Panel(gap = 14.dp) { AboutFields(a) { if (reach) a = it else model.say("Connect to change your profile.") } } }
+            if (model.writes) item {
                 Panel(gap = 4.dp) {
                     Slider("Protein per kg", got.profile.proteinPerKg.toFloat(), 0.6f..3f, { Math.round(it * 10) / 10.0 }, { "${Words.num(it)} g for each kg" }) { v -> model.direct { set(buildJsonObject { put("protein_per_kg", v) }) } }
                     Slider("Carbs / fat split", got.profile.carbsShare.toFloat(), 0f..100f, { Math.round(it / 5) * 5.0 }, { "${Words.whole(it)} % carbs, ${Words.whole(100 - it)} % fat" }) { v -> model.direct { set(buildJsonObject { put("carbs_share", v.toInt()) }) } }
@@ -90,12 +90,12 @@ fun ProfilePage(model: Model, b: Bundle) {
             item {
                 Rows(Words.nutrients) { n ->
                     val t = got.targets.firstOrNull { it.nutrient == n.key }
-                    Entry(n.label, when { t == null -> "No target"; t.from == "mine" -> "your own number"; else -> t.how }, value = t?.let { (if (it.limit) "at most " else "") + Words.amount(n.key, it.value) }, enabled = reach, onClick = { own = n })
+                    Entry(n.label, when { t == null -> "No target"; t.from == "mine" -> "your own number"; else -> t.how }, value = t?.let { (if (it.limit) "at most " else "") + Words.amount(n.key, it.value) }, enabled = reach, onClick = if (model.writes) ({ own = n }) else null)
                 }
             }
         }
     }
-    own?.let { n ->
+    own?.takeIf { model.writes }?.let { n ->
         val t = got.targets.firstOrNull { it.nutrient == n.key }
         suspend fun put(value: Double?) = set(JsonObject(mapOf("own" to JsonObject(mapOf(n.key to (value?.let(::JsonPrimitive) ?: JsonNull))))))
         Prompt(

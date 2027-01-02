@@ -106,7 +106,7 @@ fun ChangesPage(model: Model) {
                 Rows(list) { c ->
                     val who = when (c.actor.type) { "me" -> "You, ${c.actor.via}"; "app" -> "Katori"; else -> c.actor.name }
                     Entry(c.title.ifEmpty { c.summary }, (if (c.title.isEmpty() || c.summary == c.title) "" else c.summary.removePrefix(c.title + ": ") + " · ") + who + " · " + Times.clock(c.at, model.zone) + if (c.undone) " · undone" else "") {
-                        if (c.canUndo && !c.undone) Btn("Undo", { model.direct { it.undo(c.id); model.say("Undone.") } }, look = Look.Quiet, edge = 8.dp)
+                        if (model.writes && c.canUndo && !c.undone) Btn("Undo", { model.direct { it.undo(c.id); model.say("Undone.") } }, look = Look.Quiet, edge = 8.dp)
                     }
                 }
             }
@@ -138,7 +138,7 @@ fun TrashPage(model: Model) {
                     Column {
                         Text(m.title.ifEmpty { Words.slot(m.slot) }, style = Type.strong)
                         Hint(Words.mealTime(m, model.zone, model.today()))
-                        Buttons {
+                        if (model.writes) Buttons {
                             Btn("Restore", { model.direct { val done = it.restore(m.id); model.say("Restored.", *model.undo(done.change).toTypedArray()) } })
                             Btn("Delete forever", { asking = m }, look = Look.Danger)
                         }

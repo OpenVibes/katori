@@ -64,7 +64,7 @@ fun ItemRow(model: Model, m: Meal, i: Item, open: Boolean, able: Boolean, onOpen
     }
     Panel(Modifier.bringIntoViewRequester(seen).then(if (open) Modifier.border(1.dp, Skin.beet, PanelCorner) else Modifier).animateContentSize(if (still) snap() else tween(150)), inset = 0.dp) {
         Row(
-            Modifier.fillMaxWidth().clickable(onClickLabel = if (open) "Close" else "Correct it", onClick = onOpen).semantics { stateDescription = if (open) "open" else "" }.defaultMinSize(minHeight = 60.dp).padding(horizontal = 14.dp, vertical = 9.dp),
+            Modifier.fillMaxWidth().clickable(enabled = model.writes, onClickLabel = if (open) "Close" else "Correct it", onClick = onOpen).semantics { stateDescription = if (open) "open" else "" }.defaultMinSize(minHeight = 60.dp).padding(horizontal = 14.dp, vertical = 9.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Box(Modifier.width(22.dp)) { SureDot(i.confidence) }
@@ -79,7 +79,7 @@ fun ItemRow(model: Model, m: Meal, i: Item, open: Boolean, able: Boolean, onOpen
                 }
             }
         }
-        if (open || i.food == null) Editor(model, m, i, open, count, grams, able, show)
+        if (model.writes && (open || i.food == null)) Editor(model, m, i, open, count, grams, able, show)
     }
 }
 

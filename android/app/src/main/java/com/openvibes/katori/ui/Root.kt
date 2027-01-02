@@ -52,7 +52,8 @@ import kotlinx.coroutines.delay
 fun Root(model: Model, allowNotifications: () -> Unit, eye: Eye? = null) {
     val b by model.book.collectAsState()
     val page = model.pages.lastOrNull()
-    val camera = model.signedIn && (page == Page.Scan || page == null && model.tab == Tab.Camera)
+    val sees = model.me.may("see")
+    val camera = model.signedIn && sees && (page == Page.Scan || page == null && model.tab == Tab.Camera)
     val dark = Skin.dark
     val window = (LocalContext.current as? Activity)?.window
     // The camera is always dark, so the clock above it is always light.
@@ -69,9 +70,11 @@ fun Root(model: Model, allowNotifications: () -> Unit, eye: Eye? = null) {
     Box(Modifier.fillMaxSize().background(Skin.ground)) {
         when {
             !model.signedIn -> SignIn(model)
-            b.now.isNotEmpty() && !b.settings.noteSeen && !model.aboutDone -> AboutPage(model, b)
+            !sees -> NoAccess(model)
+            // The first start asks for facts only an admin can call done.
+            b.now.isNotEmpty() && !b.settings.noteSeen && !model.aboutDone && model.writes && model.me.manages -> AboutPage(model, b)
             else -> {
-                BackHandler(page != null || model.tab != Tab.Camera) { model.back() }
+                BackHandler(page != null || model.tab != model.first) { model.back() }
                 key(page ?: model.tab) {
                     when (page) {
                         is Page.OfMeal -> MealPage(model, page, b)
@@ -99,7 +102,7 @@ fun Root(model: Model, allowNotifications: () -> Unit, eye: Eye? = null) {
                 if (model.offerNotify) Offer(model, allowNotifications)
             }
         }
-        Toast(model, Modifier.align(Alignment.BottomCenter).padding(bottom = if (model.signedIn && page == null) 84.dp else 16.dp))
+        Toast(model, Modifier.align(Alignment.BottomCenter).padding(bottom = if (model.signedIn && sees && page == null) 84.dp else 16.dp))
     }
 }
 
@@ -116,7 +119,7 @@ fun Bar(model: Model, modifier: Modifier = Modifier) {
     Column(modifier.background(Skin.panel)) {
         Line()
         Row(Modifier.fillMaxWidth().navigationBarsPadding(), verticalAlignment = Alignment.CenterVertically) {
-            Tab.entries.forEach { t ->
+            Tab.entries.filter { it != Tab.Camera || model.writes }.forEach { t ->
                 val on = t == model.tab
                 if (t == Tab.Camera) Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
                     Box(

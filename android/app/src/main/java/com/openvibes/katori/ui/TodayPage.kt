@@ -92,11 +92,11 @@ fun TodayPage(model: Model, b: Bundle) {
         if (d.meals.isEmpty()) item("empty") {
             Column(Modifier.fillMaxWidth().padding(vertical = 28.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Text(if (date == today) "Nothing yet today." else "Nothing logged on this day.", style = Type.body, color = Skin.quiet)
-                if (date == today) Btn("Take a photo", model::home, look = Look.Primary, icon = Icons.Camera)
+                if (date == today && model.writes) Btn("Take a photo", model::home, look = Look.Primary, icon = Icons.Camera)
             }
         }
         items(d.meals, key = { it.waiting ?: it.id }) { MealCard(model, it, b) }
-        if (d.gap != null || d.suggestions.isNotEmpty()) item("gap") { GapPanel(model, d) }
+        if (model.writes && (d.gap != null || d.suggestions.isNotEmpty())) item("gap") { GapPanel(model, d) }
         item("water") { WaterPanel(model, d, date == today) }
     }
     if (sheet && d != null) NutrientSheet("${Times.dayName(date, today)} · All nutrients", d.totals, d.unknown, d.targets, d.meals, model.zone) { sheet = false }
@@ -149,9 +149,9 @@ private fun LeftPanel(model: Model, d: Day, onAll: () -> Unit) {
     val hero = Hero.of(d)
     if (hero == null) {
         Panel(gap = 10.dp) {
-            Text("Tell Katori your weight and height to see what's left.", style = Type.strong)
+            Text(if (model.writes) "Tell Katori your weight and height to see what's left." else "No targets are set in this diary yet.", style = Type.strong)
             if (d.meals.any { it.items.isNotEmpty() }) Hint("Eaten: " + Words.energy(d.totals, d.unknown, rounded = true))
-            Btn("Set targets", { model.open(Page.Profile) }, look = Look.Primary)
+            if (model.writes) Btn("Set targets", { model.open(Page.Profile) }, look = Look.Primary)
         }
         return
     }

@@ -130,11 +130,21 @@ typealias Nutrients = Map<String, Double?>
 )
 @Serializable data class Key(val id: Long, val name: String, val scope: String = "read", val prefix: String = "", @SerialName("last_used_at") val lastUsed: String? = null)
 
-@Serializable data class User(val id: Long, val email: String = "", val name: String = "")
+/** [features] and [status] come from servers with shared accounts; an older one sends neither, and refuses nothing. */
+@Serializable data class User(
+    val id: Long, val email: String = "", val name: String = "", val admin: Boolean = false, val features: List<String>? = null, val status: String = "active",
+) {
+    /** "see", "log" or "agents". An admin decides on the server. */
+    fun may(feature: String) = admin || features == null || feature in features
+    /** What only an admin changes: who looks at the photos, and the reminders. */
+    val manages get() = admin || features == null
+}
 @Serializable data class Session(val token: String, val user: User)
 @Serializable data class Me(val user: User? = null, val name: String = "", @SerialName("instance_id") val instance: String = "")
 @Serializable data class Health(val app: String = "", val version: String = "")
-@Serializable data class AuthState(@SerialName("needs_owner") val needsOwner: Boolean = false)
+@Serializable data class SsoOffer(val name: String = "single sign-on")
+/** [sso] is null when the server has no single sign-on, or is too old to know it. */
+@Serializable data class AuthState(@SerialName("needs_owner") val needsOwner: Boolean = false, val sso: SsoOffer? = null)
 
 @Serializable data class Foods(val foods: List<Food> = emptyList())
 @Serializable data class Portions(val portions: List<Portion> = emptyList())

@@ -63,6 +63,8 @@ open class KatoriApp : Application(), DefaultLifecycleObserver {
     protected open fun vault(): Vault = KeystoreVault()
     open fun now(): Instant = Instant.now()
     open fun api(): Api? = store.api()
+    /** A server that is being signed in to. */
+    open fun guest(server: String, token: String? = null): Api = Api(server, token)
     open val signedIn: Boolean get() = store.signedIn
 
     override fun onCreate() {
@@ -73,7 +75,7 @@ open class KatoriApp : Application(), DefaultLifecycleObserver {
         album = Album(this)
         notifier = Notifier(this).apply { createChannels() }
         bell = Bell(this)
-        sync = Sync(book, ::api, Pictures::shrink) { changed() }
+        sync = Sync(book, ::api, Pictures::shrink, { changed() }) { store.user.value.may("log") }
         book.open(store.owner)
         val left = book.release()          // Android ended the app while a photo was on the sheet: it goes out as it is
         ProcessLifecycleOwner.get().lifecycle.addObserver(this)
@@ -99,21 +101,46 @@ open class KatoriApp : Application(), DefaultLifecycleObserver {
 
     fun startWatching() {
         SyncWorker.schedule(this)
-        LiveService.sync(this, store.stayConnected)
+        LiveService.sync(this, store.stayConnected && store.user.value.may("see"))
         bell.set()
     }
 
     /** Sends and fetches. The phone's copy keeps working whatever happens here. */
     suspend fun syncNow() {
         try {
-            withContext(Dispatchers.IO) { sync.run() }
+            withContext(Dispatchers.IO) {
+                hear()
+                if (store.user.value.may("see")) sync.run()
+            }
             if (store.expired) store.expired = false
             reachable.value = true
         } catch (e: ApiError) {
             reachable.value = !e.offline
             if (e.signedOut) store.expired = true
+            // Something was switched off a moment ago.
+            if (e.status == 403) runCatching { hear() }
             throw e
         }
+    }
+
+    /** Asks what this account may use now. A server that can't say changes nothing. */
+    private suspend fun hear() {
+        val api = api() ?: return
+        val user = try {
+            api.me().user
+        } catch (e: ApiError) {
+            if (e.offline || e.signedOut) throw e
+            return
+        } ?: return
+        if (!store.signedIn || user == store.user.value) return
+        val before = store.user.value
+        store.saveUser(user)
+        if (listOf("see", "log").all { before.may(it) == user.may(it) }) return
+        // What was switched off goes quiet; what came back starts again.
+        if (!user.may("see")) notifier.cancelAll() else if (!user.may("log")) notifier.cancelRefused()
+        LiveService.sync(this, store.stayConnected && user.may("see"))
+        bell.set()
+        LeftWidget().updateAll(this)
     }
 
     /** Something made on the phone: saved first, on the screen and in the widget at once, on the server when it can be reached. */
@@ -142,7 +169,7 @@ open class KatoriApp : Application(), DefaultLifecycleObserver {
         }
         book.watch(rest)
         notifier.settle(book.base)
-        if (book.ops.any { it.refused != null && !it.cancelled } && !visible) notifier.refused(book.ops.count { it.refused != null && it.kind == Op.MEAL })
+        if (store.user.value.may("log") && book.ops.any { it.refused != null && !it.cancelled } && !visible) notifier.refused(book.ops.count { it.refused != null && it.kind == Op.MEAL })
         bell.set()
         LeftWidget().updateAll(this)
         if (fetching?.isActive != true) fetching = appScope.launch { album.fetch(book.base) }
@@ -153,6 +180,12 @@ open class KatoriApp : Application(), DefaultLifecycleObserver {
         var wait = 2_000L
         while (true) {
             val api = api() ?: return
+            // No stream for an account that may not see the diary; only a look now and then whether it may again.
+            if (!store.user.value.may("see")) {
+                runCatching { syncNow() }
+                if (!store.user.value.may("see")) delay(20_000L)
+                continue
+            }
             try {
                 coroutineScope {
                     var job: Job? = null

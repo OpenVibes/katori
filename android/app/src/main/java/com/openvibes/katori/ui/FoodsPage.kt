@@ -49,7 +49,7 @@ fun FoodsPage(model: Model, b: Bundle) {
     val search = if (words.isBlank()) null else rememberSearch(model, words)
 
     PageList {
-        item { Header("Foods") { Btn("New food", { making = true }, look = Look.Primary, icon = Icons.Add, enabled = reach) } }
+        item { Header("Foods") { if (model.writes) Btn("New food", { making = true }, look = Look.Primary, icon = Icons.Add, enabled = reach) } }
         item { StateLine(model) }
         item { Field(words, { words = it }, "Search foods", hint = "Search foods", showLabel = false, icon = Icons.Search, action = ImeAction.Search, trailing = if (words.isEmpty()) null else ({ IconBtn(Icons.Close, "Clear", { words = "" }) })) }
         if (search != null) {
@@ -58,15 +58,15 @@ fun FoodsPage(model: Model, b: Bundle) {
             if (found.isNotEmpty()) item { Rows(found) { f -> Entry(f.name, Words.usual(f.tap) + if (f.kind == "mine") " · mine" else "", value = Words.hint(f, f.tap.grams).replace(" · ", "\n"), onClick = { model.open(Page.OfFood(f.id)) }) } }
             else if (search.foods != null && search.error.isEmpty()) item {
                 Text("No food called '${words.trim()}'.", style = Type.body, color = Skin.quiet)
-                Btn("Make it a food", { making = true }, Modifier.padding(top = 6.dp), enabled = reach)
+                if (model.writes) Btn("Make it a food", { making = true }, Modifier.padding(top = 6.dp), enabled = reach)
             }
             return@PageList
         }
         item { Title("My portions", Modifier.padding(top = 4.dp)) }
         item {
             if (portions.isEmpty()) Nothing("Correct a weight once and it shows up here.") else Rows(portions) { p ->
-                Entry("${p.name}, ${p.unit}: ${Words.num(p.grams)} g", enabled = reach, onClick = { portion = p }) {
-                    Btn("Forget", { model.direct { val done = it.forgetPortion(p.id); model.say("Forgotten.", *model.undo(done.change).toTypedArray()) } }, look = Look.Quiet, enabled = reach, edge = 8.dp)
+                Entry("${p.name}, ${p.unit}: ${Words.num(p.grams)} g", enabled = reach, onClick = if (model.writes) ({ portion = p }) else null) {
+                    if (model.writes) Btn("Forget", { model.direct { val done = it.forgetPortion(p.id); model.say("Forgotten.", *model.undo(done.change).toTypedArray()) } }, look = Look.Quiet, enabled = reach, edge = 8.dp)
                 }
             }
         }
@@ -83,7 +83,7 @@ fun FoodsPage(model: Model, b: Bundle) {
                 Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 10.dp)) {
                     Text(f.name, style = Type.strong)
                     Hint(Words.kcal(f.kcal) + " · " + Words.protein(f.protein))
-                    Buttons(Modifier.padding(top = 4.dp)) {
+                    if (model.writes) Buttons(Modifier.padding(top = 4.dp)) {
                         Btn("Log now", { model.make(Plates.favourite(f.id, f.name, model.app.now(), model.zone, Times.slot(model.now().toLocalTime()))) }, look = Look.Primary)
                         Btn("Delete", { model.direct { val done = it.deleteFavourite(f.id); model.say("Deleted “${f.name}”.", *model.undo(done.change).toTypedArray()) } }, look = Look.Danger, enabled = reach)
                     }
@@ -136,7 +136,7 @@ fun FoodPage(model: Model, id: String) {
             val also = if (food.aliases.isEmpty()) null else "also: ${food.aliases.joinToString(", ")}"
             Hint(listOfNotNull(food.diet.ifEmpty { null }, food.state.ifEmpty { null }, food.group.ifEmpty { null }, also).joinToString(" · "))
         }
-        item {
+        if (model.writes) item {
             Buttons {
                 Btn("Make my version", { version = true }, look = Look.Primary, enabled = reach)
                 if (food.kind == "mine") Btn("Delete", { deleting = true }, look = Look.Danger, enabled = reach)
@@ -147,12 +147,13 @@ fun FoodPage(model: Model, id: String) {
         item { Title("Portions", Modifier.padding(top = 4.dp)) }
         item {
             Panel(inset = 0.dp) {
-                food.portions.forEach { p -> Entry(p.unit, if (p.mine) "yours" else "from the table", value = "${Words.num(p.grams)} g", enabled = reach, onClick = { unit = p.unit }); Line() }
-                Entry("Set another portion", icon = Icons.Add, enabled = reach, onClick = { units = true })
+                food.portions.forEach { p -> Entry(p.unit, if (p.mine) "yours" else "from the table", value = "${Words.num(p.grams)} g", enabled = reach, onClick = if (model.writes) ({ unit = p.unit }) else null); Line() }
+                if (model.writes) Entry("Set another portion", icon = Icons.Add, enabled = reach, onClick = { units = true })
             }
         }
     }
     val food = f ?: return
+    if (!model.writes) return
     if (version) VersionForm(model, food, { version = false }) { version = false; model.open(Page.OfFood(it.id)) }
     if (units) MenuSheet("One of what?", { units = false }, Words.units.filter { it != "g" }.map { u -> MenuItem(u) { unit = u } })
     unit?.let { u -> PortionPrompt(model, food.id, food.name, u, food.portions.firstOrNull { it.unit == u }?.grams) { unit = null } }

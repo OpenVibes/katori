@@ -48,6 +48,7 @@ class ConfirmReceiver : BroadcastReceiver() {
         val meal = intent.getLongExtra(MEAL, 0)
         if (meal == 0L || !app.signedIn) return
         app.notifier.cancel(meal)
+        if (!app.store.user.value.may("log")) return
         val pending = goAsync()
         app.make(confirm(app, meal, intent.getStringExtra(SEEN).orEmpty()))
         app.appScope.launch {

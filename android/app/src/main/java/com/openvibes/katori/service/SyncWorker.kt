@@ -28,12 +28,13 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
         val soon = tags.contains(SOON)
         return try {
             app.syncNow()
-            if (soon) wait(app)
+            if (soon && app.store.user.value.may("see")) wait(app)
             // The server may have been unwell with one of them.
-            if (soon && app.book.waiting > 0) Result.retry() else Result.success()
+            if (soon && app.book.waiting > 0 && app.store.user.value.may("log")) Result.retry() else Result.success()
         } catch (e: IOException) {
             // The server may be out of reach although there is a network (Tailscale is off): keep trying.
-            if (soon && (e as? ApiError)?.signedOut != true && app.book.waiting > 0) Result.retry() else Result.success()
+            val refused = (e as? ApiError)?.status.let { it == 401 || it == 403 }
+            if (soon && !refused && app.book.waiting > 0) Result.retry() else Result.success()
         }
     }
 

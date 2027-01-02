@@ -141,11 +141,11 @@ private fun WeightPanel(model: Model, b: Bundle, r: Range) {
                 Hint(if (last == null) "No weight in this time." else Words.kilos(last.kg) + (last.average?.let { " · 7-day average ${Words.kilos(it)}" } ?: ""))
                 if (waiting != null) Hint("${waiting.title}, waiting to send", color = Skin.warn)
             }
-            Btn("Add weight", { adding = true }, look = Look.Primary, icon = Icons.Add)
+            if (model.writes) Btn("Add weight", { adding = true }, look = Look.Primary, icon = Icons.Add)
         }
         if (r.weights.isNotEmpty()) WeightChart(r.weights)
     }
-    if (adding) Prompt("Add weight", "Weight", Words.num(last?.kg ?: b.profile.weightKg ?: 70.0), "Save", "kg", onClose = { adding = false }) { text ->
+    if (adding && model.writes) Prompt("Add weight", "Weight", Words.num(last?.kg ?: b.profile.weightKg ?: 70.0), "Save", "kg", onClose = { adding = false }) { text ->
         val kg = text.number()?.takeIf { it in 20.0..400.0 } ?: throw Say("From 20 to 400 kg.")
         val op = Plates.weight(kg, model.app.now(), model.zone)
         model.make(op)

@@ -69,11 +69,16 @@ class TestApp : KatoriApp() {
     }).build()
 
     override fun api(): Api? = if (store.signedIn) Api(store.server, "secret", client) else null
+    override fun guest(server: String, token: String?): Api = Api(server, token, client)
+
+    /** Paths the server turns away: the status and its sentence. */
+    var refuse: (String) -> Pair<Int, String>? = { null }
 
     private fun answer(r: Request, code: Int, body: ResponseBody) = Response.Builder().request(r).protocol(Protocol.HTTP_1_1).code(code).message("").body(body).build()
     private fun json(r: Request, text: String) = answer(r, 200, text.toResponseBody("application/json".toMediaType()))
 
     private fun reply(r: Request, path: String): Response {
+        refuse(path)?.let { (code, said) -> return answer(r, code, """{"detail":"$said"}""".toResponseBody("application/json".toMediaType())) }
         special(r, path)?.let { return json(r, it) }
         val q = r.url.queryParameter("q").orEmpty()
         val file = when {

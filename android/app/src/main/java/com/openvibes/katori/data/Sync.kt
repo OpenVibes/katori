@@ -7,7 +7,11 @@ import java.io.File
 import java.io.IOException
 
 /** Sends what waits, oldest first, then fetches a new copy. */
-class Sync(private val book: Book, private val api: () -> Api?, private val shrink: (File) -> Unit, private val after: suspend () -> Unit) {
+class Sync(
+    private val book: Book, private val api: () -> Api?, private val shrink: (File) -> Unit, private val after: suspend () -> Unit,
+    /** Whether this account may write. Without it, what waits stays on the phone until it may again. */
+    private val writes: () -> Boolean = { true },
+) {
     private val one = Mutex()
 
     @Throws(IOException::class)
@@ -16,7 +20,7 @@ class Sync(private val book: Book, private val api: () -> Api?, private val shri
         book.load()
         val watch = mutableSetOf<Long>()
         try {
-            for (op in book.ops.filter { !it.held && it.refused == null && (!it.sent || it.cancelled) }) send(api, op.id, watch)
+            if (writes()) for (op in book.ops.filter { !it.held && it.refused == null && (!it.sent || it.cancelled) }) send(api, op.id, watch)
         } finally {
             if (watch.isNotEmpty()) book.watch(book.watched + watch)
         }
@@ -56,8 +60,9 @@ class Sync(private val book: Book, private val api: () -> Api?, private val shri
             }
         } catch (e: ApiError) {
             when {
-                e.offline || e.signedOut || e.status == 429 -> {
-                    if (e.offline && !e.reached && !op.tried) book.update(id) { it.copy(tried = false) }
+                // 403 is about the account, not about this one: it is kept, not marked as refused.
+                e.offline || e.signedOut || e.status == 429 || e.status == 403 -> {
+                    if ((e.offline && !e.reached || e.status == 403) && !op.tried) book.update(id) { it.copy(tried = false) }
                     throw e
                 }
                 // The server is unwell with this one; the others may still get through.

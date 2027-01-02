@@ -2,10 +2,13 @@
 
 package com.openvibes.katori.ui
 
+import android.content.ActivityNotFoundException
 import android.content.ClipData
 import android.content.ClipDescription
 import android.content.ClipboardManager
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
 import android.os.Build
 import android.os.PersistableBundle
 import androidx.compose.foundation.border
@@ -72,6 +75,7 @@ fun SettingsPage(model: Model, b: Bundle, allowNotifications: () -> Unit) {
     var everywhere by remember { mutableStateOf(false) }
     var naming by remember { mutableStateOf(false) }
     var password by remember { mutableStateOf(false) }
+    val context = LocalContext.current
 
     fun set(message: (Settings) -> String, body: JsonObjectBuilder.() -> Unit) = model.direct { model.say(message(it.setSettings(body))) }
     fun mode(id: String) = set({ new ->
@@ -89,7 +93,7 @@ fun SettingsPage(model: Model, b: Bundle, allowNotifications: () -> Unit) {
         PageList {
             item { Header("Settings", model::back) }
             item { StateLine(model) }
-            item {
+            if (model.me.manages) item {
                 Panel(gap = 8.dp) {
                     Title("Who looks at your photos")
                     modes.forEach { (id, name, about) ->
@@ -116,8 +120,8 @@ fun SettingsPage(model: Model, b: Bundle, allowNotifications: () -> Unit) {
                     (if (w.localModel.isEmpty()) "Model" else "Model ${w.localModel}") to when { w.local -> "ready"; w.localError.isEmpty() -> "not reachable"; else -> "not reachable (${w.localError})" },
                 )) { (name, state) -> Entry(name, value = state) }
             }
-            item { Title("Reminders", Modifier.padding(top = 4.dp)) }
-            item {
+            if (model.me.manages) item { Title("Reminders", Modifier.padding(top = 4.dp)) }
+            if (model.me.manages) item {
                 Panel(inset = 0.dp) {
                     NudgeRow("No lunch by ${s.nudges.lunch.at}", "Only when no lunch is logged", s.nudges.lunch, reach) { n -> if (n.on && !model.canNotify) allowNotifications(); set({ "Saved." }) { nudge("lunch", n, "evening", s.nudges.evening) } }
                     Line()
@@ -136,11 +140,25 @@ fun SettingsPage(model: Model, b: Bundle, allowNotifications: () -> Unit) {
                     }
                 }
             }
-            item { Title("AI access", Modifier.padding(top = 4.dp)) }
-            item { KeysPanel(model, reach) }
+            if (model.me.may("agents")) {
+                item { Title("AI access", Modifier.padding(top = 4.dp)) }
+                item { KeysPanel(model, reach) }
+            }
             item { Title("Account", Modifier.padding(top = 4.dp)) }
             item {
                 Panel(inset = 0.dp) {
+                    // Only a server with shared accounts has these pages.
+                    if (model.me.features != null) {
+                        Entry("People and account", "Opens in the browser", enabled = reach, onClick = {
+                            val page = model.app.store.server + if (model.me.admin) "/app/#/settings/people" else "/app/#/settings/account"
+                            try {
+                                context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(page)))
+                            } catch (_: ActivityNotFoundException) {
+                                model.say("This phone has no browser.")
+                            }
+                        })
+                        Line()
+                    }
                     Entry("Name", value = model.app.store.name, enabled = reach, onClick = { naming = true })
                     Line()
                     Entry("Change password", "At least 10 characters", enabled = reach, onClick = { password = true })

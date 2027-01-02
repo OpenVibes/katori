@@ -58,7 +58,8 @@ class LeftWidget : GlanceAppWidget() {
         app.book.load()
         provideContent {
             val b by app.book.view.collectAsState()
-            Left(b, app.signedIn, Times.today(app.now(), Times.zone(b.settings.tz)).toString())
+            val me by app.store.user.collectAsState()
+            Left(b, app.signedIn, Times.today(app.now(), Times.zone(b.settings.tz)).toString(), me.may("see"), me.may("log"))
         }
     }
 
@@ -81,10 +82,10 @@ private const val TRACK = 0xFF2E3637.toInt()
 private fun open(context: Context, where: String) = actionStartActivity(MainActivity.intent(context, where))
 
 @Composable
-fun Left(b: Bundle, signedIn: Boolean, today: String) {
+fun Left(b: Bundle, signedIn: Boolean, today: String, sees: Boolean = true, writes: Boolean = true) {
     val context = LocalContext.current
     val wide = LocalSize.current.width >= LeftWidget.WIDE.width
-    val d = b.day(today)
+    val d = b.day(today).takeIf { sees }
     // A copy from yesterday knows nothing about today.
     val old = Times.wall(b.now, Times.zone(b.settings.tz))?.toLocalDate()?.toString() != today
     val hero = d?.let(Hero::of)
@@ -93,6 +94,7 @@ fun Left(b: Bundle, signedIn: Boolean, today: String) {
             Column(GlanceModifier.defaultWeight()) {
                 when {
                     !signedIn -> Say("Sign in")
+                    !sees -> Say("Not switched on")
                     old || d == null -> Say("Open to update")
                     hero == null -> Say(Words.protein(d.totals["protein_g"], d.unknown["protein_g"] ?: 0, rounded = true))
                     else -> {
@@ -102,7 +104,7 @@ fun Left(b: Bundle, signedIn: Boolean, today: String) {
                     }
                 }
             }
-            if (wide) CameraButton(context)
+            if (wide && sees && writes) CameraButton(context)
         }
         Spacer(GlanceModifier.size(8.dp))
         val shown = d?.takeIf { signedIn && !old && hero != null }
@@ -116,7 +118,7 @@ fun Left(b: Bundle, signedIn: Boolean, today: String) {
         } else Row(GlanceModifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Bowl(shown, "protein_g", 44)
             Spacer(GlanceModifier.defaultWeight())
-            CameraButton(context)
+            if (sees && writes) CameraButton(context)
         }
     }
 }

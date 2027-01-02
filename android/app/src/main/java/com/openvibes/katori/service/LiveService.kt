@@ -35,7 +35,7 @@ class LiveService : Service() {
             stopSelf()
             return START_NOT_STICKY
         }
-        if (app.api() == null || !app.store.stayConnected) {
+        if (app.api() == null || !app.store.stayConnected || !app.store.user.value.may("see")) {
             stopSelf()
             return START_NOT_STICKY
         }

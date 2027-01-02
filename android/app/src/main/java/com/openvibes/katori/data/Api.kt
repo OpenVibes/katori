@@ -52,11 +52,14 @@ class Api(val base: String, private val token: String?, client: OkHttpClient = s
 
     // ---- account
     suspend fun health(): Health = get("/health")
-    suspend fun needsOwner(): Boolean = get<AuthState>("/auth/state").needsOwner
+    suspend fun authState(): AuthState = get("/auth/state")
     suspend fun login(email: String, password: String, device: String): Session =
         post<Session>("/auth/login") { put("email", email); put("password", password); put("client", "phone"); put("device", device) }.value
     suspend fun register(name: String, email: String, password: String, device: String): Session =
         post<Session>("/auth/register") { put("name", name); put("email", email); put("password", password); put("client", "phone"); put("device", device) }.value
+    /** The session after single sign-on in the browser (see [Sso]). */
+    suspend fun finish(code: String, verifier: String, device: String): Session =
+        post<Session>("/auth/sso/finish") { put("code", code); put("verifier", verifier); put("device", device) }.value
     suspend fun me(): Me = get("/auth/me")
     suspend fun logout() { post<JsonObject>("/auth/logout") }
     suspend fun logoutAll() { post<JsonObject>("/auth/logout-all") }

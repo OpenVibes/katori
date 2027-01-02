@@ -70,7 +70,7 @@ fun MealCard(model: Model, m: Meal, b: Bundle) {
                 }
             }
         }
-        if (m.failed) Column(Modifier.padding(start = 14.dp, end = 14.dp, bottom = 10.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) { Failed(model, m, b) { model.open(Page.OfMeal(m.id, typing = true)) } }
+        if (m.failed && model.writes) Column(Modifier.padding(start = 14.dp, end = 14.dp, bottom = 10.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) { Failed(model, m, b) { model.open(Page.OfMeal(m.id, typing = true)) } }
     }
 }
 
@@ -164,7 +164,7 @@ fun WaterPanel(model: Model, d: Day, today: Boolean) {
                 val waiting = model.app.book.ops.any { it.kind == Op.WATER }
                 if (!waiting) d.totals["water_g"]?.let { Hint("${Words.whole(it)} ml with what is in food") }
             }
-            if (today) {
+            if (today && model.writes) {
                 Btn("+ Glass", { pour(250) }, onHold = { more = true }, holdLabel = "Other amounts", icon = Icons.Water)
                 IconBtn(Icons.Down, "Other amounts of water", { more = true })
             }
